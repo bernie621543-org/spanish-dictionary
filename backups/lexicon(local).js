@@ -2820,13 +2820,17 @@ window.WORDS = [
     "自己的、特有的",
     [
       "root-propri"
-    ]
+    ],
+    "propi- (自己的/特有的) + -o"
   ],
   [
     "asesor",
     "n.",
     "顧問、諮詢師",
-    []
+    [
+      "root-sed"
+    ],
+    "asesor- (坐/安撫)"
   ],
   [
     "quedo",
@@ -2834,7 +2838,8 @@ window.WORDS = [
     "安靜的、靜止的",
     [
       "root-quiet"
-    ]
+    ],
+    "qued- (安靜/平靜) + -o"
   ],
   [
     "proseguir",
@@ -2850,7 +2855,10 @@ window.WORDS = [
     "sujeto",
     "adj.",
     "固定的、繫緊的",
-    []
+    [
+      "root-jac"
+    ],
+    "sujet- (投擲/噴射) + -o"
   ],
   [
     "reto",
@@ -2873,7 +2881,8 @@ window.WORDS = [
     "壓力",
     [
       "root-sist"
-    ]
+    ],
+    "estrés- (站立/存在)"
   ],
   [
     "controvertido",
@@ -2919,7 +2928,10 @@ window.WORDS = [
     "sugerir",
     "v.",
     "建議、提議",
-    []
+    [
+      "root-ger"
+    ],
+    "suger- (管理/姿勢) + -ir (動詞不定式)"
   ],
   [
     "niebla",
@@ -5314,8 +5326,10 @@ window.WORDS = [
     "n.",
     "服務生",
     [
-      "root-mens"
-    ]
+      "root-mens",
+      "suf-ario"
+    ],
+    "mes- (桌子/測量) + -ero (相關人員/場所或集合)"
   ],
   [
     "fase",
@@ -18007,7 +18021,10 @@ window.WORDS = [
     "guardería",
     "n.",
     "托兒所",
-    []
+    [
+      "suf-eria"
+    ],
+    "guard- (守護/看管) + -ería (商店/場所)"
   ],
   [
     "cuero",
