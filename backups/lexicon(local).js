@@ -2792,6 +2792,8490 @@ window.MORPHEMES = [
     "-ecer",
     "拉丁文 -escere (起始、漸變字尾)",
     "開始變成…、逐漸…（動詞）"
+  ],
+  [
+    "pre-dis",
+    "prefix",
+    "dis-",
+    "拉丁文 dis- (分開、否定)",
+    "否定、分離、去除"
+  ],
+  [
+    "pre-inter",
+    "prefix",
+    "inter-",
+    "拉丁文 inter (在…之間)",
+    "之間、相互、交互"
+  ],
+  [
+    "pre-se",
+    "prefix",
+    "se-",
+    "拉丁文 se- (分開、離開)",
+    "分離、脫離、隔離"
+  ],
+  [
+    "pre-semi",
+    "prefix",
+    "semi-",
+    "拉丁文 semi- (一半)",
+    "一半、半個、部分"
+  ],
+  [
+    "pre-super",
+    "prefix",
+    "super-",
+    "拉丁文 super (在…之上)",
+    "超過、極度、在…上方"
+  ],
+  [
+    "root-a",
+    "root",
+    "a-",
+    "西班牙文 a (到、向)",
+    "到、向"
+  ],
+  [
+    "root-abandon",
+    "root",
+    "abandon-",
+    "西班牙文 abandonado (被遺棄的、荒廢的)",
+    "被遺棄的、荒廢的、放棄"
+  ],
+  [
+    "root-abono",
+    "root",
+    "abono-",
+    "西班牙文 abono (肥料)",
+    "肥料"
+  ],
+  [
+    "root-acab",
+    "root",
+    "acab-",
+    "西班牙文 acabar (完成、結束)",
+    "完成、結束"
+  ],
+  [
+    "root-aceite",
+    "root",
+    "aceite-",
+    "西班牙文 aceite (油、石油)",
+    "油、石油"
+  ],
+  [
+    "root-acod",
+    "root",
+    "acod-",
+    "西班牙文 acodar (彎曲)",
+    "彎曲"
+  ],
+  [
+    "root-acog",
+    "root",
+    "acog-",
+    "西班牙文 acoger (收到)",
+    "收到"
+  ],
+  [
+    "root-acud",
+    "root",
+    "acud-",
+    "西班牙文 acudir (前往、求助於)",
+    "前往、求助於"
+  ],
+  [
+    "root-ademas",
+    "root",
+    "ademas-",
+    "西班牙文 además (此外、除了)",
+    "此外、除了"
+  ],
+  [
+    "root-adios",
+    "root",
+    "adios-",
+    "西班牙文 adiós (再見)",
+    "再見"
+  ],
+  [
+    "root-ador",
+    "root",
+    "ador-",
+    "西班牙文 adorar (崇拜、非常喜歡)",
+    "崇拜、非常喜歡"
+  ],
+  [
+    "root-adrian",
+    "root",
+    "adrian-",
+    "西班牙文 Adrián (阿德里安)",
+    "阿德里安"
+  ],
+  [
+    "root-adu",
+    "root",
+    "adu-",
+    "西班牙文 aduana (海關)",
+    "海關"
+  ],
+  [
+    "root-adulto",
+    "root",
+    "adulto-",
+    "西班牙文 adulto (成年人)",
+    "成年人"
+  ],
+  [
+    "root-ag",
+    "root",
+    "ag-",
+    "西班牙文 agencia (機構、代理處)",
+    "機構、代理處"
+  ],
+  [
+    "root-agarr",
+    "root",
+    "agarr-",
+    "西班牙文 agarrar (抓取)",
+    "抓取"
+  ],
+  [
+    "root-agenda",
+    "root",
+    "agenda-",
+    "西班牙文 agenda (計畫本、規劃師)",
+    "計畫本、規劃師"
+  ],
+  [
+    "root-agobi",
+    "root",
+    "agobi-",
+    "西班牙文 agobiado (不知所措的)",
+    "不知所措的"
+  ],
+  [
+    "root-agon",
+    "root",
+    "agon-",
+    "西班牙文 protagonista (主角、汽車)",
+    "主角、汽車"
+  ],
+  [
+    "root-agosto",
+    "root",
+    "agosto-",
+    "西班牙文 agosto (八月)",
+    "八月"
+  ],
+  [
+    "root-ah",
+    "root",
+    "ah-",
+    "西班牙文 ah (啊)",
+    "啊"
+  ],
+  [
+    "root-ahi",
+    "root",
+    "ahi-",
+    "西班牙文 ahí (那裡)",
+    "那裡"
+  ],
+  [
+    "root-ahora",
+    "root",
+    "ahora-",
+    "西班牙文 ahora (現在)",
+    "現在"
+  ],
+  [
+    "root-ahorr",
+    "root",
+    "ahorr-",
+    "西班牙文 ahorrar (拯救、儲存)",
+    "拯救、儲存、存錢"
+  ],
+  [
+    "root-ajedrez",
+    "root",
+    "ajedrez-",
+    "西班牙文 ajedrez (西洋棋)",
+    "西洋棋"
+  ],
+  [
+    "root-ajetre",
+    "root",
+    "ajetre-",
+    "西班牙文 ajetreado (忙碌的)",
+    "忙碌的"
+  ],
+  [
+    "root-ajo",
+    "root",
+    "ajo-",
+    "西班牙文 ajo (大蒜)",
+    "大蒜"
+  ],
+  [
+    "root-ajust",
+    "root",
+    "ajust-",
+    "西班牙文 ajustar (調整)",
+    "調整"
+  ],
+  [
+    "root-al",
+    "root",
+    "al-",
+    "西班牙文 al (這、那)",
+    "這、那"
+  ],
+  [
+    "root-alambr",
+    "root",
+    "alambr-",
+    "西班牙文 alámbrico (有線的)",
+    "有線的"
+  ],
+  [
+    "root-alarm",
+    "root",
+    "alarm-",
+    "西班牙文 alarmar (驚動、使驚慌)",
+    "驚動、使驚慌"
+  ],
+  [
+    "root-alarma",
+    "root",
+    "alarma-",
+    "西班牙文 alarma (警報、鬧鐘)",
+    "警報、鬧鐘"
+  ],
+  [
+    "root-alcaldia",
+    "root",
+    "alcaldia-",
+    "西班牙文 alcaldía (市政廳)",
+    "市政廳"
+  ],
+  [
+    "root-alcanz",
+    "root",
+    "alcanz-",
+    "西班牙文 alcanzar (到達、伸手觸及)",
+    "到達、伸手觸及"
+  ],
+  [
+    "root-alcohol",
+    "root",
+    "alcohol-",
+    "西班牙文 alcohol (酒精、酒)",
+    "酒精、酒"
+  ],
+  [
+    "root-alegr",
+    "root",
+    "alegr-",
+    "西班牙文 alegrarse (感到快樂、喜悅)",
+    "感到快樂、喜悅、振作起來"
+  ],
+  [
+    "root-aleman",
+    "root",
+    "aleman-",
+    "西班牙文 alemán (德語、德國的)",
+    "德語、德國的、德國"
+  ],
+  [
+    "root-alerg",
+    "root",
+    "alerg-",
+    "西班牙文 alergia (過敏、過敏的)",
+    "過敏、過敏的"
+  ],
+  [
+    "root-alexa",
+    "root",
+    "alexa-",
+    "西班牙文 Alexa (亞歷克莎)",
+    "亞歷克莎"
+  ],
+  [
+    "root-alfombra",
+    "root",
+    "alfombra-",
+    "西班牙文 alfombra (地毯、小地毯)",
+    "地毯、小地毯"
+  ],
+  [
+    "root-alla",
+    "root",
+    "alla-",
+    "西班牙文 allá (那裡)",
+    "那裡"
+  ],
+  [
+    "root-alli",
+    "root",
+    "alli-",
+    "西班牙文 allí (那裡)",
+    "那裡"
+  ],
+  [
+    "root-almacen",
+    "root",
+    "almacen-",
+    "西班牙文 almacén (商店、儲存)",
+    "商店、儲存"
+  ],
+  [
+    "root-almendra",
+    "root",
+    "almendra-",
+    "西班牙文 almendra (杏仁)",
+    "杏仁"
+  ],
+  [
+    "root-almoh",
+    "root",
+    "almoh-",
+    "西班牙文 almohada (枕頭)",
+    "枕頭"
+  ],
+  [
+    "root-almorz",
+    "root",
+    "almorz-",
+    "西班牙文 almorzar (吃午餐)",
+    "吃午餐"
+  ],
+  [
+    "root-almuerzo",
+    "root",
+    "almuerzo-",
+    "西班牙文 almuerzo (午餐)",
+    "午餐"
+  ],
+  [
+    "root-alquil",
+    "root",
+    "alquil-",
+    "西班牙文 alquilar (租借)",
+    "租借"
+  ],
+  [
+    "root-alquiler",
+    "root",
+    "alquiler-",
+    "西班牙文 alquiler (租賃)",
+    "租賃"
+  ],
+  [
+    "root-alumbr",
+    "root",
+    "alumbr-",
+    "西班牙文 alumbrado (照明)",
+    "照明"
+  ],
+  [
+    "root-alumno",
+    "root",
+    "alumno-",
+    "西班牙文 alumno (學生)",
+    "學生"
+  ],
+  [
+    "root-alz",
+    "root",
+    "alz-",
+    "西班牙文 alzar (舉起、電梯)",
+    "舉起、電梯"
+  ],
+  [
+    "root-alza",
+    "root",
+    "alza-",
+    "西班牙文 alza (上升)",
+    "上升"
+  ],
+  [
+    "root-amar",
+    "root",
+    "amar-",
+    "西班牙文 amarillo (黃色)",
+    "黃色"
+  ],
+  [
+    "root-amargo",
+    "root",
+    "amargo-",
+    "西班牙文 amargo (苦的)",
+    "苦的"
+  ],
+  [
+    "root-ambos",
+    "root",
+    "ambos-",
+    "西班牙文 ambos (兩者都)",
+    "兩者都"
+  ],
+  [
+    "root-amenaz",
+    "root",
+    "amenaz-",
+    "西班牙文 amenaza (威脅、恐嚇)",
+    "威脅、恐嚇"
+  ],
+  [
+    "root-americ",
+    "root",
+    "americ-",
+    "西班牙文 americano (美國的、美國人)",
+    "美國的、美國人"
+  ],
+  [
+    "root-amic",
+    "root",
+    "amic-",
+    "西班牙文 amigable (友善的、朋友)",
+    "友善的、朋友"
+  ],
+  [
+    "root-amor",
+    "root",
+    "amor-",
+    "西班牙文 amor (愛)",
+    "愛"
+  ],
+  [
+    "root-ampli",
+    "root",
+    "ampli-",
+    "西班牙文 ampliar (擴展)",
+    "擴展"
+  ],
+  [
+    "root-amuebl",
+    "root",
+    "amuebl-",
+    "西班牙文 amueblado (附家具的)",
+    "附家具的"
+  ],
+  [
+    "root-anad",
+    "root",
+    "anad-",
+    "西班牙文 añadir (增加、相加)",
+    "增加、相加"
+  ],
+  [
+    "root-ancho",
+    "root",
+    "ancho-",
+    "西班牙文 ancho (寬廣的)",
+    "寬廣的"
+  ],
+  [
+    "root-anexo",
+    "root",
+    "anexo-",
+    "西班牙文 anexo (附錄、附屬建築)",
+    "附錄、附屬建築"
+  ],
+  [
+    "root-animo",
+    "root",
+    "animo-",
+    "西班牙文 ánimo (心情)",
+    "心情"
+  ],
+  [
+    "root-ano",
+    "root",
+    "ano-",
+    "西班牙文 año (年)",
+    "年"
+  ],
+  [
+    "root-ante",
+    "root",
+    "ante-",
+    "西班牙文 ante (在…之前)",
+    "在…之前"
+  ],
+  [
+    "root-antes",
+    "root",
+    "antes-",
+    "西班牙文 antes (在…之前)",
+    "在…之前"
+  ],
+  [
+    "root-apar",
+    "root",
+    "apar-",
+    "西班牙文 aparar (伸手去接)",
+    "伸手去接"
+  ],
+  [
+    "root-aparato",
+    "root",
+    "aparato-",
+    "西班牙文 aparato (裝置、設備)",
+    "裝置、設備"
+  ],
+  [
+    "root-aparc",
+    "root",
+    "aparc-",
+    "西班牙文 aparcar (公園、停車)",
+    "公園、停車"
+  ],
+  [
+    "root-apell",
+    "root",
+    "apell-",
+    "西班牙文 apellido (姓氏)",
+    "姓氏"
+  ],
+  [
+    "root-apellid",
+    "root",
+    "apellid-",
+    "西班牙文 apellidarse (姓…)",
+    "姓…"
+  ],
+  [
+    "root-aplaud",
+    "root",
+    "aplaud-",
+    "西班牙文 aplaudir (鼓掌)",
+    "鼓掌"
+  ],
+  [
+    "root-apoy",
+    "root",
+    "apoy-",
+    "西班牙文 apoyar (支持、支援)",
+    "支持、支援"
+  ],
+  [
+    "root-apoyo",
+    "root",
+    "apoyo-",
+    "西班牙文 apoyo (支持、支援)",
+    "支持、支援"
+  ],
+  [
+    "root-aprem",
+    "root",
+    "aprem-",
+    "西班牙文 apremio (緊急)",
+    "緊急"
+  ],
+  [
+    "root-apret",
+    "root",
+    "apret-",
+    "西班牙文 apretar (按壓、新聞界)",
+    "按壓、新聞界"
+  ],
+  [
+    "root-aprovech",
+    "root",
+    "aprovech-",
+    "西班牙文 aprovechar (利用)",
+    "利用"
+  ],
+  [
+    "root-apur",
+    "root",
+    "apur-",
+    "西班牙文 apurado (匆忙地、完成)",
+    "匆忙地、完成、結束"
+  ],
+  [
+    "root-aquel",
+    "root",
+    "aquel-",
+    "西班牙文 aquel (那個)",
+    "那個"
+  ],
+  [
+    "root-aquella",
+    "root",
+    "aquella-",
+    "西班牙文 aquella (那個)",
+    "那個"
+  ],
+  [
+    "root-aquellas",
+    "root",
+    "aquellas-",
+    "西班牙文 aquellas (那些)",
+    "那些"
+  ],
+  [
+    "root-aquello",
+    "root",
+    "aquello-",
+    "西班牙文 aquello (那個)",
+    "那個"
+  ],
+  [
+    "root-aquellos",
+    "root",
+    "aquellos-",
+    "西班牙文 aquellos (那些)",
+    "那些"
+  ],
+  [
+    "root-aqui",
+    "root",
+    "aqui-",
+    "西班牙文 aquí (這裡)",
+    "這裡"
+  ],
+  [
+    "root-ar",
+    "root",
+    "ar-",
+    "西班牙文 arete (耳環)",
+    "耳環"
+  ],
+  [
+    "root-arabe",
+    "root",
+    "arabe-",
+    "西班牙文 árabe (阿拉伯語、阿拉伯的)",
+    "阿拉伯語、阿拉伯的"
+  ],
+  [
+    "root-arancel",
+    "root",
+    "arancel-",
+    "西班牙文 arancel (關稅、費率表)",
+    "關稅、費率表"
+  ],
+  [
+    "root-arbol",
+    "root",
+    "arbol-",
+    "西班牙文 árbol (樹)",
+    "樹"
+  ],
+  [
+    "root-area",
+    "root",
+    "area-",
+    "西班牙文 área (區域、面積)",
+    "區域、面積"
+  ],
+  [
+    "root-arena",
+    "root",
+    "arena-",
+    "西班牙文 arena (沙子)",
+    "沙子"
+  ],
+  [
+    "root-argent",
+    "root",
+    "argent-",
+    "西班牙文 Argentina (阿根廷、阿根廷的)",
+    "阿根廷、阿根廷的、阿根廷人"
+  ],
+  [
+    "root-arregl",
+    "root",
+    "arregl-",
+    "西班牙文 arreglar (修理、固定)",
+    "修理、固定"
+  ],
+  [
+    "root-arrend",
+    "root",
+    "arrend-",
+    "西班牙文 arrendar (租借)",
+    "租借"
+  ],
+  [
+    "root-arriba",
+    "root",
+    "arriba-",
+    "西班牙文 arriba (在上方、向上)",
+    "在上方、向上"
+  ],
+  [
+    "root-arroz",
+    "root",
+    "arroz-",
+    "西班牙文 arroz (米飯)",
+    "米飯"
+  ],
+  [
+    "root-arruga",
+    "root",
+    "arruga-",
+    "西班牙文 arruga (皺紋)",
+    "皺紋"
+  ],
+  [
+    "root-as",
+    "root",
+    "as-",
+    "西班牙文 asar (烘烤、燒烤的)",
+    "烘烤、燒烤的、燒烤"
+  ],
+  [
+    "root-asco",
+    "root",
+    "asco-",
+    "西班牙文 asco (厭惡)",
+    "厭惡"
+  ],
+  [
+    "root-asi",
+    "root",
+    "asi-",
+    "西班牙文 así (像這樣)",
+    "像這樣"
+  ],
+  [
+    "root-asunto",
+    "root",
+    "asunto-",
+    "西班牙文 asunto (議題、發行)",
+    "議題、發行"
+  ],
+  [
+    "root-asust",
+    "root",
+    "asust-",
+    "西班牙文 asustado (害怕的、使驚嚇)",
+    "害怕的、使驚嚇"
+  ],
+  [
+    "root-at",
+    "root",
+    "at-",
+    "西班牙文 atar (綁、繫)",
+    "綁、繫"
+  ],
+  [
+    "root-atasc",
+    "root",
+    "atasc-",
+    "西班牙文 atascar (街區、阻擋)",
+    "街區、阻擋"
+  ],
+  [
+    "root-atasco",
+    "root",
+    "atasco-",
+    "西班牙文 atasco (堵塞、封鎖)",
+    "堵塞、封鎖"
+  ],
+  [
+    "root-atic",
+    "root",
+    "atic-",
+    "西班牙文 ático (閣樓、頂樓)",
+    "閣樓、頂樓"
+  ],
+  [
+    "root-atlet",
+    "root",
+    "atlet-",
+    "西班牙文 atlético (運動的)",
+    "運動的"
+  ],
+  [
+    "root-atun",
+    "root",
+    "atun-",
+    "西班牙文 atún (鮪魚)",
+    "鮪魚"
+  ],
+  [
+    "root-aula",
+    "root",
+    "aula-",
+    "西班牙文 aula (教室)",
+    "教室"
+  ],
+  [
+    "root-aun",
+    "root",
+    "aun-",
+    "西班牙文 aún (仍然、靜止的)",
+    "仍然、靜止的"
+  ],
+  [
+    "root-aunque",
+    "root",
+    "aunque-",
+    "西班牙文 aunque (即使)",
+    "即使"
+  ],
+  [
+    "root-auster",
+    "root",
+    "auster-",
+    "西班牙文 austero (簡樸的、嚴肅的)",
+    "簡樸的、嚴肅的"
+  ],
+  [
+    "root-austral",
+    "root",
+    "austral-",
+    "西班牙文 Australia (澳洲)",
+    "澳洲"
+  ],
+  [
+    "root-autobus",
+    "root",
+    "autobus-",
+    "西班牙文 autobús (公車)",
+    "公車"
+  ],
+  [
+    "root-autonomo",
+    "root",
+    "autonomo-",
+    "西班牙文 autónomo (自治的、自主的)",
+    "自治的、自主的"
+  ],
+  [
+    "root-autor",
+    "root",
+    "autor-",
+    "西班牙文 autor (作者、授權)",
+    "作者、授權、批准"
+  ],
+  [
+    "root-auxil",
+    "root",
+    "auxil-",
+    "西班牙文 auxilio (協助)",
+    "協助"
+  ],
+  [
+    "root-auxiliar",
+    "root",
+    "auxiliar-",
+    "西班牙文 auxiliar (幫助)",
+    "幫助"
+  ],
+  [
+    "root-av",
+    "root",
+    "av-",
+    "西班牙文 aval (保證)",
+    "保證"
+  ],
+  [
+    "root-avance",
+    "root",
+    "avance-",
+    "西班牙文 avance (前進、預付款)",
+    "前進、預付款"
+  ],
+  [
+    "root-avanz",
+    "root",
+    "avanz-",
+    "西班牙文 avanzar (前進、提前)",
+    "前進、提前"
+  ],
+  [
+    "root-aven",
+    "root",
+    "aven-",
+    "西班牙文 avenida (大道)",
+    "大道"
+  ],
+  [
+    "root-averi",
+    "root",
+    "averi-",
+    "西班牙文 averiado (故障的、故障)",
+    "故障的、故障、崩潰"
+  ],
+  [
+    "root-averigu",
+    "root",
+    "averigu-",
+    "西班牙文 averiguar (發現、查明)",
+    "發現、查明"
+  ],
+  [
+    "root-avi",
+    "root",
+    "avi-",
+    "西班牙文 avión (飛機、平面)",
+    "飛機、平面"
+  ],
+  [
+    "root-avis",
+    "root",
+    "avis-",
+    "西班牙文 avisar (警告)",
+    "警告"
+  ],
+  [
+    "root-aviso",
+    "root",
+    "aviso-",
+    "西班牙文 aviso (通知、公告)",
+    "通知、公告"
+  ],
+  [
+    "root-ay",
+    "root",
+    "ay-",
+    "西班牙文 ayer (昨天)",
+    "昨天"
+  ],
+  [
+    "root-ayud",
+    "root",
+    "ayud-",
+    "西班牙文 ayuda (幫助)",
+    "幫助"
+  ],
+  [
+    "root-ayuno",
+    "root",
+    "ayuno-",
+    "西班牙文 ayuno (快速的)",
+    "快速的"
+  ],
+  [
+    "root-azafata",
+    "root",
+    "azafata-",
+    "西班牙文 azafata (空服員)",
+    "空服員"
+  ],
+  [
+    "root-azucar",
+    "root",
+    "azucar-",
+    "西班牙文 azúcar (糖)",
+    "糖"
+  ],
+  [
+    "root-azul",
+    "root",
+    "azul-",
+    "西班牙文 azul (藍色的)",
+    "藍色的"
+  ],
+  [
+    "root-baby",
+    "root",
+    "baby-",
+    "西班牙文 baby (嬰兒)",
+    "嬰兒"
+  ],
+  [
+    "root-bachata",
+    "root",
+    "bachata-",
+    "西班牙文 bachata (巴恰塔舞)",
+    "巴恰塔舞"
+  ],
+  [
+    "root-bache",
+    "root",
+    "bache-",
+    "西班牙文 bache (坑洞)",
+    "坑洞"
+  ],
+  [
+    "root-bahia",
+    "root",
+    "bahia-",
+    "西班牙文 bahía (海灣)",
+    "海灣"
+  ],
+  [
+    "root-bail",
+    "root",
+    "bail-",
+    "西班牙文 bailarín (舞者、跳舞)",
+    "舞者、跳舞、舞蹈"
+  ],
+  [
+    "root-baj",
+    "root",
+    "baj-",
+    "西班牙文 abajo (在下面、向下)",
+    "在下面、向下、滴"
+  ],
+  [
+    "root-bal",
+    "root",
+    "bal-",
+    "西班牙文 balón (球)",
+    "球"
+  ],
+  [
+    "root-balc",
+    "root",
+    "balc-",
+    "西班牙文 balcón (陽台)",
+    "陽台"
+  ],
+  [
+    "root-ball",
+    "root",
+    "ball-",
+    "西班牙文 baloncesto (籃球)",
+    "籃球"
+  ],
+  [
+    "root-basquetbol",
+    "root",
+    "basquetbol-",
+    "西班牙文 básquetbol (籃球)",
+    "籃球"
+  ],
+  [
+    "root-basta",
+    "root",
+    "basta-",
+    "西班牙文 basta (足夠的)",
+    "足夠的"
+  ],
+  [
+    "root-bat",
+    "root",
+    "bat-",
+    "西班牙文 batir (擊敗、跳動)",
+    "擊敗、跳動、打發的"
+  ],
+  [
+    "root-bay",
+    "root",
+    "bay-",
+    "西班牙文 bayeta (布料)",
+    "布料"
+  ],
+  [
+    "root-bañ",
+    "root",
+    "bañ-",
+    "西班牙文 bañador (泳衣、洗澡)",
+    "泳衣、洗澡、浴缸"
+  ],
+  [
+    "root-bec",
+    "root",
+    "bec-",
+    "西班牙文 beca (獎學金)",
+    "獎學金"
+  ],
+  [
+    "root-beisbol",
+    "root",
+    "beisbol-",
+    "西班牙文 béisbol (棒球)",
+    "棒球"
+  ],
+  [
+    "root-berenjena",
+    "root",
+    "berenjena-",
+    "西班牙文 berenjena (茄子)",
+    "茄子"
+  ],
+  [
+    "root-bes",
+    "root",
+    "bes-",
+    "西班牙文 besar (親吻)",
+    "親吻"
+  ],
+  [
+    "root-beso",
+    "root",
+    "beso-",
+    "西班牙文 beso (吻)",
+    "吻"
+  ],
+  [
+    "root-besos",
+    "root",
+    "besos-",
+    "西班牙文 besos (親吻)",
+    "親吻"
+  ],
+  [
+    "root-bici",
+    "root",
+    "bici-",
+    "西班牙文 bici (腳踏車)",
+    "腳踏車"
+  ],
+  [
+    "root-bien",
+    "root",
+    "bien-",
+    "西班牙文 bien (好地、井)",
+    "好地、井"
+  ],
+  [
+    "root-bingo",
+    "root",
+    "bingo-",
+    "西班牙文 bingo (賓果遊戲)",
+    "賓果遊戲"
+  ],
+  [
+    "root-blando",
+    "root",
+    "blando-",
+    "西班牙文 blando (柔軟的)",
+    "柔軟的"
+  ],
+  [
+    "root-blog",
+    "root",
+    "blog-",
+    "西班牙文 blog (部落格)",
+    "部落格"
+  ],
+  [
+    "root-blusa",
+    "root",
+    "blusa-",
+    "西班牙文 blusa (女式襯衫)",
+    "女式襯衫"
+  ],
+  [
+    "root-boca",
+    "root",
+    "boca-",
+    "西班牙文 boca (嘴巴)",
+    "嘴巴"
+  ],
+  [
+    "root-bocad",
+    "root",
+    "bocad-",
+    "西班牙文 bocadillo (三明治)",
+    "三明治"
+  ],
+  [
+    "root-boda",
+    "root",
+    "boda-",
+    "西班牙文 boda (婚禮)",
+    "婚禮"
+  ],
+  [
+    "root-bola",
+    "root",
+    "bola-",
+    "西班牙文 bola (球)",
+    "球"
+  ],
+  [
+    "root-boletin",
+    "root",
+    "boletin-",
+    "西班牙文 boletín (公告、簡報)",
+    "公告、簡報"
+  ],
+  [
+    "root-boleto",
+    "root",
+    "boleto-",
+    "西班牙文 boleto (票、罰單)",
+    "票、罰單"
+  ],
+  [
+    "root-bon",
+    "root",
+    "bon-",
+    "西班牙文 bonito (漂亮的)",
+    "漂亮的"
+  ],
+  [
+    "root-bono",
+    "root",
+    "bono-",
+    "西班牙文 bono (憑證、代金券)",
+    "憑證、代金券"
+  ],
+  [
+    "root-bonobus",
+    "root",
+    "bonobus-",
+    "西班牙文 bonobús (公車月票)",
+    "公車月票"
+  ],
+  [
+    "root-bord",
+    "root",
+    "bord-",
+    "西班牙文 bordillo (路緣、轉乘)",
+    "路緣、轉乘、換車"
+  ],
+  [
+    "root-borracho",
+    "root",
+    "borracho-",
+    "西班牙文 borracho (喝醉的)",
+    "喝醉的"
+  ],
+  [
+    "root-bosque",
+    "root",
+    "bosque-",
+    "西班牙文 bosque (森林)",
+    "森林"
+  ],
+  [
+    "root-bot",
+    "root",
+    "bot-",
+    "西班牙文 botón (鈕扣、按鈕)",
+    "鈕扣、按鈕"
+  ],
+  [
+    "root-bota",
+    "root",
+    "bota-",
+    "西班牙文 bota (靴子)",
+    "靴子"
+  ],
+  [
+    "root-botella",
+    "root",
+    "botella-",
+    "西班牙文 botella (瓶子)",
+    "瓶子"
+  ],
+  [
+    "root-boxeo",
+    "root",
+    "boxeo-",
+    "西班牙文 boxeo (拳擊)",
+    "拳擊"
+  ],
+  [
+    "root-br",
+    "root",
+    "br-",
+    "西班牙文 brazo (手臂、武器)",
+    "手臂、武器"
+  ],
+  [
+    "root-brava",
+    "root",
+    "brava-",
+    "西班牙文 brava (打架、戰鬥)",
+    "打架、戰鬥"
+  ],
+  [
+    "root-brind",
+    "root",
+    "brind-",
+    "西班牙文 brindar (敬酒、提供)",
+    "敬酒、提供"
+  ],
+  [
+    "root-brocoli",
+    "root",
+    "brocoli-",
+    "西班牙文 brócoli (花椰菜)",
+    "花椰菜"
+  ],
+  [
+    "root-broma",
+    "root",
+    "broma-",
+    "西班牙文 broma (笑話)",
+    "笑話"
+  ],
+  [
+    "root-bruja",
+    "root",
+    "bruja-",
+    "西班牙文 bruja (女巫)",
+    "女巫"
+  ],
+  [
+    "root-bueno",
+    "root",
+    "bueno-",
+    "西班牙文 bueno (好的)",
+    "好的"
+  ],
+  [
+    "root-bufanda",
+    "root",
+    "bufanda-",
+    "西班牙文 bufanda (圍巾)",
+    "圍巾"
+  ],
+  [
+    "root-buho",
+    "root",
+    "buho-",
+    "西班牙文 búho (貓頭鷹)",
+    "貓頭鷹"
+  ],
+  [
+    "root-bungalow",
+    "root",
+    "bungalow-",
+    "西班牙文 bungalow (平房、度假小屋)",
+    "平房、度假小屋"
+  ],
+  [
+    "root-burocrac",
+    "root",
+    "burocrac-",
+    "西班牙文 burocracia (官僚體制)",
+    "官僚體制"
+  ],
+  [
+    "root-burs",
+    "root",
+    "burs-",
+    "西班牙文 bolsas (陰囊、袋子)",
+    "陰囊、袋子、包包"
+  ],
+  [
+    "root-busc",
+    "root",
+    "busc-",
+    "西班牙文 buscar (尋找)",
+    "尋找"
+  ],
+  [
+    "root-buz",
+    "root",
+    "buz-",
+    "西班牙文 buzón (信箱)",
+    "信箱"
+  ],
+  [
+    "root-ca",
+    "root",
+    "ca-",
+    "西班牙文 caer (秋天、落下)",
+    "秋天、落下"
+  ],
+  [
+    "root-caec",
+    "root",
+    "caec-",
+    "西班牙文 ciego (盲的、百葉窗)",
+    "盲的、百葉窗"
+  ],
+  [
+    "root-cafe",
+    "root",
+    "cafe-",
+    "西班牙文 café (咖啡)",
+    "咖啡"
+  ],
+  [
+    "root-cag",
+    "root",
+    "cag-",
+    "西班牙文 cagar (排便)",
+    "排便"
+  ],
+  [
+    "root-caj",
+    "root",
+    "caj-",
+    "西班牙文 cajón (抽屜)",
+    "抽屜"
+  ],
+  [
+    "root-caja",
+    "root",
+    "caja-",
+    "西班牙文 caja (盒子、箱子)",
+    "盒子、箱子"
+  ],
+  [
+    "root-cama",
+    "root",
+    "cama-",
+    "西班牙文 cama (床)",
+    "床"
+  ],
+  [
+    "root-cambi",
+    "root",
+    "cambi-",
+    "西班牙文 cambiarse (改變、更換)",
+    "改變、更換、變化"
+  ],
+  [
+    "root-camer",
+    "root",
+    "camer-",
+    "西班牙文 cámara (相機、蝦子)",
+    "相機、蝦子、室"
+  ],
+  [
+    "root-cami",
+    "root",
+    "cami-",
+    "西班牙文 camión (卡車)",
+    "卡車"
+  ],
+  [
+    "root-camin",
+    "root",
+    "camin-",
+    "西班牙文 caminata (健行、道路)",
+    "健行、道路、公路"
+  ],
+  [
+    "root-camis",
+    "root",
+    "camis-",
+    "西班牙文 camiseta (襯衫、T恤)",
+    "襯衫、T恤"
+  ],
+  [
+    "root-camisa",
+    "root",
+    "camisa-",
+    "西班牙文 camisa (襯衫)",
+    "襯衫"
+  ],
+  [
+    "root-can",
+    "root",
+    "can-",
+    "西班牙文 canal (運河、頻道)",
+    "運河、頻道"
+  ],
+  [
+    "root-cana",
+    "root",
+    "cana-",
+    "西班牙文 cana (白髮、手杖)",
+    "白髮、手杖、甘蔗"
+  ],
+  [
+    "root-canadi",
+    "root",
+    "canadi-",
+    "西班牙文 canadiense (加拿大的、加拿大人)",
+    "加拿大的、加拿大人"
+  ],
+  [
+    "root-cancel",
+    "root",
+    "cancel-",
+    "西班牙文 cancelar (取消)",
+    "取消"
+  ],
+  [
+    "root-canguro",
+    "root",
+    "canguro-",
+    "西班牙文 canguro (袋鼠)",
+    "袋鼠"
+  ],
+  [
+    "root-canon",
+    "root",
+    "canon-",
+    "西班牙文 canon (準則、正典)",
+    "準則、正典"
+  ],
+  [
+    "root-cans",
+    "root",
+    "cans-",
+    "西班牙文 cansancio (疲勞、變累)",
+    "疲勞、變累、累的"
+  ],
+  [
+    "root-caos",
+    "root",
+    "caos-",
+    "西班牙文 caos (混亂)",
+    "混亂"
+  ],
+  [
+    "root-cara",
+    "root",
+    "cara-",
+    "西班牙文 cara (臉、面對)",
+    "臉、面對"
+  ],
+  [
+    "root-caracol",
+    "root",
+    "caracol-",
+    "西班牙文 caracol (蝸牛)",
+    "蝸牛"
+  ],
+  [
+    "root-caracter",
+    "root",
+    "caracter-",
+    "西班牙文 carácter (性格、角色)",
+    "性格、角色、字元"
+  ],
+  [
+    "root-carcel",
+    "root",
+    "carcel-",
+    "西班牙文 cárcel (監獄)",
+    "監獄"
+  ],
+  [
+    "root-card",
+    "root",
+    "card-",
+    "西班牙文 cardio (有氧運動)",
+    "有氧運動"
+  ],
+  [
+    "root-carg",
+    "root",
+    "carg-",
+    "西班牙文 cargar (裝載、載入)",
+    "裝載、載入、費用"
+  ],
+  [
+    "root-carga",
+    "root",
+    "carga-",
+    "西班牙文 carga (貨物)",
+    "貨物"
+  ],
+  [
+    "root-cargo",
+    "root",
+    "cargo-",
+    "西班牙文 cargo (費用、充電)",
+    "費用、充電、指控"
+  ],
+  [
+    "root-caro",
+    "root",
+    "caro-",
+    "西班牙文 caro (昂貴的)",
+    "昂貴的"
+  ],
+  [
+    "root-carp",
+    "root",
+    "carp-",
+    "西班牙文 carpeta (資料夾)",
+    "資料夾"
+  ],
+  [
+    "root-carr",
+    "root",
+    "carr-",
+    "西班牙文 carrito (手推車、購物車)",
+    "手推車、購物車"
+  ],
+  [
+    "root-carril",
+    "root",
+    "carril-",
+    "西班牙文 carril (車道、小巷)",
+    "車道、小巷、軌道"
+  ],
+  [
+    "root-cas",
+    "root",
+    "cas-",
+    "西班牙文 casilla (格子、方框)",
+    "格子、方框、信箱"
+  ],
+  [
+    "root-castig",
+    "root",
+    "castig-",
+    "西班牙文 castigar (懲罰)",
+    "懲罰"
+  ],
+  [
+    "root-catalogo",
+    "root",
+    "catalogo-",
+    "西班牙文 catálogo (目錄、型錄)",
+    "目錄、型錄"
+  ],
+  [
+    "root-catedr",
+    "root",
+    "catedr-",
+    "西班牙文 catedral (大教堂)",
+    "大教堂"
+  ],
+  [
+    "root-categoria",
+    "root",
+    "categoria-",
+    "西班牙文 categoría (類別、範疇)",
+    "類別、範疇"
+  ],
+  [
+    "root-catol",
+    "root",
+    "catol-",
+    "西班牙文 católico (天主教的、天主教徒)",
+    "天主教的、天主教徒"
+  ],
+  [
+    "root-catorce",
+    "root",
+    "catorce-",
+    "西班牙文 catorce (十四)",
+    "十四"
+  ],
+  [
+    "root-cauce",
+    "root",
+    "cauce-",
+    "西班牙文 cauce (河床)",
+    "河床"
+  ],
+  [
+    "root-causa",
+    "root",
+    "causa-",
+    "西班牙文 causa (原因、引起)",
+    "原因、引起"
+  ],
+  [
+    "root-cazo",
+    "root",
+    "cazo-",
+    "西班牙文 cazo (平底深鍋)",
+    "平底深鍋"
+  ],
+  [
+    "root-cebolla",
+    "root",
+    "cebolla-",
+    "西班牙文 cebolla (洋蔥)",
+    "洋蔥"
+  ],
+  [
+    "root-cen",
+    "root",
+    "cen-",
+    "西班牙文 cenar (吃晚餐)",
+    "吃晚餐"
+  ],
+  [
+    "root-cena",
+    "root",
+    "cena-",
+    "西班牙文 cena (晚餐)",
+    "晚餐"
+  ],
+  [
+    "root-cept",
+    "root",
+    "cept-",
+    "西班牙文 exceptuar (排除、除外)",
+    "排除、除外"
+  ],
+  [
+    "root-cerdo",
+    "root",
+    "cerdo-",
+    "西班牙文 cerdo (豬)",
+    "豬"
+  ],
+  [
+    "root-cere",
+    "root",
+    "cere-",
+    "西班牙文 cereal (穀物、麥片)",
+    "穀物、麥片"
+  ],
+  [
+    "root-cerebr",
+    "root",
+    "cerebr-",
+    "西班牙文 cerebro (大腦、頭腦)",
+    "大腦、頭腦"
+  ],
+  [
+    "root-cero",
+    "root",
+    "cero-",
+    "西班牙文 cero (零)",
+    "零"
+  ],
+  [
+    "root-ch",
+    "root",
+    "ch-",
+    "西班牙文 chico (小孩、卵石)",
+    "小孩、卵石、中文"
+  ],
+  [
+    "root-chale",
+    "root",
+    "chale-",
+    "西班牙文 ¡Chale! (該死！、真討厭！)",
+    "該死！、真討厭！"
+  ],
+  [
+    "root-chaleco",
+    "root",
+    "chaleco-",
+    "西班牙文 chaleco (背心)",
+    "背心"
+  ],
+  [
+    "root-chalet",
+    "root",
+    "chalet-",
+    "西班牙文 chalet (房子)",
+    "房子"
+  ],
+  [
+    "root-champan",
+    "root",
+    "champan-",
+    "西班牙文 champán (香檳)",
+    "香檳"
+  ],
+  [
+    "root-champin",
+    "root",
+    "champin-",
+    "西班牙文 champiñón (蘑菇)",
+    "蘑菇"
+  ],
+  [
+    "root-champu",
+    "root",
+    "champu-",
+    "西班牙文 champú (洗髮精)",
+    "洗髮精"
+  ],
+  [
+    "root-chaqu",
+    "root",
+    "chaqu-",
+    "西班牙文 chaqueta (夾克)",
+    "夾克"
+  ],
+  [
+    "root-charco",
+    "root",
+    "charco-",
+    "西班牙文 charco (水坑)",
+    "水坑"
+  ],
+  [
+    "root-charl",
+    "root",
+    "charl-",
+    "西班牙文 charlar (聊天)",
+    "聊天"
+  ],
+  [
+    "root-chat",
+    "root",
+    "chat-",
+    "西班牙文 chat (聊天室)",
+    "聊天室"
+  ],
+  [
+    "root-chate",
+    "root",
+    "chate-",
+    "西班牙文 chatear (聊天)",
+    "聊天"
+  ],
+  [
+    "root-chaz",
+    "root",
+    "chaz-",
+    "西班牙文 rechazar (拒絕、排斥)",
+    "拒絕、排斥"
+  ],
+  [
+    "root-chef",
+    "root",
+    "chef-",
+    "西班牙文 chef (主廚)",
+    "主廚"
+  ],
+  [
+    "root-cheque",
+    "root",
+    "cheque-",
+    "西班牙文 cheque (支票、檢查)",
+    "支票、檢查"
+  ],
+  [
+    "root-chicharo",
+    "root",
+    "chicharo-",
+    "西班牙文 chícharo (豌豆)",
+    "豌豆"
+  ],
+  [
+    "root-chicle",
+    "root",
+    "chicle-",
+    "西班牙文 chicle (口香糖)",
+    "口香糖"
+  ],
+  [
+    "root-chile",
+    "root",
+    "chile-",
+    "西班牙文 chile (辣椒)",
+    "辣椒"
+  ],
+  [
+    "root-chileno",
+    "root",
+    "chileno-",
+    "西班牙文 chileno (智利的、智利人)",
+    "智利的、智利人"
+  ],
+  [
+    "root-chimenea",
+    "root",
+    "chimenea-",
+    "西班牙文 chimenea (壁爐)",
+    "壁爐"
+  ],
+  [
+    "root-chisme",
+    "root",
+    "chisme-",
+    "西班牙文 chisme (八卦、閒話)",
+    "八卦、閒話"
+  ],
+  [
+    "root-choc",
+    "root",
+    "choc-",
+    "西班牙文 chocar (撞擊、當機)",
+    "撞擊、當機"
+  ],
+  [
+    "root-chocolate",
+    "root",
+    "chocolate-",
+    "西班牙文 chocolate (巧克力)",
+    "巧克力"
+  ],
+  [
+    "root-chorizo",
+    "root",
+    "chorizo-",
+    "西班牙文 chorizo (西班牙香腸、香腸)",
+    "西班牙香腸、香腸"
+  ],
+  [
+    "root-christmas",
+    "root",
+    "christmas-",
+    "西班牙文 christmas (聖誕賀卡)",
+    "聖誕賀卡"
+  ],
+  [
+    "root-chubasc",
+    "root",
+    "chubasc-",
+    "西班牙文 chubasco (陣雨、驟雨)",
+    "陣雨、驟雨"
+  ],
+  [
+    "root-chul",
+    "root",
+    "chul-",
+    "西班牙文 chuleta (排骨、砍)",
+    "排骨、砍"
+  ],
+  [
+    "root-chulo",
+    "root",
+    "chulo-",
+    "西班牙文 chulo (涼爽的、酷的)",
+    "涼爽的、酷的"
+  ],
+  [
+    "root-chup",
+    "root",
+    "chup-",
+    "西班牙文 chupar (吸吮)",
+    "吸吮"
+  ],
+  [
+    "root-cicatriz",
+    "root",
+    "cicatriz-",
+    "西班牙文 cicatriz (疤痕)",
+    "疤痕"
+  ],
+  [
+    "root-ciervo",
+    "root",
+    "ciervo-",
+    "西班牙文 ciervo (鹿)",
+    "鹿"
+  ],
+  [
+    "root-cil",
+    "root",
+    "cil-",
+    "西班牙文 ceja (眉毛)",
+    "眉毛"
+  ],
+  [
+    "root-cilantro",
+    "root",
+    "cilantro-",
+    "西班牙文 cilantro (香菜)",
+    "香菜"
+  ],
+  [
+    "root-cinco",
+    "root",
+    "cinco-",
+    "西班牙文 cinco (五)",
+    "五"
+  ],
+  [
+    "root-cincuenta",
+    "root",
+    "cincuenta-",
+    "西班牙文 cincuenta (五十)",
+    "五十"
+  ],
+  [
+    "root-cine",
+    "root",
+    "cine-",
+    "西班牙文 cine (電影院)",
+    "電影院"
+  ],
+  [
+    "root-ciruela",
+    "root",
+    "ciruela-",
+    "西班牙文 ciruela (李子、梅子)",
+    "李子、梅子"
+  ],
+  [
+    "root-cis",
+    "root",
+    "cis-",
+    "西班牙文 preciso (精確的、必要的)",
+    "精確的、必要的"
+  ],
+  [
+    "root-clas",
+    "root",
+    "clas-",
+    "西班牙文 clásico (古典的)",
+    "古典的"
+  ],
+  [
+    "root-clase",
+    "root",
+    "clase-",
+    "西班牙文 clase (種類、仁慈的)",
+    "種類、仁慈的、班級"
+  ],
+  [
+    "root-clausula",
+    "root",
+    "clausula-",
+    "西班牙文 cláusula (條款、子句)",
+    "條款、子句"
+  ],
+  [
+    "root-clave",
+    "root",
+    "clave-",
+    "西班牙文 clave (鑰匙、關鍵)",
+    "鑰匙、關鍵"
+  ],
+  [
+    "root-clima",
+    "root",
+    "clima-",
+    "西班牙文 clima (氣候)",
+    "氣候"
+  ],
+  [
+    "root-club",
+    "root",
+    "club-",
+    "西班牙文 club (俱樂部、社團)",
+    "俱樂部、社團"
+  ],
+  [
+    "root-clud",
+    "root",
+    "clud-",
+    "西班牙文 incluir (包含、包括)",
+    "包含、包括"
+  ],
+  [
+    "root-cobr",
+    "root",
+    "cobr-",
+    "西班牙文 cobrar (收費)",
+    "收費"
+  ],
+  [
+    "root-cobro",
+    "root",
+    "cobro-",
+    "西班牙文 cobro (兌現)",
+    "兌現"
+  ],
+  [
+    "root-coc",
+    "root",
+    "coc-",
+    "西班牙文 cocido (煮熟的、烹飪)",
+    "煮熟的、烹飪"
+  ],
+  [
+    "root-coche",
+    "root",
+    "coche-",
+    "西班牙文 coche (汽車)",
+    "汽車"
+  ],
+  [
+    "root-cocin",
+    "root",
+    "cocin-",
+    "西班牙文 cocina (廚房)",
+    "廚房"
+  ],
+  [
+    "root-coco",
+    "root",
+    "coco-",
+    "西班牙文 coco (椰子)",
+    "椰子"
+  ],
+  [
+    "root-coctel",
+    "root",
+    "coctel-",
+    "西班牙文 cóctel (雞尾酒)",
+    "雞尾酒"
+  ],
+  [
+    "root-codigo",
+    "root",
+    "codigo-",
+    "西班牙文 código (代碼、密碼)",
+    "代碼、密碼、法典"
+  ],
+  [
+    "root-codo",
+    "root",
+    "codo-",
+    "西班牙文 codo (手肘)",
+    "手肘"
+  ],
+  [
+    "root-cog",
+    "root",
+    "cog-",
+    "西班牙文 escoger (選擇、拿)",
+    "選擇、拿、取"
+  ],
+  [
+    "root-con",
+    "root",
+    "con-",
+    "西班牙文 con (和、用)",
+    "和、用"
+  ],
+  [
+    "root-condicion",
+    "root",
+    "condicion-",
+    "西班牙文 acondicionar (調整、整備)",
+    "調整、整備、裝空調"
+  ],
+  [
+    "root-conejo",
+    "root",
+    "conejo-",
+    "西班牙文 conejo (兔子)",
+    "兔子"
+  ],
+  [
+    "root-conflicto",
+    "root",
+    "conflicto-",
+    "西班牙文 conflicto (衝突)",
+    "衝突"
+  ],
+  [
+    "root-consejo",
+    "root",
+    "consejo-",
+    "西班牙文 consejo (建議、忠告)",
+    "建議、忠告"
+  ],
+  [
+    "root-consulta",
+    "root",
+    "consulta-",
+    "西班牙文 consulta (諮詢、會診)",
+    "諮詢、會診"
+  ],
+  [
+    "root-cont",
+    "root",
+    "cont-",
+    "西班牙文 control (控制、計算)",
+    "控制、計算、數數"
+  ],
+  [
+    "root-copa",
+    "root",
+    "copa-",
+    "西班牙文 copa (玻璃、玻璃杯)",
+    "玻璃、玻璃杯"
+  ],
+  [
+    "root-cort",
+    "root",
+    "cort-",
+    "西班牙文 cortina (窗簾、切)",
+    "窗簾、切、傷口"
+  ],
+  [
+    "root-cos",
+    "root",
+    "cos-",
+    "西班牙文 coser (縫紉)",
+    "縫紉"
+  ],
+  [
+    "root-cosa",
+    "root",
+    "cosa-",
+    "西班牙文 cosa (東西、事情)",
+    "東西、事情"
+  ],
+  [
+    "root-cosas",
+    "root",
+    "cosas-",
+    "西班牙文 cosas (事物)",
+    "事物"
+  ],
+  [
+    "root-cotill",
+    "root",
+    "cotill-",
+    "西班牙文 cotillear (八卦、閒聊)",
+    "八卦、閒聊"
+  ],
+  [
+    "root-cox",
+    "root",
+    "cox-",
+    "西班牙文 cojín (靠墊、坐墊)",
+    "靠墊、坐墊"
+  ],
+  [
+    "root-creb",
+    "root",
+    "creb-",
+    "西班牙文 quiebra (破產)",
+    "破產"
+  ],
+  [
+    "root-crem",
+    "root",
+    "crem-",
+    "西班牙文 quemadura (燒傷、灼傷)",
+    "燒傷、灼傷、圖表"
+  ],
+  [
+    "root-cret",
+    "root",
+    "cret-",
+    "西班牙文 secretar (分泌)",
+    "分泌"
+  ],
+  [
+    "root-croqu",
+    "root",
+    "croqu-",
+    "西班牙文 croqueta (炸丸子)",
+    "炸丸子"
+  ],
+  [
+    "root-cruasan",
+    "root",
+    "cruasan-",
+    "西班牙文 cruasán (可頌麵包)",
+    "可頌麵包"
+  ],
+  [
+    "root-crudo",
+    "root",
+    "crudo-",
+    "西班牙文 crudo (生的、未加工的)",
+    "生的、未加工的"
+  ],
+  [
+    "root-cuadern",
+    "root",
+    "cuadern-",
+    "西班牙文 cuadernillo (小冊子)",
+    "小冊子"
+  ],
+  [
+    "root-cuaderno",
+    "root",
+    "cuaderno-",
+    "西班牙文 cuaderno (筆記本)",
+    "筆記本"
+  ],
+  [
+    "root-cuadra",
+    "root",
+    "cuadra-",
+    "西班牙文 cuadra (街區、阻擋)",
+    "街區、阻擋"
+  ],
+  [
+    "root-cuadro",
+    "root",
+    "cuadro-",
+    "西班牙文 cuadro (繪畫、油畫)",
+    "繪畫、油畫"
+  ],
+  [
+    "root-cuadros",
+    "root",
+    "cuadros-",
+    "西班牙文 cuadros (女用內褲)",
+    "女用內褲"
+  ],
+  [
+    "root-cual",
+    "root",
+    "cual-",
+    "西班牙文 cuál (哪一個)",
+    "哪一個"
+  ],
+  [
+    "root-cuando",
+    "root",
+    "cuando-",
+    "西班牙文 cuándo (何時)",
+    "何時"
+  ],
+  [
+    "root-cuantia",
+    "root",
+    "cuantia-",
+    "西班牙文 cuantía (數量)",
+    "數量"
+  ],
+  [
+    "root-cuanto",
+    "root",
+    "cuanto-",
+    "西班牙文 cuanto (和…一樣多、多少)",
+    "和…一樣多、多少"
+  ],
+  [
+    "root-cuarenta",
+    "root",
+    "cuarenta-",
+    "西班牙文 cuarenta (四十)",
+    "四十"
+  ],
+  [
+    "root-cuarta",
+    "root",
+    "cuarta-",
+    "西班牙文 cuarta (四檔)",
+    "四檔"
+  ],
+  [
+    "root-cuarto",
+    "root",
+    "cuarto-",
+    "西班牙文 cuarto (第四、房間)",
+    "第四、房間、空間"
+  ],
+  [
+    "root-cuatro",
+    "root",
+    "cuatro-",
+    "西班牙文 cuatro (四)",
+    "四"
+  ],
+  [
+    "root-cuch",
+    "root",
+    "cuch-",
+    "西班牙文 cuchilla (刀片、葉片)",
+    "刀片、葉片、刀"
+  ],
+  [
+    "root-cuchar",
+    "root",
+    "cuchar-",
+    "西班牙文 cucharilla (茶匙)",
+    "茶匙"
+  ],
+  [
+    "root-cuchara",
+    "root",
+    "cuchara-",
+    "西班牙文 cuchara (湯匙)",
+    "湯匙"
+  ],
+  [
+    "root-cuello",
+    "root",
+    "cuello-",
+    "西班牙文 cuello (脖子)",
+    "脖子"
+  ],
+  [
+    "root-cuenta",
+    "root",
+    "cuenta-",
+    "西班牙文 cuenta (支票、檢查)",
+    "支票、檢查"
+  ],
+  [
+    "root-cuento",
+    "root",
+    "cuento-",
+    "西班牙文 cuento (故事)",
+    "故事"
+  ],
+  [
+    "root-cuid",
+    "root",
+    "cuid-",
+    "西班牙文 cuidado (照顧、關心)",
+    "照顧、關心"
+  ],
+  [
+    "root-cumpl",
+    "root",
+    "cumpl-",
+    "西班牙文 cumplir (達成、實現)",
+    "達成、實現"
+  ],
+  [
+    "root-cumpleanos",
+    "root",
+    "cumpleanos-",
+    "西班牙文 cumpleaños (生日)",
+    "生日"
+  ],
+  [
+    "root-cuota",
+    "root",
+    "cuota-",
+    "西班牙文 cuota (費用)",
+    "費用"
+  ],
+  [
+    "root-cuper",
+    "root",
+    "cuper-",
+    "西班牙文 recuperar (恢復、找回)",
+    "恢復、找回"
+  ],
+  [
+    "root-custod",
+    "root",
+    "custod-",
+    "西班牙文 custodia (保管)",
+    "保管"
+  ],
+  [
+    "root-cut",
+    "root",
+    "cut-",
+    "西班牙文 cutir (競爭)",
+    "競爭"
+  ],
+  [
+    "root-cutaneo",
+    "root",
+    "cutaneo-",
+    "西班牙文 cutáneo (皮膚)",
+    "皮膚"
+  ],
+  [
+    "root-cutre",
+    "root",
+    "cutre-",
+    "西班牙文 cutre (小氣的)",
+    "小氣的"
+  ],
+  [
+    "root-dan",
+    "root",
+    "dan-",
+    "西班牙文 dañado (損壞的、損害)",
+    "損壞的、損害"
+  ],
+  [
+    "root-dano",
+    "root",
+    "dano-",
+    "西班牙文 daño (損害)",
+    "損害"
+  ],
+  [
+    "root-danza",
+    "root",
+    "danza-",
+    "西班牙文 danza (跳舞、舞蹈)",
+    "跳舞、舞蹈"
+  ],
+  [
+    "root-dar",
+    "root",
+    "dar-",
+    "西班牙文 dar (給)",
+    "給"
+  ],
+  [
+    "root-darse",
+    "root",
+    "darse-",
+    "西班牙文 darse (成長、種植)",
+    "成長、種植"
+  ],
+  [
+    "root-de",
+    "root",
+    "de-",
+    "西班牙文 de (從、來自)",
+    "從、來自"
+  ],
+  [
+    "root-dedo",
+    "root",
+    "dedo-",
+    "西班牙文 dedo (手指)",
+    "手指"
+  ],
+  [
+    "root-del",
+    "root",
+    "del-",
+    "西班牙文 del (…的)",
+    "…的"
+  ],
+  [
+    "root-delfin",
+    "root",
+    "delfin-",
+    "西班牙文 delfín (海豚)",
+    "海豚"
+  ],
+  [
+    "root-desde",
+    "root",
+    "desde-",
+    "西班牙文 desde (自從、因為)",
+    "自從、因為"
+  ],
+  [
+    "root-dese",
+    "root",
+    "dese-",
+    "西班牙文 desear (想要)",
+    "想要"
+  ],
+  [
+    "root-deseo",
+    "root",
+    "deseo-",
+    "西班牙文 deseo (希望、願望)",
+    "希望、願望"
+  ],
+  [
+    "root-desvio",
+    "root",
+    "desvio-",
+    "西班牙文 desvío (繞道)",
+    "繞道"
+  ],
+  [
+    "root-di",
+    "root",
+    "di-",
+    "西班牙文 dieta (飲食、節食)",
+    "飲食、節食"
+  ],
+  [
+    "root-dia",
+    "root",
+    "dia-",
+    "西班牙文 día (天、日子)",
+    "天、日子"
+  ],
+  [
+    "root-dialogo",
+    "root",
+    "dialogo-",
+    "西班牙文 diálogo (對話)",
+    "對話"
+  ],
+  [
+    "root-dibuj",
+    "root",
+    "dibuj-",
+    "西班牙文 dibujo (繪畫、素描)",
+    "繪畫、素描、畫畫"
+  ],
+  [
+    "root-dieciocho",
+    "root",
+    "dieciocho-",
+    "西班牙文 dieciocho (十八)",
+    "十八"
+  ],
+  [
+    "root-dieciseis",
+    "root",
+    "dieciseis-",
+    "西班牙文 dieciséis (十六)",
+    "十六"
+  ],
+  [
+    "root-diecisi",
+    "root",
+    "diecisi-",
+    "西班牙文 diecisiete (十七)",
+    "十七"
+  ],
+  [
+    "root-difer",
+    "root",
+    "difer-",
+    "西班牙文 diferencia (差異)",
+    "差異"
+  ],
+  [
+    "root-dificil",
+    "root",
+    "dificil-",
+    "西班牙文 difícil (困難的)",
+    "困難的"
+  ],
+  [
+    "root-digit",
+    "root",
+    "digit-",
+    "西班牙文 digital (數位的)",
+    "數位的"
+  ],
+  [
+    "root-dilig",
+    "root",
+    "dilig-",
+    "西班牙文 diligencia (勤奮)",
+    "勤奮"
+  ],
+  [
+    "root-dime",
+    "root",
+    "dime-",
+    "西班牙文 dime (告訴我)",
+    "告訴我"
+  ],
+  [
+    "root-dinosaur",
+    "root",
+    "dinosaur-",
+    "西班牙文 dinosaurio (恐龍)",
+    "恐龍"
+  ],
+  [
+    "root-diploma",
+    "root",
+    "diploma-",
+    "西班牙文 diploma (文憑)",
+    "文憑"
+  ],
+  [
+    "root-dirig",
+    "root",
+    "dirig-",
+    "西班牙文 dirigir (跑步、經營)",
+    "跑步、經營、走路"
+  ],
+  [
+    "root-disc",
+    "root",
+    "disc-",
+    "西班牙文 tocadiscos (唱片機)",
+    "唱片機"
+  ],
+  [
+    "root-disco",
+    "root",
+    "disco-",
+    "西班牙文 disco (圓盤、光碟)",
+    "圓盤、光碟"
+  ],
+  [
+    "root-diseno",
+    "root",
+    "diseno-",
+    "西班牙文 diseño (設計)",
+    "設計"
+  ],
+  [
+    "root-divorci",
+    "root",
+    "divorci-",
+    "西班牙文 divorciarse (離婚)",
+    "離婚"
+  ],
+  [
+    "root-dj",
+    "root",
+    "dj-",
+    "西班牙文 DJ (唱片騎師)",
+    "唱片騎師"
+  ],
+  [
+    "root-doble",
+    "root",
+    "doble-",
+    "西班牙文 doble (雙倍的)",
+    "雙倍的"
+  ],
+  [
+    "root-dos",
+    "root",
+    "dos-",
+    "西班牙文 dos (二)",
+    "二"
+  ],
+  [
+    "root-dosis",
+    "root",
+    "dosis-",
+    "西班牙文 dosis (劑量)",
+    "劑量"
+  ],
+  [
+    "root-drama",
+    "root",
+    "drama-",
+    "西班牙文 drama (戲劇)",
+    "戲劇"
+  ],
+  [
+    "root-droga",
+    "root",
+    "droga-",
+    "西班牙文 droga (藥物、毒品)",
+    "藥物、毒品"
+  ],
+  [
+    "root-dud",
+    "root",
+    "dud-",
+    "西班牙文 dudar (懷疑)",
+    "懷疑"
+  ],
+  [
+    "root-duda",
+    "root",
+    "duda-",
+    "西班牙文 duda (懷疑)",
+    "懷疑"
+  ],
+  [
+    "root-dulce",
+    "root",
+    "dulce-",
+    "西班牙文 dulce (糖果、甜的)",
+    "糖果、甜的"
+  ],
+  [
+    "root-dulces",
+    "root",
+    "dulces-",
+    "西班牙文 dulces (甜食)",
+    "甜食"
+  ],
+  [
+    "root-duplex",
+    "root",
+    "duplex-",
+    "西班牙文 dúplex (樓中樓、雙工的)",
+    "樓中樓、雙工的"
+  ],
+  [
+    "root-e",
+    "root",
+    "e-",
+    "西班牙文 e (和、與)",
+    "和、與"
+  ],
+  [
+    "root-edad",
+    "root",
+    "edad-",
+    "西班牙文 edad (年齡、時代)",
+    "年齡、時代"
+  ],
+  [
+    "root-edif",
+    "root",
+    "edif-",
+    "西班牙文 edificio (建築物)",
+    "建築物"
+  ],
+  [
+    "root-edred",
+    "root",
+    "edred-",
+    "西班牙文 edredón (羽絨被)",
+    "羽絨被"
+  ],
+  [
+    "root-educ",
+    "root",
+    "educ-",
+    "西班牙文 educado (有禮貌的、教育)",
+    "有禮貌的、教育"
+  ],
+  [
+    "root-efecto",
+    "root",
+    "efecto-",
+    "西班牙文 efecto (效果、影響)",
+    "效果、影響"
+  ],
+  [
+    "root-efimer",
+    "root",
+    "efimer-",
+    "西班牙文 efímera (蜉蝣、短暫的)",
+    "蜉蝣、短暫的"
+  ],
+  [
+    "root-eh",
+    "root",
+    "eh-",
+    "西班牙文 eh (嘿)",
+    "嘿"
+  ],
+  [
+    "root-ejemplar",
+    "root",
+    "ejemplar-",
+    "西班牙文 ejemplar (模範的)",
+    "模範的"
+  ],
+  [
+    "root-ejemplo",
+    "root",
+    "ejemplo-",
+    "西班牙文 ejemplo (例子)",
+    "例子"
+  ],
+  [
+    "root-ejerc",
+    "root",
+    "ejerc-",
+    "西班牙文 ejercer (練習、實踐)",
+    "練習、實踐、軍隊"
+  ],
+  [
+    "root-el",
+    "root",
+    "el-",
+    "西班牙文 el (這、那)",
+    "這、那、他"
+  ],
+  [
+    "root-elast",
+    "root",
+    "elast-",
+    "西班牙文 elástico (有彈性的)",
+    "有彈性的"
+  ],
+  [
+    "root-eleg",
+    "root",
+    "eleg-",
+    "西班牙文 elegir (選擇、優雅的)",
+    "選擇、優雅的"
+  ],
+  [
+    "root-ella",
+    "root",
+    "ella-",
+    "西班牙文 ella (她)",
+    "她"
+  ],
+  [
+    "root-ellas",
+    "root",
+    "ellas-",
+    "西班牙文 ellas (他們)",
+    "他們"
+  ],
+  [
+    "root-ello",
+    "root",
+    "ello-",
+    "西班牙文 ello (它)",
+    "它"
+  ],
+  [
+    "root-ellos",
+    "root",
+    "ellos-",
+    "西班牙文 ellos (他們)",
+    "他們"
+  ],
+  [
+    "root-empleo",
+    "root",
+    "empleo-",
+    "西班牙文 empleo (就業、僱用)",
+    "就業、僱用"
+  ],
+  [
+    "root-en",
+    "root",
+    "en-",
+    "西班牙文 en (在…裡面)",
+    "在…裡面"
+  ],
+  [
+    "root-encima",
+    "root",
+    "encima-",
+    "西班牙文 encima (在上方)",
+    "在上方"
+  ],
+  [
+    "root-enlace",
+    "root",
+    "enlace-",
+    "西班牙文 enlace (連結)",
+    "連結"
+  ],
+  [
+    "root-enter",
+    "root",
+    "enter-",
+    "西班牙文 enterar (通知、使知情)",
+    "通知、使知情"
+  ],
+  [
+    "root-entr",
+    "root",
+    "entr-",
+    "西班牙文 entrada (入口、進入)",
+    "入口、進入、條目"
+  ],
+  [
+    "root-envase",
+    "root",
+    "envase-",
+    "西班牙文 envase (容器、貨櫃)",
+    "容器、貨櫃"
+  ],
+  [
+    "root-envi",
+    "root",
+    "envi-",
+    "西班牙文 envío (遞送、分娩)",
+    "遞送、分娩、寄送"
+  ],
+  [
+    "root-epoca",
+    "root",
+    "epoca-",
+    "西班牙文 época (時期、句號)",
+    "時期、句號"
+  ],
+  [
+    "root-era",
+    "root",
+    "era-",
+    "西班牙文 era (時代)",
+    "時代"
+  ],
+  [
+    "root-esa",
+    "root",
+    "esa-",
+    "西班牙文 esa (那個)",
+    "那個"
+  ],
+  [
+    "root-esas",
+    "root",
+    "esas-",
+    "西班牙文 esas (那些)",
+    "那些"
+  ],
+  [
+    "root-escane",
+    "root",
+    "escane-",
+    "西班牙文 escanear (掃描)",
+    "掃描"
+  ],
+  [
+    "root-escap",
+    "root",
+    "escap-",
+    "西班牙文 escaparse (逃跑、逃脫)",
+    "逃跑、逃脫"
+  ],
+  [
+    "root-escase",
+    "root",
+    "escase-",
+    "西班牙文 escasear (缺乏、稀少)",
+    "缺乏、稀少"
+  ],
+  [
+    "root-escasez",
+    "root",
+    "escasez-",
+    "西班牙文 escasez (短缺)",
+    "短缺"
+  ],
+  [
+    "root-escaso",
+    "root",
+    "escaso-",
+    "西班牙文 escaso (稀缺的)",
+    "稀缺的"
+  ],
+  [
+    "root-escen",
+    "root",
+    "escen-",
+    "西班牙文 escenario (舞台、場景)",
+    "舞台、場景"
+  ],
+  [
+    "root-escoba",
+    "root",
+    "escoba-",
+    "西班牙文 escoba (掃帚)",
+    "掃帚"
+  ],
+  [
+    "root-escond",
+    "root",
+    "escond-",
+    "西班牙文 esconderse (躲藏)",
+    "躲藏"
+  ],
+  [
+    "root-escondite",
+    "root",
+    "escondite-",
+    "西班牙文 escondite (藏身處)",
+    "藏身處"
+  ],
+  [
+    "root-escuch",
+    "root",
+    "escuch-",
+    "西班牙文 escucha (監控、聽)",
+    "監控、聽"
+  ],
+  [
+    "root-escuela",
+    "root",
+    "escuela-",
+    "西班牙文 escuela (學校)",
+    "學校"
+  ],
+  [
+    "root-ese",
+    "root",
+    "ese-",
+    "西班牙文 ese (那個)",
+    "那個"
+  ],
+  [
+    "root-esforz",
+    "root",
+    "esforz-",
+    "西班牙文 esforzar (過濾、拉傷)",
+    "過濾、拉傷、努力"
+  ],
+  [
+    "root-esguince",
+    "root",
+    "esguince-",
+    "西班牙文 esguince (扭傷)",
+    "扭傷"
+  ],
+  [
+    "root-eso",
+    "root",
+    "eso-",
+    "西班牙文 eso (那個)",
+    "那個"
+  ],
+  [
+    "root-esos",
+    "root",
+    "esos-",
+    "西班牙文 esos (那些)",
+    "那些"
+  ],
+  [
+    "root-espac",
+    "root",
+    "espac-",
+    "西班牙文 espacio (空間、太空)",
+    "空間、太空"
+  ],
+  [
+    "root-espalda",
+    "root",
+    "espalda-",
+    "西班牙文 espalda (背部、後面)",
+    "背部、後面"
+  ],
+  [
+    "root-espana",
+    "root",
+    "espana-",
+    "西班牙文 España (西班牙)",
+    "西班牙"
+  ],
+  [
+    "root-espanol",
+    "root",
+    "espanol-",
+    "西班牙文 español (西班牙語、西班牙的)",
+    "西班牙語、西班牙的、西班牙化的"
+  ],
+  [
+    "root-espant",
+    "root",
+    "espant-",
+    "西班牙文 espantar (使驚嚇)",
+    "使驚嚇"
+  ],
+  [
+    "root-esparadrapo",
+    "root",
+    "esparadrapo-",
+    "西班牙文 esparadrapo (醫用膠帶)",
+    "醫用膠帶"
+  ],
+  [
+    "root-espejo",
+    "root",
+    "espejo-",
+    "西班牙文 espejo (鏡子)",
+    "鏡子"
+  ],
+  [
+    "root-esper",
+    "root",
+    "esper-",
+    "西班牙文 esperar (期待、希望)",
+    "期待、希望、等待"
+  ],
+  [
+    "root-espinaca",
+    "root",
+    "espinaca-",
+    "西班牙文 espinaca (菠菜)",
+    "菠菜"
+  ],
+  [
+    "root-esponja",
+    "root",
+    "esponja-",
+    "西班牙文 esponja (海綿)",
+    "海綿"
+  ],
+  [
+    "root-espos",
+    "root",
+    "espos-",
+    "西班牙文 esposar (上銬、結婚)",
+    "上銬、結婚"
+  ],
+  [
+    "root-esqu",
+    "root",
+    "esqu-",
+    "西班牙文 esquina (角落、轉角)",
+    "角落、轉角"
+  ],
+  [
+    "root-esqui",
+    "root",
+    "esqui-",
+    "西班牙文 esquiar (滑雪)",
+    "滑雪"
+  ],
+  [
+    "root-estornud",
+    "root",
+    "estornud-",
+    "西班牙文 estornudar (打噴嚏)",
+    "打噴嚏"
+  ],
+  [
+    "root-etapa",
+    "root",
+    "etapa-",
+    "西班牙文 etapa (時期、句號)",
+    "時期、句號"
+  ],
+  [
+    "root-etiqu",
+    "root",
+    "etiqu-",
+    "西班牙文 etiqueta (標籤)",
+    "標籤"
+  ],
+  [
+    "root-euro",
+    "root",
+    "euro-",
+    "西班牙文 euro (歐元)",
+    "歐元"
+  ],
+  [
+    "root-evit",
+    "root",
+    "evit-",
+    "西班牙文 evitar (避免)",
+    "避免"
+  ],
+  [
+    "root-ex",
+    "root",
+    "ex-",
+    "西班牙文 ex (前任、成功)",
+    "前任、成功"
+  ],
+  [
+    "root-fabr",
+    "root",
+    "fabr-",
+    "西班牙文 fábrica (工廠)",
+    "工廠"
+  ],
+  [
+    "root-falda",
+    "root",
+    "falda-",
+    "西班牙文 falda (裙子)",
+    "裙子"
+  ],
+  [
+    "root-falt",
+    "root",
+    "falt-",
+    "西班牙文 faltar (缺少、失蹤)",
+    "缺少、失蹤"
+  ],
+  [
+    "root-falta",
+    "root",
+    "falta-",
+    "西班牙文 falta (缺乏)",
+    "缺乏"
+  ],
+  [
+    "root-fan",
+    "root",
+    "fan-",
+    "西班牙文 fan (風扇、迷)",
+    "風扇、迷"
+  ],
+  [
+    "root-fantasia",
+    "root",
+    "fantasia-",
+    "西班牙文 fantasía (幻想)",
+    "幻想"
+  ],
+  [
+    "root-fantasma",
+    "root",
+    "fantasma-",
+    "西班牙文 fantasma (鬼魂)",
+    "鬼魂"
+  ],
+  [
+    "root-fantast",
+    "root",
+    "fantast-",
+    "西班牙文 fantástico (極好的)",
+    "極好的"
+  ],
+  [
+    "root-farmac",
+    "root",
+    "farmac-",
+    "西班牙文 farmacia (藥局)",
+    "藥局"
+  ],
+  [
+    "root-fascin",
+    "root",
+    "fascin-",
+    "西班牙文 fascinar (使著迷)",
+    "使著迷"
+  ],
+  [
+    "root-fase",
+    "root",
+    "fase-",
+    "西班牙文 fase (階段)",
+    "階段"
+  ],
+  [
+    "root-fat",
+    "root",
+    "fat-",
+    "西班牙文 fatal (可怕的)",
+    "可怕的"
+  ],
+  [
+    "root-favor",
+    "root",
+    "favor-",
+    "西班牙文 favor (幫忙、恩惠)",
+    "幫忙、恩惠、最喜歡的"
+  ],
+  [
+    "root-felicit",
+    "root",
+    "felicit-",
+    "西班牙文 felicitar (祝賀、恭喜)",
+    "祝賀、恭喜"
+  ],
+  [
+    "root-feliz",
+    "root",
+    "feliz-",
+    "西班牙文 feliz (快樂的)",
+    "快樂的"
+  ],
+  [
+    "root-femen",
+    "root",
+    "femen-",
+    "西班牙文 femenino (女性的、雌性的)",
+    "女性的、雌性的、女性化的"
+  ],
+  [
+    "root-feo",
+    "root",
+    "feo-",
+    "西班牙文 feo (醜陋的)",
+    "醜陋的"
+  ],
+  [
+    "root-fi",
+    "root",
+    "fi-",
+    "西班牙文 fianza (保釋金)",
+    "保釋金"
+  ],
+  [
+    "root-fiebre",
+    "root",
+    "fiebre-",
+    "西班牙文 fiebre (發燒)",
+    "發燒"
+  ],
+  [
+    "root-fis",
+    "root",
+    "fis-",
+    "西班牙文 físico (身體的、物理的)",
+    "身體的、物理的、物理學"
+  ],
+  [
+    "root-fisc",
+    "root",
+    "fisc-",
+    "西班牙文 fiscal (檢察官)",
+    "檢察官"
+  ],
+  [
+    "root-flaco",
+    "root",
+    "flaco-",
+    "西班牙文 flaco (瘦的、薄的)",
+    "瘦的、薄的"
+  ],
+  [
+    "root-foro",
+    "root",
+    "foro-",
+    "西班牙文 foro (論壇)",
+    "論壇"
+  ],
+  [
+    "root-forro",
+    "root",
+    "forro-",
+    "西班牙文 forro (內襯)",
+    "內襯"
+  ],
+  [
+    "root-fr",
+    "root",
+    "fr-",
+    "西班牙文 Francia (法國、草莓)",
+    "法國、草莓"
+  ],
+  [
+    "root-franc",
+    "root",
+    "franc-",
+    "西班牙文 francés (法語、法國的)",
+    "法語、法國的"
+  ],
+  [
+    "root-franja",
+    "root",
+    "franja-",
+    "西班牙文 franja (條紋)",
+    "條紋"
+  ],
+  [
+    "root-franqueo",
+    "root",
+    "franqueo-",
+    "西班牙文 franqueo (郵資)",
+    "郵資"
+  ],
+  [
+    "root-frase",
+    "root",
+    "frase-",
+    "西班牙文 frase (句子、判決)",
+    "句子、判決"
+  ],
+  [
+    "root-fraz",
+    "root",
+    "fraz-",
+    "西班牙文 disfraz (偽裝、戲服)",
+    "偽裝、戲服"
+  ],
+  [
+    "root-frecu",
+    "root",
+    "frecu-",
+    "西班牙文 frecuencia (頻率)",
+    "頻率"
+  ],
+  [
+    "root-freir",
+    "root",
+    "freir-",
+    "西班牙文 freír (油炸)",
+    "油炸"
+  ],
+  [
+    "root-frenet",
+    "root",
+    "frenet-",
+    "西班牙文 frenético (狂亂的、瘋狂的)",
+    "狂亂的、瘋狂的"
+  ],
+  [
+    "root-fresc",
+    "root",
+    "fresc-",
+    "西班牙文 fresca (涼爽)",
+    "涼爽"
+  ],
+  [
+    "root-fric",
+    "root",
+    "fric-",
+    "西班牙文 fregar (洗、拖把)",
+    "洗、拖把"
+  ],
+  [
+    "root-frustr",
+    "root",
+    "frustr-",
+    "西班牙文 frustrado (挫折的)",
+    "挫折的"
+  ],
+  [
+    "root-fuego",
+    "root",
+    "fuego-",
+    "西班牙文 fuego (火、火災)",
+    "火、火災"
+  ],
+  [
+    "root-funcion",
+    "root",
+    "funcion-",
+    "西班牙文 funcionar (工作、作品)",
+    "工作、作品、運作"
+  ],
+  [
+    "root-furgon",
+    "root",
+    "furgon-",
+    "西班牙文 furgoneta (廂型車)",
+    "廂型車"
+  ],
+  [
+    "root-fus",
+    "root",
+    "fus-",
+    "西班牙文 confuso (困惑的、混亂的)",
+    "困惑的、混亂的"
+  ],
+  [
+    "root-futbol",
+    "root",
+    "futbol-",
+    "西班牙文 fútbol (足球)",
+    "足球"
+  ],
+  [
+    "root-gafas",
+    "root",
+    "gafas-",
+    "西班牙文 gafas (眼鏡)",
+    "眼鏡"
+  ],
+  [
+    "root-gall",
+    "root",
+    "gall-",
+    "西班牙文 galleta (餅乾)",
+    "餅乾"
+  ],
+  [
+    "root-gamba",
+    "root",
+    "gamba-",
+    "西班牙文 gamba (蝦子)",
+    "蝦子"
+  ],
+  [
+    "root-gan",
+    "root",
+    "gan-",
+    "西班牙文 ganador (贏家、贏得)",
+    "贏家、贏得"
+  ],
+  [
+    "root-garantia",
+    "root",
+    "garantia-",
+    "西班牙文 garantía (保固)",
+    "保固"
+  ],
+  [
+    "root-garbanz",
+    "root",
+    "garbanz-",
+    "西班牙文 garbanzo (鷹嘴豆)",
+    "鷹嘴豆"
+  ],
+  [
+    "root-garganta",
+    "root",
+    "garganta-",
+    "西班牙文 garganta (喉嚨)",
+    "喉嚨"
+  ],
+  [
+    "root-garr",
+    "root",
+    "garr-",
+    "西班牙文 garrar (拖曳)",
+    "拖曳"
+  ],
+  [
+    "root-gas",
+    "root",
+    "gas-",
+    "西班牙文 gas (氣體、瓦斯)",
+    "氣體、瓦斯、汽油"
+  ],
+  [
+    "root-gasa",
+    "root",
+    "gasa-",
+    "西班牙文 gasa (紗布)",
+    "紗布"
+  ],
+  [
+    "root-gasol",
+    "root",
+    "gasol-",
+    "西班牙文 gasolina (汽油)",
+    "汽油"
+  ],
+  [
+    "root-gato",
+    "root",
+    "gato-",
+    "西班牙文 gato (貓)",
+    "貓"
+  ],
+  [
+    "root-gazpacho",
+    "root",
+    "gazpacho-",
+    "西班牙文 gazpacho (西班牙冷湯)",
+    "西班牙冷湯"
+  ],
+  [
+    "root-gel",
+    "root",
+    "gel-",
+    "西班牙文 gel (凝膠)",
+    "凝膠"
+  ],
+  [
+    "root-gemelo",
+    "root",
+    "gemelo-",
+    "西班牙文 gemelo (雙胞胎)",
+    "雙胞胎"
+  ],
+  [
+    "root-gimnas",
+    "root",
+    "gimnas-",
+    "西班牙文 gimnasia (體操、健身房)",
+    "體操、健身房"
+  ],
+  [
+    "root-ginebra",
+    "root",
+    "ginebra-",
+    "西班牙文 ginebra (琴酒)",
+    "琴酒"
+  ],
+  [
+    "root-glob",
+    "root",
+    "glob-",
+    "西班牙文 global (全球的)",
+    "全球的"
+  ],
+  [
+    "root-gnor",
+    "root",
+    "gnor-",
+    "西班牙文 ignorar (忽視、不知道)",
+    "忽視、不知道"
+  ],
+  [
+    "root-gobierno",
+    "root",
+    "gobierno-",
+    "西班牙文 gobierno (政府)",
+    "政府"
+  ],
+  [
+    "root-golf",
+    "root",
+    "golf-",
+    "西班牙文 golf (高爾夫球)",
+    "高爾夫球"
+  ],
+  [
+    "root-golpe",
+    "root",
+    "golpe-",
+    "西班牙文 golpear (打擊、熱門歌曲)",
+    "打擊、熱門歌曲"
+  ],
+  [
+    "root-gordo",
+    "root",
+    "gordo-",
+    "西班牙文 gordo (胖的、脂肪)",
+    "胖的、脂肪"
+  ],
+  [
+    "root-gorra",
+    "root",
+    "gorra-",
+    "西班牙文 gorra (鴨舌帽、瓶蓋)",
+    "鴨舌帽、瓶蓋"
+  ],
+  [
+    "root-got",
+    "root",
+    "got-",
+    "西班牙文 gotear (滴水、滴落)",
+    "滴水、滴落"
+  ],
+  [
+    "root-gotas",
+    "root",
+    "gotas-",
+    "西班牙文 gotas (滴劑)",
+    "滴劑"
+  ],
+  [
+    "root-grab",
+    "root",
+    "grab-",
+    "西班牙文 grabar (紀錄、唱片)",
+    "紀錄、唱片"
+  ],
+  [
+    "root-grand",
+    "root",
+    "grand-",
+    "西班牙文 gran (大的、偉大的)",
+    "大的、偉大的"
+  ],
+  [
+    "root-grifo",
+    "root",
+    "grifo-",
+    "西班牙文 grifo (水龍頭)",
+    "水龍頭"
+  ],
+  [
+    "root-gripe",
+    "root",
+    "gripe-",
+    "西班牙文 gripe (流感)",
+    "流感"
+  ],
+  [
+    "root-gris",
+    "root",
+    "gris-",
+    "西班牙文 gris (灰色的)",
+    "灰色的"
+  ],
+  [
+    "root-grit",
+    "root",
+    "grit-",
+    "西班牙文 gritar (大喊、呼喊)",
+    "大喊、呼喊、尖叫"
+  ],
+  [
+    "root-gru",
+    "root",
+    "gru-",
+    "西班牙文 grúa (起重機、鶴)",
+    "起重機、鶴、團體"
+  ],
+  [
+    "root-grup",
+    "root",
+    "grup-",
+    "西班牙文 agrupar (分組、集合)",
+    "分組、集合"
+  ],
+  [
+    "root-guapisimo",
+    "root",
+    "guapisimo-",
+    "西班牙文 guapísimo (非常英俊)",
+    "非常英俊"
+  ],
+  [
+    "root-guapo",
+    "root",
+    "guapo-",
+    "西班牙文 guapo (英俊的)",
+    "英俊的"
+  ],
+  [
+    "root-guard",
+    "root",
+    "guard-",
+    "西班牙文 guardar (收好、拯救)",
+    "收好、拯救、儲存"
+  ],
+  [
+    "root-guau",
+    "root",
+    "guau-",
+    "西班牙文 ¡Guau! (汪！)",
+    "汪！"
+  ],
+  [
+    "root-guay",
+    "root",
+    "guay-",
+    "西班牙文 guay (涼爽的、酷的)",
+    "涼爽的、酷的"
+  ],
+  [
+    "root-guerra",
+    "root",
+    "guerra-",
+    "西班牙文 guerra (戰爭)",
+    "戰爭"
+  ],
+  [
+    "root-guia",
+    "root",
+    "guia-",
+    "西班牙文 guía (指南、導遊)",
+    "指南、導遊"
+  ],
+  [
+    "root-guiri",
+    "root",
+    "guiri-",
+    "西班牙文 guiri (外國人)",
+    "外國人"
+  ],
+  [
+    "root-guitarra",
+    "root",
+    "guitarra-",
+    "西班牙文 guitarra (吉他)",
+    "吉他"
+  ],
+  [
+    "root-gutt",
+    "root",
+    "gutt-",
+    "西班牙文 agotar (耗盡、使筋疲力盡)",
+    "耗盡、使筋疲力盡、精疲力竭的"
+  ],
+  [
+    "root-hago",
+    "root",
+    "hago-",
+    "西班牙文 hago (我做)",
+    "我做"
+  ],
+  [
+    "root-halagueno",
+    "root",
+    "halagueno-",
+    "西班牙文 halagüeño (有前途的)",
+    "有前途的"
+  ],
+  [
+    "root-hambre",
+    "root",
+    "hambre-",
+    "西班牙文 hambre (飢餓)",
+    "飢餓"
+  ],
+  [
+    "root-hamburgu",
+    "root",
+    "hamburgu-",
+    "西班牙文 hamburguesa (漢堡)",
+    "漢堡"
+  ],
+  [
+    "root-har",
+    "root",
+    "har-",
+    "西班牙文 harina (麵粉)",
+    "麵粉"
+  ],
+  [
+    "root-hasta",
+    "root",
+    "hasta-",
+    "西班牙文 hasta (直到)",
+    "直到"
+  ],
+  [
+    "root-hay",
+    "root",
+    "hay-",
+    "西班牙文 hay (有)",
+    "有"
+  ],
+  [
+    "root-haya",
+    "root",
+    "haya-",
+    "西班牙文 haya (山毛櫸)",
+    "山毛櫸"
+  ],
+  [
+    "root-hel",
+    "root",
+    "hel-",
+    "西班牙文 helado (冰淇淋)",
+    "冰淇淋"
+  ],
+  [
+    "root-hembra",
+    "root",
+    "hembra-",
+    "西班牙文 hembra (女性的、雌性的)",
+    "女性的、雌性的"
+  ],
+  [
+    "root-her",
+    "root",
+    "her-",
+    "西班牙文 herida (傷口)",
+    "傷口"
+  ],
+  [
+    "root-herm",
+    "root",
+    "herm-",
+    "西班牙文 hermana (姊妹、兄弟)",
+    "姊妹、兄弟"
+  ],
+  [
+    "root-hermanos",
+    "root",
+    "hermanos-",
+    "西班牙文 hermanos (兄弟姊妹)",
+    "兄弟姊妹"
+  ],
+  [
+    "root-hero",
+    "root",
+    "hero-",
+    "西班牙文 héroe (英雄、女英雄)",
+    "英雄、女英雄、海洛因"
+  ],
+  [
+    "root-herramienta",
+    "root",
+    "herramienta-",
+    "西班牙文 herramienta (工具)",
+    "工具"
+  ],
+  [
+    "root-hiel",
+    "root",
+    "hiel-",
+    "西班牙文 deshielo (融雪、解凍)",
+    "融雪、解凍"
+  ],
+  [
+    "root-hielo",
+    "root",
+    "hielo-",
+    "西班牙文 hielo (冰)",
+    "冰"
+  ],
+  [
+    "root-hierro",
+    "root",
+    "hierro-",
+    "西班牙文 hierro (鐵、熨斗)",
+    "鐵、熨斗"
+  ],
+  [
+    "root-higien",
+    "root",
+    "higien-",
+    "西班牙文 higiénico (衛生的)",
+    "衛生的"
+  ],
+  [
+    "root-higiene",
+    "root",
+    "higiene-",
+    "西班牙文 higiene (衛生)",
+    "衛生"
+  ],
+  [
+    "root-hist",
+    "root",
+    "hist-",
+    "西班牙文 historia (歷史)",
+    "歷史"
+  ],
+  [
+    "root-histor",
+    "root",
+    "histor-",
+    "西班牙文 histórico (歷史的)",
+    "歷史的"
+  ],
+  [
+    "root-hito",
+    "root",
+    "hito-",
+    "西班牙文 hito (里程碑)",
+    "里程碑"
+  ],
+  [
+    "root-hobby",
+    "root",
+    "hobby-",
+    "西班牙文 hobby (嗜好、興趣)",
+    "嗜好、興趣"
+  ],
+  [
+    "root-hockey",
+    "root",
+    "hockey-",
+    "西班牙文 hockey (曲棍球)",
+    "曲棍球"
+  ],
+  [
+    "root-hogar",
+    "root",
+    "hogar-",
+    "西班牙文 hogar (家、住所)",
+    "家、住所"
+  ],
+  [
+    "root-hola",
+    "root",
+    "hola-",
+    "西班牙文 ¡Hola! (你好！、你好)",
+    "你好！、你好"
+  ],
+  [
+    "root-hondo",
+    "root",
+    "hondo-",
+    "西班牙文 hondo (深的)",
+    "深的"
+  ],
+  [
+    "root-honesto",
+    "root",
+    "honesto-",
+    "西班牙文 honesto (誠實的)",
+    "誠實的"
+  ],
+  [
+    "root-hotel",
+    "root",
+    "hotel-",
+    "西班牙文 hotel (飯店、旅館)",
+    "飯店、旅館"
+  ],
+  [
+    "root-hoy",
+    "root",
+    "hoy-",
+    "西班牙文 hoy (今天)",
+    "今天"
+  ],
+  [
+    "root-huelga",
+    "root",
+    "huelga-",
+    "西班牙文 huelga (罷工、打擊)",
+    "罷工、打擊"
+  ],
+  [
+    "root-huerto",
+    "root",
+    "huerto-",
+    "西班牙文 huerto (果園)",
+    "果園"
+  ],
+  [
+    "root-hueso",
+    "root",
+    "hueso-",
+    "西班牙文 hueso (骨頭)",
+    "骨頭"
+  ],
+  [
+    "root-huevo",
+    "root",
+    "huevo-",
+    "西班牙文 huevo (蛋)",
+    "蛋"
+  ],
+  [
+    "root-huracan",
+    "root",
+    "huracan-",
+    "西班牙文 huracán (颶風)",
+    "颶風"
+  ],
+  [
+    "root-hurto",
+    "root",
+    "hurto-",
+    "西班牙文 hurto (盜竊)",
+    "盜竊"
+  ],
+  [
+    "root-ida",
+    "root",
+    "ida-",
+    "西班牙文 ida (出發、離開)",
+    "出發、離開"
+  ],
+  [
+    "root-idea",
+    "root",
+    "idea-",
+    "西班牙文 idea (想法、主意)",
+    "想法、主意"
+  ],
+  [
+    "root-ideas",
+    "root",
+    "ideas-",
+    "西班牙文 ideas (想法)",
+    "想法"
+  ],
+  [
+    "root-idioma",
+    "root",
+    "idioma-",
+    "西班牙文 idioma (語言)",
+    "語言"
+  ],
+  [
+    "root-igles",
+    "root",
+    "igles-",
+    "西班牙文 iglesia (教堂)",
+    "教堂"
+  ],
+  [
+    "root-in",
+    "root",
+    "in-",
+    "西班牙文 inicio (開始)",
+    "開始"
+  ],
+  [
+    "root-ingl",
+    "root",
+    "ingl-",
+    "西班牙文 inglés (英語、英國的)",
+    "英語、英國的"
+  ],
+  [
+    "root-ir",
+    "root",
+    "ir-",
+    "西班牙文 ir (去)",
+    "去"
+  ],
+  [
+    "root-irregul",
+    "root",
+    "irregul-",
+    "西班牙文 irregular (不規則的)",
+    "不規則的"
+  ],
+  [
+    "root-irse",
+    "root",
+    "irse-",
+    "西班牙文 irse (離開、留下)",
+    "離開、留下"
+  ],
+  [
+    "root-isl",
+    "root",
+    "isl-",
+    "西班牙文 aislado (孤立的、隔離的)",
+    "孤立的、隔離的、孤立"
+  ],
+  [
+    "root-ital",
+    "root",
+    "ital-",
+    "西班牙文 Italia (義大利)",
+    "義大利"
+  ],
+  [
+    "root-itali",
+    "root",
+    "itali-",
+    "西班牙文 italiano (義大利語、義大利的)",
+    "義大利語、義大利的"
+  ],
+  [
+    "root-jab",
+    "root",
+    "jab-",
+    "西班牙文 jabón (肥皂)",
+    "肥皂"
+  ],
+  [
+    "root-jam",
+    "root",
+    "jam-",
+    "西班牙文 jamón (火腿)",
+    "火腿"
+  ],
+  [
+    "root-jamas",
+    "root",
+    "jamas-",
+    "西班牙文 jamás (從不)",
+    "從不"
+  ],
+  [
+    "root-japon",
+    "root",
+    "japon-",
+    "西班牙文 japonés (日語、日本的)",
+    "日語、日本的"
+  ],
+  [
+    "root-jarabe",
+    "root",
+    "jarabe-",
+    "西班牙文 jarabe (糖漿)",
+    "糖漿"
+  ],
+  [
+    "root-jardin",
+    "root",
+    "jardin-",
+    "西班牙文 jardín (花園)",
+    "花園"
+  ],
+  [
+    "root-jarra",
+    "root",
+    "jarra-",
+    "西班牙文 jarra (水壺、投手)",
+    "水壺、投手"
+  ],
+  [
+    "root-jeans",
+    "root",
+    "jeans-",
+    "西班牙文 jeans (牛仔褲)",
+    "牛仔褲"
+  ],
+  [
+    "root-jefa",
+    "root",
+    "jefa-",
+    "西班牙文 jefa (老婦人)",
+    "老婦人"
+  ],
+  [
+    "root-jefe",
+    "root",
+    "jefe-",
+    "西班牙文 jefe (老闆)",
+    "老闆"
+  ],
+  [
+    "root-jefes",
+    "root",
+    "jefes-",
+    "西班牙文 jefes (人們、鄉親)",
+    "人們、鄉親"
+  ],
+  [
+    "root-jersey",
+    "root",
+    "jersey-",
+    "西班牙文 jersey (毛衣)",
+    "毛衣"
+  ],
+  [
+    "root-jorn",
+    "root",
+    "jorn-",
+    "西班牙文 jornada (工作日)",
+    "工作日"
+  ],
+  [
+    "root-jovenes",
+    "root",
+    "jovenes-",
+    "西班牙文 jóvenes (年輕人)",
+    "年輕人"
+  ],
+  [
+    "root-joya",
+    "root",
+    "joya-",
+    "西班牙文 joya (一件珠寶)",
+    "一件珠寶"
+  ],
+  [
+    "root-jubil",
+    "root",
+    "jubil-",
+    "西班牙文 jubilarse (退休、退休的)",
+    "退休、退休的、退休者"
+  ],
+  [
+    "root-jueves",
+    "root",
+    "jueves-",
+    "西班牙文 jueves (星期四)",
+    "星期四"
+  ],
+  [
+    "root-juez",
+    "root",
+    "juez-",
+    "西班牙文 juez (法官、判斷)",
+    "法官、判斷"
+  ],
+  [
+    "root-jul",
+    "root",
+    "jul-",
+    "西班牙文 julio (七月)",
+    "七月"
+  ],
+  [
+    "root-jun",
+    "root",
+    "jun-",
+    "西班牙文 junio (六月)",
+    "六月"
+  ],
+  [
+    "root-justo",
+    "root",
+    "justo-",
+    "西班牙文 justo (公平的、市集)",
+    "公平的、市集"
+  ],
+  [
+    "root-justos",
+    "root",
+    "justos-",
+    "西班牙文 justos (正義的)",
+    "正義的"
+  ],
+  [
+    "root-karaoke",
+    "root",
+    "karaoke-",
+    "西班牙文 karaoke (卡拉OK)",
+    "卡拉OK"
+  ],
+  [
+    "root-karate",
+    "root",
+    "karate-",
+    "西班牙文 karate (空手道)",
+    "空手道"
+  ],
+  [
+    "root-kilo",
+    "root",
+    "kilo-",
+    "西班牙文 kilo (公斤)",
+    "公斤"
+  ],
+  [
+    "root-la",
+    "root",
+    "la-",
+    "西班牙文 la (這、那)",
+    "這、那"
+  ],
+  [
+    "root-lad",
+    "root",
+    "lad-",
+    "西班牙文 trasladarse (搬家、移動)",
+    "搬家、移動"
+  ],
+  [
+    "root-lago",
+    "root",
+    "lago-",
+    "西班牙文 lago (湖)",
+    "湖"
+  ],
+  [
+    "root-laguna",
+    "root",
+    "laguna-",
+    "西班牙文 laguna (湖)",
+    "湖"
+  ],
+  [
+    "root-lampara",
+    "root",
+    "lampara-",
+    "西班牙文 lámpara (燈)",
+    "燈"
+  ],
+  [
+    "root-lana",
+    "root",
+    "lana-",
+    "西班牙文 lana (羊毛)",
+    "羊毛"
+  ],
+  [
+    "root-lapiz",
+    "root",
+    "lapiz-",
+    "西班牙文 lápiz (鉛筆)",
+    "鉛筆"
+  ],
+  [
+    "root-larg",
+    "root",
+    "larg-",
+    "西班牙文 alargar (延長、伸長)",
+    "延長、伸長"
+  ],
+  [
+    "root-las",
+    "root",
+    "las-",
+    "西班牙文 las (這、那)",
+    "這、那"
+  ],
+  [
+    "root-lastim",
+    "root",
+    "lastim-",
+    "西班牙文 lastimar (傷害、疼痛)",
+    "傷害、疼痛"
+  ],
+  [
+    "root-lastima",
+    "root",
+    "lastima-",
+    "西班牙文 lástima (羞恥、遺憾)",
+    "羞恥、遺憾、同情"
+  ],
+  [
+    "root-latigo",
+    "root",
+    "latigo-",
+    "西班牙文 látigo (鞭子、攪打)",
+    "鞭子、攪打"
+  ],
+  [
+    "root-lax",
+    "root",
+    "lax-",
+    "西班牙文 dejo (餘味、回味)",
+    "餘味、回味、離開"
+  ],
+  [
+    "root-le",
+    "root",
+    "le-",
+    "西班牙文 le (他、閱讀)",
+    "他、閱讀"
+  ],
+  [
+    "root-leche",
+    "root",
+    "leche-",
+    "西班牙文 leche (牛奶)",
+    "牛奶"
+  ],
+  [
+    "root-lechuga",
+    "root",
+    "lechuga-",
+    "西班牙文 lechuga (萵苣、生菜)",
+    "萵苣、生菜"
+  ],
+  [
+    "root-lejia",
+    "root",
+    "lejia-",
+    "西班牙文 lejía (漂白水)",
+    "漂白水"
+  ],
+  [
+    "root-lejos",
+    "root",
+    "lejos-",
+    "西班牙文 lejos (在遠處、遠的)",
+    "在遠處、遠的"
+  ],
+  [
+    "root-lenteja",
+    "root",
+    "lenteja-",
+    "西班牙文 lenteja (扁豆)",
+    "扁豆"
+  ],
+  [
+    "root-lento",
+    "root",
+    "lento-",
+    "西班牙文 lento (慢的)",
+    "慢的"
+  ],
+  [
+    "root-les",
+    "root",
+    "les-",
+    "西班牙文 les (他們)",
+    "他們"
+  ],
+  [
+    "root-lesbi",
+    "root",
+    "lesbi-",
+    "西班牙文 lesbiana (女同性戀者)",
+    "女同性戀者"
+  ],
+  [
+    "root-ley",
+    "root",
+    "ley-",
+    "西班牙文 ley (法律)",
+    "法律"
+  ],
+  [
+    "root-li",
+    "root",
+    "li-",
+    "西班牙文 liado (忙碌的)",
+    "忙碌的"
+  ],
+  [
+    "root-lic",
+    "root",
+    "lic-",
+    "西班牙文 licencia (執照、許可證)",
+    "執照、許可證"
+  ],
+  [
+    "root-lim",
+    "root",
+    "lim-",
+    "西班牙文 limón (檸檬)",
+    "檸檬"
+  ],
+  [
+    "root-lima",
+    "root",
+    "lima-",
+    "西班牙文 lima (萊姆、石灰)",
+    "萊姆、石灰"
+  ],
+  [
+    "root-limon",
+    "root",
+    "limon-",
+    "西班牙文 limonada (檸檬水)",
+    "檸檬水"
+  ],
+  [
+    "root-lino",
+    "root",
+    "lino-",
+    "西班牙文 lino (亞麻)",
+    "亞麻"
+  ],
+  [
+    "root-lio",
+    "root",
+    "lio-",
+    "西班牙文 lío (混亂)",
+    "混亂"
+  ],
+  [
+    "root-liso",
+    "root",
+    "liso-",
+    "西班牙文 liso (光滑的、順利的)",
+    "光滑的、順利的"
+  ],
+  [
+    "root-lista",
+    "root",
+    "lista-",
+    "西班牙文 lista (清單、列表)",
+    "清單、列表"
+  ],
+  [
+    "root-listo",
+    "root",
+    "listo-",
+    "西班牙文 listo (聰明的)",
+    "聰明的"
+  ],
+  [
+    "root-lit",
+    "root",
+    "lit-",
+    "西班牙文 lidiar (處理)",
+    "處理"
+  ],
+  [
+    "root-litro",
+    "root",
+    "litro-",
+    "西班牙文 litro (公升)",
+    "公升"
+  ],
+  [
+    "root-llave",
+    "root",
+    "llave-",
+    "西班牙文 llave (鑰匙、關鍵)",
+    "鑰匙、關鍵"
+  ],
+  [
+    "root-lleg",
+    "root",
+    "lleg-",
+    "西班牙文 llegar (到達)",
+    "到達"
+  ],
+  [
+    "root-llev",
+    "root",
+    "llev-",
+    "西班牙文 llevar (穿戴、拿)",
+    "穿戴、拿、取"
+  ],
+  [
+    "root-llov",
+    "root",
+    "llov-",
+    "西班牙文 llover (雨、下雨)",
+    "雨、下雨"
+  ],
+  [
+    "root-lluv",
+    "root",
+    "lluv-",
+    "西班牙文 lluvia (雨、下雨)",
+    "雨、下雨"
+  ],
+  [
+    "root-lo",
+    "root",
+    "lo-",
+    "西班牙文 lo (它)",
+    "它"
+  ],
+  [
+    "root-lodo",
+    "root",
+    "lodo-",
+    "西班牙文 lodo (泥巴)",
+    "泥巴"
+  ],
+  [
+    "root-loft",
+    "root",
+    "loft-",
+    "西班牙文 loft (閣樓)",
+    "閣樓"
+  ],
+  [
+    "root-lomo",
+    "root",
+    "lomo-",
+    "西班牙文 lomo (背部、後面)",
+    "背部、後面"
+  ],
+  [
+    "root-los",
+    "root",
+    "los-",
+    "西班牙文 los (這、那)",
+    "這、那"
+  ],
+  [
+    "root-lote",
+    "root",
+    "lote-",
+    "西班牙文 lote (一套、設定)",
+    "一套、設定"
+  ],
+  [
+    "root-luego",
+    "root",
+    "luego-",
+    "西班牙文 luego (然後、當時)",
+    "然後、當時"
+  ],
+  [
+    "root-lujo",
+    "root",
+    "lujo-",
+    "西班牙文 lujo (奢侈品)",
+    "奢侈品"
+  ],
+  [
+    "root-luz",
+    "root",
+    "luz-",
+    "西班牙文 luz (光、燈)",
+    "光、燈、輕的"
+  ],
+  [
+    "root-maestr",
+    "root",
+    "maestr-",
+    "西班牙文 maestría (碩士學位、精湛技藝)",
+    "碩士學位、精湛技藝"
+  ],
+  [
+    "root-magdalena",
+    "root",
+    "magdalena-",
+    "西班牙文 Magdalena (抹大拉)",
+    "抹大拉"
+  ],
+  [
+    "root-magistr",
+    "root",
+    "magistr-",
+    "西班牙文 magistrado (法官、判斷)",
+    "法官、判斷"
+  ],
+  [
+    "root-maiz",
+    "root",
+    "maiz-",
+    "西班牙文 maíz (玉米)",
+    "玉米"
+  ],
+  [
+    "root-mal",
+    "root",
+    "mal-",
+    "西班牙文 mal (壞的、糟糕的)",
+    "壞的、糟糕的、行李箱"
+  ],
+  [
+    "root-mala",
+    "root",
+    "mala-",
+    "西班牙文 mala (郵袋)",
+    "郵袋"
+  ],
+  [
+    "root-malo",
+    "root",
+    "malo-",
+    "西班牙文 malo (壞的、糟糕的)",
+    "壞的、糟糕的"
+  ],
+  [
+    "root-mam",
+    "root",
+    "mam-",
+    "西班牙文 mamada (口交)",
+    "口交"
+  ],
+  [
+    "root-mama",
+    "root",
+    "mama-",
+    "西班牙文 mamá (媽媽)",
+    "媽媽"
+  ],
+  [
+    "root-mapa",
+    "root",
+    "mapa-",
+    "西班牙文 mapa (地圖)",
+    "地圖"
+  ],
+  [
+    "root-maqu",
+    "root",
+    "maqu-",
+    "西班牙文 máquina (機器)",
+    "機器"
+  ],
+  [
+    "root-maquill",
+    "root",
+    "maquill-",
+    "西班牙文 maquillar (化妝、編造)",
+    "化妝、編造"
+  ],
+  [
+    "root-maquin",
+    "root",
+    "maquin-",
+    "西班牙文 maquinilla (刮鬍刀)",
+    "刮鬍刀"
+  ],
+  [
+    "root-mas",
+    "root",
+    "mas-",
+    "西班牙文 más (更多的)",
+    "更多的"
+  ],
+  [
+    "root-mascar",
+    "root",
+    "mascar-",
+    "西班牙文 mascarilla (面具、口罩)",
+    "面具、口罩"
+  ],
+  [
+    "root-mascota",
+    "root",
+    "mascota-",
+    "西班牙文 mascota (寵物)",
+    "寵物"
+  ],
+  [
+    "root-mascul",
+    "root",
+    "mascul-",
+    "西班牙文 macho (男性的、雄性的)",
+    "男性的、雄性的、陽性的"
+  ],
+  [
+    "root-mat",
+    "root",
+    "mat-",
+    "西班牙文 mata (灌木、草叢)",
+    "灌木、草叢"
+  ],
+  [
+    "root-matasellos",
+    "root",
+    "matasellos-",
+    "西班牙文 matasellos (郵戳)",
+    "郵戳"
+  ],
+  [
+    "root-matemat",
+    "root",
+    "matemat-",
+    "西班牙文 matemáticas (數學)",
+    "數學"
+  ],
+  [
+    "root-matiz",
+    "root",
+    "matiz-",
+    "西班牙文 matiz (色調、些許)",
+    "色調、些許"
+  ],
+  [
+    "root-matricul",
+    "root",
+    "matricul-",
+    "西班牙文 matricularse (註冊、登記)",
+    "註冊、登記"
+  ],
+  [
+    "root-matricula",
+    "root",
+    "matricula-",
+    "西班牙文 matrícula (註冊、報名)",
+    "註冊、報名"
+  ],
+  [
+    "root-matrimon",
+    "root",
+    "matrimon-",
+    "西班牙文 matrimonio (婚姻)",
+    "婚姻"
+  ],
+  [
+    "root-me",
+    "root",
+    "me-",
+    "西班牙文 me (我)",
+    "我"
+  ],
+  [
+    "root-mecan",
+    "root",
+    "mecan-",
+    "西班牙文 mecánico (機械的、技工)",
+    "機械的、技工"
+  ],
+  [
+    "root-mejor",
+    "root",
+    "mejor-",
+    "西班牙文 mejor (更好的、改善)",
+    "更好的、改善、進步"
+  ],
+  [
+    "root-mel",
+    "root",
+    "mel-",
+    "西班牙文 melón (甜瓜、哈密瓜)",
+    "甜瓜、哈密瓜"
+  ],
+  [
+    "root-melocot",
+    "root",
+    "melocot-",
+    "西班牙文 melocotón (桃子)",
+    "桃子"
+  ],
+  [
+    "root-melonar",
+    "root",
+    "melonar-",
+    "西班牙文 melonar (瓜田)",
+    "瓜田"
+  ],
+  [
+    "root-merend",
+    "root",
+    "merend-",
+    "西班牙文 merendar (吃下午茶)",
+    "吃下午茶"
+  ],
+  [
+    "root-merienda",
+    "root",
+    "merienda-",
+    "西班牙文 merienda (點心、零食)",
+    "點心、零食"
+  ],
+  [
+    "root-merluza",
+    "root",
+    "merluza-",
+    "西班牙文 merluza (無鬚鱈)",
+    "無鬚鱈"
+  ],
+  [
+    "root-mermel",
+    "root",
+    "mermel-",
+    "西班牙文 mermelada (果醬、塞車)",
+    "果醬、塞車"
+  ],
+  [
+    "root-mestr",
+    "root",
+    "mestr-",
+    "西班牙文 semestre (學期)",
+    "學期"
+  ],
+  [
+    "root-met",
+    "root",
+    "met-",
+    "西班牙文 meter (放)",
+    "放"
+  ],
+  [
+    "root-meta",
+    "root",
+    "meta-",
+    "西班牙文 meta (目標、進球)",
+    "目標、進球"
+  ],
+  [
+    "root-mexic",
+    "root",
+    "mexic-",
+    "西班牙文 mexicano (墨西哥的、墨西哥人)",
+    "墨西哥的、墨西哥人"
+  ],
+  [
+    "root-mi",
+    "root",
+    "mi-",
+    "西班牙文 mi (我的、我)",
+    "我的、我"
+  ],
+  [
+    "root-mia",
+    "root",
+    "mia-",
+    "西班牙文 mía (我的、礦山)",
+    "我的、礦山"
+  ],
+  [
+    "root-miedo",
+    "root",
+    "miedo-",
+    "西班牙文 miedo (恐懼、害怕)",
+    "恐懼、害怕"
+  ],
+  [
+    "root-miel",
+    "root",
+    "miel-",
+    "西班牙文 miel (蜂蜜)",
+    "蜂蜜"
+  ],
+  [
+    "root-miembro",
+    "root",
+    "miembro-",
+    "西班牙文 miembro (成員)",
+    "成員"
+  ],
+  [
+    "root-miercoles",
+    "root",
+    "miercoles-",
+    "西班牙文 miércoles (星期三)",
+    "星期三"
+  ],
+  [
+    "root-mil",
+    "root",
+    "mil-",
+    "西班牙文 milla (英里、百萬)",
+    "英里、百萬、一千"
+  ],
+  [
+    "root-mio",
+    "root",
+    "mio-",
+    "西班牙文 mío (我的、礦山)",
+    "我的、礦山"
+  ],
+  [
+    "root-moj",
+    "root",
+    "moj-",
+    "西班牙文 mojado (濕的、淋濕)",
+    "濕的、淋濕"
+  ],
+  [
+    "root-mor",
+    "root",
+    "mor-",
+    "西班牙文 morena (海鰻、深色皮膚的)",
+    "海鰻、深色皮膚的、紫色"
+  ],
+  [
+    "root-mosca",
+    "root",
+    "mosca-",
+    "西班牙文 mosca (飛、蒼蠅)",
+    "飛、蒼蠅"
+  ],
+  [
+    "root-mostr",
+    "root",
+    "mostr-",
+    "西班牙文 mostrar (表演、展覽)",
+    "表演、展覽"
+  ],
+  [
+    "root-mot",
+    "root",
+    "mot-",
+    "西班牙文 motivar (激勵、促使)",
+    "激勵、促使"
+  ],
+  [
+    "root-mozo",
+    "root",
+    "mozo-",
+    "西班牙文 mozo (小男孩)",
+    "小男孩"
+  ],
+  [
+    "root-muchacho",
+    "root",
+    "muchacho-",
+    "西班牙文 muchacho (男孩)",
+    "男孩"
+  ],
+  [
+    "root-muchas",
+    "root",
+    "muchas-",
+    "西班牙文 muchas (許多的)",
+    "許多的"
+  ],
+  [
+    "root-mucho",
+    "root",
+    "mucho-",
+    "西班牙文 mucho (許多)",
+    "許多"
+  ],
+  [
+    "root-mueble",
+    "root",
+    "mueble-",
+    "西班牙文 mueble (一件家具)",
+    "一件家具"
+  ],
+  [
+    "root-muestra",
+    "root",
+    "muestra-",
+    "西班牙文 muestra (樣品、樣本)",
+    "樣品、樣本"
+  ],
+  [
+    "root-mujer",
+    "root",
+    "mujer-",
+    "西班牙文 mujer (女人)",
+    "女人"
+  ],
+  [
+    "root-multa",
+    "root",
+    "multa-",
+    "西班牙文 multa (罰款、很好的)",
+    "罰款、很好的"
+  ],
+  [
+    "root-mundi",
+    "root",
+    "mundi-",
+    "西班牙文 mundial (世界錦標賽)",
+    "世界錦標賽"
+  ],
+  [
+    "root-mundo",
+    "root",
+    "mundo-",
+    "西班牙文 mundo (世界)",
+    "世界"
+  ],
+  [
+    "root-muneca",
+    "root",
+    "muneca-",
+    "西班牙文 muñeca (手腕)",
+    "手腕"
+  ],
+  [
+    "root-municip",
+    "root",
+    "municip-",
+    "西班牙文 municipio (自治市)",
+    "自治市"
+  ],
+  [
+    "root-mus",
+    "root",
+    "mus-",
+    "西班牙文 músico (音樂家、音樂的)",
+    "音樂家、音樂的、音樂劇"
+  ],
+  [
+    "root-musculo",
+    "root",
+    "musculo-",
+    "西班牙文 músculo (肌肉)",
+    "肌肉"
+  ],
+  [
+    "root-museo",
+    "root",
+    "museo-",
+    "西班牙文 museo (博物館)",
+    "博物館"
+  ],
+  [
+    "root-muy",
+    "root",
+    "muy-",
+    "西班牙文 muy (非常)",
+    "非常"
+  ],
+  [
+    "root-nad",
+    "root",
+    "nad-",
+    "西班牙文 nada (沒有什麼、沒有人)",
+    "沒有什麼、沒有人、游泳"
+  ],
+  [
+    "root-naranja",
+    "root",
+    "naranja-",
+    "西班牙文 naranja (柳橙、橘色)",
+    "柳橙、橘色"
+  ],
+  [
+    "root-nariz",
+    "root",
+    "nariz-",
+    "西班牙文 nariz (鼻子)",
+    "鼻子"
+  ],
+  [
+    "root-nausea",
+    "root",
+    "nausea-",
+    "西班牙文 náusea (噁心)",
+    "噁心"
+  ],
+  [
+    "root-neceser",
+    "root",
+    "neceser-",
+    "西班牙文 neceser (化妝箱)",
+    "化妝箱"
+  ],
+  [
+    "root-necesit",
+    "root",
+    "necesit-",
+    "西班牙文 necesitar (需要、需求)",
+    "需要、需求"
+  ],
+  [
+    "root-nev",
+    "root",
+    "nev-",
+    "西班牙文 nevar (下雪)",
+    "下雪"
+  ],
+  [
+    "root-ni",
+    "root",
+    "ni-",
+    "西班牙文 ni (也不)",
+    "也不"
+  ],
+  [
+    "root-niebla",
+    "root",
+    "niebla-",
+    "西班牙文 niebla (霧)",
+    "霧"
+  ],
+  [
+    "root-nieto",
+    "root",
+    "nieto-",
+    "西班牙文 nieto (孫子)",
+    "孫子"
+  ],
+  [
+    "root-nietos",
+    "root",
+    "nietos-",
+    "西班牙文 nietos (孫子女)",
+    "孫子女"
+  ],
+  [
+    "root-nieve",
+    "root",
+    "nieve-",
+    "西班牙文 nieve (雪)",
+    "雪"
+  ],
+  [
+    "root-nina",
+    "root",
+    "nina-",
+    "西班牙文 niña (女孩)",
+    "女孩"
+  ],
+  [
+    "root-ningun",
+    "root",
+    "ningun-",
+    "西班牙文 ningún (沒有一個…)",
+    "沒有一個…"
+  ],
+  [
+    "root-ninguna",
+    "root",
+    "ninguna-",
+    "西班牙文 ninguna (沒有一個)",
+    "沒有一個"
+  ],
+  [
+    "root-ninguno",
+    "root",
+    "ninguno-",
+    "西班牙文 ninguno (不、沒有)",
+    "不、沒有"
+  ],
+  [
+    "root-nino",
+    "root",
+    "nino-",
+    "西班牙文 niño (孩子、男孩)",
+    "孩子、男孩"
+  ],
+  [
+    "root-nivel",
+    "root",
+    "nivel-",
+    "西班牙文 nivel (高度、身高)",
+    "高度、身高、水平"
+  ],
+  [
+    "root-no",
+    "root",
+    "no-",
+    "西班牙文 no (不、沒有)",
+    "不、沒有"
+  ],
+  [
+    "root-nord",
+    "root",
+    "nord-",
+    "西班牙文 nórdico (北方的)",
+    "北方的"
+  ],
+  [
+    "root-nordeste",
+    "root",
+    "nordeste-",
+    "西班牙文 nordeste (東北方)",
+    "東北方"
+  ],
+  [
+    "root-noroeste",
+    "root",
+    "noroeste-",
+    "西班牙文 noroeste (西北方)",
+    "西北方"
+  ],
+  [
+    "root-norte",
+    "root",
+    "norte-",
+    "西班牙文 norte (北方的、北方)",
+    "北方的、北方"
+  ],
+  [
+    "root-nos",
+    "root",
+    "nos-",
+    "西班牙文 nos (我們)",
+    "我們"
+  ],
+  [
+    "root-nosotras",
+    "root",
+    "nosotras-",
+    "西班牙文 nosotras (我們)",
+    "我們"
+  ],
+  [
+    "root-nosotros",
+    "root",
+    "nosotros-",
+    "西班牙文 nosotros (我們)",
+    "我們"
+  ],
+  [
+    "root-nube",
+    "root",
+    "nube-",
+    "西班牙文 nube (雲)",
+    "雲"
+  ],
+  [
+    "root-nubl",
+    "root",
+    "nubl-",
+    "西班牙文 nublado (多雲的)",
+    "多雲的"
+  ],
+  [
+    "root-nuestra",
+    "root",
+    "nuestra-",
+    "西班牙文 nuestra (我們的)",
+    "我們的"
+  ],
+  [
+    "root-nuestro",
+    "root",
+    "nuestro-",
+    "西班牙文 nuestro (我們的)",
+    "我們的"
+  ],
+  [
+    "root-nuez",
+    "root",
+    "nuez-",
+    "西班牙文 nuez (堅果、螺帽)",
+    "堅果、螺帽"
+  ],
+  [
+    "root-nunca",
+    "root",
+    "nunca-",
+    "西班牙文 nunca (從不)",
+    "從不"
+  ],
+  [
+    "root-o",
+    "root",
+    "o-",
+    "西班牙文 o (o)",
+    "o"
+  ],
+  [
+    "root-objeto",
+    "root",
+    "objeto-",
+    "西班牙文 objeto (物體、目標)",
+    "物體、目標、反對"
+  ],
+  [
+    "root-obligat",
+    "root",
+    "obligat-",
+    "西班牙文 obligatorio (義務的、強制性的)",
+    "義務的、強制性的"
+  ],
+  [
+    "root-obten",
+    "root",
+    "obten-",
+    "西班牙文 obtener (獲得、得到)",
+    "獲得、得到、取得"
+  ],
+  [
+    "root-oc",
+    "root",
+    "oc-",
+    "西班牙文 ocio (閒暇)",
+    "閒暇"
+  ],
+  [
+    "root-ochenta",
+    "root",
+    "ochenta-",
+    "西班牙文 ochenta (八十)",
+    "八十"
+  ],
+  [
+    "root-ocho",
+    "root",
+    "ocho-",
+    "西班牙文 ocho (八)",
+    "八"
+  ],
+  [
+    "root-octavo",
+    "root",
+    "octavo-",
+    "西班牙文 octavo (第八)",
+    "第八"
+  ],
+  [
+    "root-octubre",
+    "root",
+    "octubre-",
+    "西班牙文 octubre (十月)",
+    "十月"
+  ],
+  [
+    "root-ocup",
+    "root",
+    "ocup-",
+    "西班牙文 preocupar (使擔心、煩惱)",
+    "使擔心、煩惱"
+  ],
+  [
+    "root-odi",
+    "root",
+    "odi-",
+    "西班牙文 odio (討厭)",
+    "討厭"
+  ],
+  [
+    "root-oeste",
+    "root",
+    "oeste-",
+    "西班牙文 oeste (西方的、西方)",
+    "西方的、西方"
+  ],
+  [
+    "root-of",
+    "root",
+    "of-",
+    "西班牙文 oficio (貿易、行業)",
+    "貿易、行業"
+  ],
+  [
+    "root-ofert",
+    "root",
+    "ofert-",
+    "西班牙文 ofertar (提供)",
+    "提供"
+  ],
+  [
+    "root-oferta",
+    "root",
+    "oferta-",
+    "西班牙文 oferta (提供、優惠)",
+    "提供、優惠"
+  ],
+  [
+    "root-ofic",
+    "root",
+    "ofic-",
+    "西班牙文 oficina (辦公室)",
+    "辦公室"
+  ],
+  [
+    "root-oir",
+    "root",
+    "oir-",
+    "西班牙文 oír (聽見)",
+    "聽見"
+  ],
+  [
+    "root-ojala",
+    "root",
+    "ojala-",
+    "西班牙文 ojalá (但願)",
+    "但願"
+  ],
+  [
+    "root-ojo",
+    "root",
+    "ojo-",
+    "西班牙文 ojo (眼睛)",
+    "眼睛"
+  ],
+  [
+    "root-ola",
+    "root",
+    "ola-",
+    "西班牙文 ola (波浪、揮手)",
+    "波浪、揮手"
+  ],
+  [
+    "root-olla",
+    "root",
+    "olla-",
+    "西班牙文 olla (鍋子、盆)",
+    "鍋子、盆"
+  ],
+  [
+    "root-olv",
+    "root",
+    "olv-",
+    "西班牙文 olvido (遺忘)",
+    "遺忘"
+  ],
+  [
+    "root-olvid",
+    "root",
+    "olvid-",
+    "西班牙文 olvidarse (忘記)",
+    "忘記"
+  ],
+  [
+    "root-once",
+    "root",
+    "once-",
+    "西班牙文 once (十一)",
+    "十一"
+  ],
+  [
+    "root-onir",
+    "root",
+    "onir-",
+    "西班牙文 onírico (夢境的)",
+    "夢境的"
+  ],
+  [
+    "root-opini",
+    "root",
+    "opini-",
+    "西班牙文 opinión (意見)",
+    "意見"
+  ],
+  [
+    "root-or",
+    "root",
+    "or-",
+    "西班牙文 oral (口頭的)",
+    "口頭的"
+  ],
+  [
+    "root-oreg",
+    "root",
+    "oreg-",
+    "西班牙文 orégano (奧勒岡葉)",
+    "奧勒岡葉"
+  ],
+  [
+    "root-oreja",
+    "root",
+    "oreja-",
+    "西班牙文 oreja (耳朵)",
+    "耳朵"
+  ],
+  [
+    "root-org",
+    "root",
+    "org-",
+    "西班牙文 órgano (器官、管風琴)",
+    "器官、管風琴"
+  ],
+  [
+    "root-organ",
+    "root",
+    "organ-",
+    "西班牙文 orgánico (有機的)",
+    "有機的"
+  ],
+  [
+    "root-organiz",
+    "root",
+    "organiz-",
+    "西班牙文 organizado (有組織的)",
+    "有組織的"
+  ],
+  [
+    "root-orgull",
+    "root",
+    "orgull-",
+    "西班牙文 orgullo (驕傲、自尊)",
+    "驕傲、自尊"
+  ],
+  [
+    "root-orill",
+    "root",
+    "orill-",
+    "西班牙文 orilla (岸、邊緣)",
+    "岸、邊緣"
+  ],
+  [
+    "root-oro",
+    "root",
+    "oro-",
+    "西班牙文 oro (黃金)",
+    "黃金"
+  ],
+  [
+    "root-oscuro",
+    "root",
+    "oscuro-",
+    "西班牙文 oscuro (黑暗的、深色的)",
+    "黑暗的、深色的"
+  ],
+  [
+    "root-otono",
+    "root",
+    "otono-",
+    "西班牙文 otoño (秋天、落下)",
+    "秋天、落下"
+  ],
+  [
+    "root-oye",
+    "root",
+    "oye-",
+    "西班牙文 ¡Oye! (嘿！)",
+    "嘿！"
+  ],
+  [
+    "root-paella",
+    "root",
+    "paella-",
+    "西班牙文 paella (西班牙海鮮飯)",
+    "西班牙海鮮飯"
+  ],
+  [
+    "root-pag",
+    "root",
+    "pag-",
+    "西班牙文 paga (支付、薪水)",
+    "支付、薪水、付款"
+  ],
+  [
+    "root-pais",
+    "root",
+    "pais-",
+    "西班牙文 país (國家、鄉村)",
+    "國家、鄉村"
+  ],
+  [
+    "root-paj",
+    "root",
+    "paj-",
+    "西班牙文 pajita (吸管、稻草)",
+    "吸管、稻草"
+  ],
+  [
+    "root-pajaro",
+    "root",
+    "pajaro-",
+    "西班牙文 pájaro (鳥)",
+    "鳥"
+  ],
+  [
+    "root-palabra",
+    "root",
+    "palabra-",
+    "西班牙文 palabra (單字、話語)",
+    "單字、話語"
+  ],
+  [
+    "root-palabrota",
+    "root",
+    "palabrota-",
+    "西班牙文 palabrota (髒話)",
+    "髒話"
+  ],
+  [
+    "root-palac",
+    "root",
+    "palac-",
+    "西班牙文 palacio (宮殿)",
+    "宮殿"
+  ],
+  [
+    "root-palo",
+    "root",
+    "palo-",
+    "西班牙文 palo (棍子、黏貼)",
+    "棍子、黏貼"
+  ],
+  [
+    "root-pan",
+    "root",
+    "pan-",
+    "西班牙文 pan (麵包、恐慌)",
+    "麵包、恐慌"
+  ],
+  [
+    "root-panuelo",
+    "root",
+    "panuelo-",
+    "西班牙文 pañuelo (手帕)",
+    "手帕"
+  ],
+  [
+    "root-papa",
+    "root",
+    "papa-",
+    "西班牙文 papa (馬鈴薯、爸爸)",
+    "馬鈴薯、爸爸"
+  ],
+  [
+    "root-papas",
+    "root",
+    "papas-",
+    "西班牙文 papasal (瑣事)",
+    "瑣事"
+  ],
+  [
+    "root-papel",
+    "root",
+    "papel-",
+    "西班牙文 papel (紙、報紙)",
+    "紙、報紙、論文"
+  ],
+  [
+    "root-paqu",
+    "root",
+    "paqu-",
+    "西班牙文 paquete (包裹)",
+    "包裹"
+  ],
+  [
+    "root-paus",
+    "root",
+    "paus-",
+    "西班牙文 pausar (暫停)",
+    "暫停"
+  ],
+  [
+    "root-pavo",
+    "root",
+    "pavo-",
+    "西班牙文 pavo (火雞、土耳其)",
+    "火雞、土耳其"
+  ],
+  [
+    "root-paz",
+    "root",
+    "paz-",
+    "西班牙文 paz (和平)",
+    "和平"
+  ],
+  [
+    "root-peat",
+    "root",
+    "peat-",
+    "西班牙文 peatón (行人)",
+    "行人"
+  ],
+  [
+    "root-peaton",
+    "root",
+    "peaton-",
+    "西班牙文 peatonal (行人)",
+    "行人"
+  ],
+  [
+    "root-pecho",
+    "root",
+    "pecho-",
+    "西班牙文 pecho (胸部、箱子)",
+    "胸部、箱子"
+  ],
+  [
+    "root-pect",
+    "root",
+    "pect-",
+    "西班牙文 pechuga (胸部、乳房)",
+    "胸部、乳房"
+  ],
+  [
+    "root-peg",
+    "root",
+    "peg-",
+    "西班牙文 pegar (打擊、貼上)",
+    "打擊、貼上"
+  ],
+  [
+    "root-pein",
+    "root",
+    "pein-",
+    "西班牙文 peine (梳子、梳頭)",
+    "梳子、梳頭"
+  ],
+  [
+    "root-peor",
+    "root",
+    "peor-",
+    "西班牙文 peor (更糟的)",
+    "更糟的"
+  ],
+  [
+    "root-pep",
+    "root",
+    "pep-",
+    "西班牙文 pepino (小黃瓜)",
+    "小黃瓜"
+  ],
+  [
+    "root-pequenajo",
+    "root",
+    "pequenajo-",
+    "西班牙文 pequeñajo (小的)",
+    "小的"
+  ],
+  [
+    "root-pequeno",
+    "root",
+    "pequeno-",
+    "西班牙文 pequeño (小的)",
+    "小的"
+  ],
+  [
+    "root-pera",
+    "root",
+    "pera-",
+    "西班牙文 pera (梨子)",
+    "梨子"
+  ],
+  [
+    "root-percha",
+    "root",
+    "percha-",
+    "西班牙文 percha (衣架)",
+    "衣架"
+  ],
+  [
+    "root-perd",
+    "root",
+    "perd-",
+    "西班牙文 pérdida (損失、遺失)",
+    "損失、遺失、失去"
+  ],
+  [
+    "root-pero",
+    "root",
+    "pero-",
+    "西班牙文 pero (但是)",
+    "但是"
+  ],
+  [
+    "root-perro",
+    "root",
+    "perro-",
+    "西班牙文 perro (狗)",
+    "狗"
+  ],
+  [
+    "root-pes",
+    "root",
+    "pes-",
+    "西班牙文 pesar (稱重、重的)",
+    "稱重、重的"
+  ],
+  [
+    "root-pesc",
+    "root",
+    "pesc-",
+    "西班牙文 pescado (魚)",
+    "魚"
+  ],
+  [
+    "root-peso",
+    "root",
+    "peso-",
+    "西班牙文 peso (重量)",
+    "重量"
+  ],
+  [
+    "root-pez",
+    "root",
+    "pez-",
+    "西班牙文 pez (魚)",
+    "魚"
+  ],
+  [
+    "root-pi",
+    "root",
+    "pi-",
+    "西班牙文 piano (鋼琴)",
+    "鋼琴"
+  ],
+  [
+    "root-pijama",
+    "root",
+    "pijama-",
+    "西班牙文 pijama (睡衣)",
+    "睡衣"
+  ],
+  [
+    "root-pilates",
+    "root",
+    "pilates-",
+    "西班牙文 pilates (皮拉提斯)",
+    "皮拉提斯"
+  ],
+  [
+    "root-piloto",
+    "root",
+    "piloto-",
+    "西班牙文 piloto (飛行員)",
+    "飛行員"
+  ],
+  [
+    "root-pimienta",
+    "root",
+    "pimienta-",
+    "西班牙文 pimienta (胡椒、甜椒)",
+    "胡椒、甜椒"
+  ],
+  [
+    "root-pina",
+    "root",
+    "pina-",
+    "西班牙文 piña (鳳梨)",
+    "鳳梨"
+  ],
+  [
+    "root-pinata",
+    "root",
+    "pinata-",
+    "西班牙文 piñata (皮納塔)",
+    "皮納塔"
+  ],
+  [
+    "root-pinch",
+    "root",
+    "pinch-",
+    "西班牙文 pinchazo (刺痛、愚蠢的人)",
+    "刺痛、愚蠢的人、刺"
+  ],
+  [
+    "root-pingu",
+    "root",
+    "pingu-",
+    "西班牙文 pingüino (企鵝)",
+    "企鵝"
+  ],
+  [
+    "root-pino",
+    "root",
+    "pino-",
+    "西班牙文 pino (松樹)",
+    "松樹"
+  ],
+  [
+    "root-pinza",
+    "root",
+    "pinza-",
+    "西班牙文 pinza (曬衣夾)",
+    "曬衣夾"
+  ],
+  [
+    "root-pisc",
+    "root",
+    "pisc-",
+    "西班牙文 piscina (游泳池)",
+    "游泳池"
+  ],
+  [
+    "root-piso",
+    "root",
+    "piso-",
+    "西班牙文 piso (地板、樓層)",
+    "地板、樓層、公寓"
+  ],
+  [
+    "root-pist",
+    "root",
+    "pist-",
+    "西班牙文 pistar (壓碎)",
+    "壓碎"
+  ],
+  [
+    "root-pista",
+    "root",
+    "pista-",
+    "西班牙文 pista (道路、公路)",
+    "道路、公路"
+  ],
+  [
+    "root-pizarra",
+    "root",
+    "pizarra-",
+    "西班牙文 pizarra (黑板)",
+    "黑板"
+  ],
+  [
+    "root-pizza",
+    "root",
+    "pizza-",
+    "西班牙文 pizza (披薩)",
+    "披薩"
+  ],
+  [
+    "root-plast",
+    "root",
+    "plast-",
+    "西班牙文 plástico (塑膠)",
+    "塑膠"
+  ],
+  [
+    "root-plat",
+    "root",
+    "plat-",
+    "西班牙文 plátano (香蕉、小盤子)",
+    "香蕉、小盤子、菜餚"
+  ],
+  [
+    "root-plata",
+    "root",
+    "plata-",
+    "西班牙文 plata (銀、銀色的)",
+    "銀、銀色的"
+  ],
+  [
+    "root-plato",
+    "root",
+    "plato-",
+    "西班牙文 plato (盤子)",
+    "盤子"
+  ],
+  [
+    "root-playa",
+    "root",
+    "playa-",
+    "西班牙文 playa (海灘)",
+    "海灘"
+  ],
+  [
+    "root-plaz",
+    "root",
+    "plaz-",
+    "西班牙文 aplazar (延期、推遲)",
+    "延期、推遲"
+  ],
+  [
+    "root-pliego",
+    "root",
+    "pliego-",
+    "西班牙文 pliego (床單、紙張)",
+    "床單、紙張"
+  ],
+  [
+    "root-pluma",
+    "root",
+    "pluma-",
+    "西班牙文 pluma (筆、羽毛)",
+    "筆、羽毛"
+  ],
+  [
+    "root-po",
+    "root",
+    "po-",
+    "西班牙文 poeta (詩人)",
+    "詩人"
+  ],
+  [
+    "root-pobre",
+    "root",
+    "pobre-",
+    "西班牙文 pobre (貧窮的、可憐的)",
+    "貧窮的、可憐的"
+  ],
+  [
+    "root-poco",
+    "root",
+    "poco-",
+    "西班牙文 poco (小的、少的)",
+    "小的、少的"
+  ],
+  [
+    "root-poema",
+    "root",
+    "poema-",
+    "西班牙文 poema (詩)",
+    "詩"
+  ],
+  [
+    "root-poesia",
+    "root",
+    "poesia-",
+    "西班牙文 poesía (詩歌)",
+    "詩歌"
+  ],
+  [
+    "root-policia",
+    "root",
+    "policia-",
+    "西班牙文 policía (警察)",
+    "警察"
+  ],
+  [
+    "root-polit",
+    "root",
+    "polit-",
+    "西班牙文 político (政治的、政治)",
+    "政治的、政治"
+  ],
+  [
+    "root-poliza",
+    "root",
+    "poliza-",
+    "西班牙文 póliza (政策)",
+    "政策"
+  ],
+  [
+    "root-pollo",
+    "root",
+    "pollo-",
+    "西班牙文 pollo (雞肉、雞)",
+    "雞肉、雞"
+  ],
+  [
+    "root-polv",
+    "root",
+    "polv-",
+    "西班牙文 polvo (灰塵、粉末)",
+    "灰塵、粉末"
+  ],
+  [
+    "root-pom",
+    "root",
+    "pom-",
+    "西班牙文 pomada (藥膏)",
+    "藥膏"
+  ],
+  [
+    "root-pop",
+    "root",
+    "pop-",
+    "西班牙文 pop (流行音樂、砰一聲)",
+    "流行音樂、砰一聲"
+  ],
+  [
+    "root-por",
+    "root",
+    "por-",
+    "西班牙文 por (由於、因為)",
+    "由於、因為"
+  ],
+  [
+    "root-porque",
+    "root",
+    "porque-",
+    "西班牙文 porque (因為)",
+    "因為"
+  ],
+  [
+    "root-pract",
+    "root",
+    "pract-",
+    "西班牙文 prácticas (實習、練習)",
+    "實習、練習、實踐"
+  ],
+  [
+    "root-practic",
+    "root",
+    "practic-",
+    "西班牙文 practicar (練習、實踐)",
+    "練習、實踐"
+  ],
+  [
+    "root-praesep",
+    "root",
+    "praesep-",
+    "西班牙文 pesebre (馬槽)",
+    "馬槽"
+  ],
+  [
+    "root-prem",
+    "root",
+    "prem-",
+    "西班牙文 premio (獎品、獎金)",
+    "獎品、獎金"
+  ],
+  [
+    "root-prens",
+    "root",
+    "prens-",
+    "西班牙文 prensar (壓榨、壓平)",
+    "壓榨、壓平"
+  ],
+  [
+    "root-prest",
+    "root",
+    "prest-",
+    "西班牙文 préstamo (貸款)",
+    "貸款"
+  ],
+  [
+    "root-prev",
+    "root",
+    "prev-",
+    "西班牙文 previo (先前的)",
+    "先前的"
+  ],
+  [
+    "root-prisa",
+    "root",
+    "prisa-",
+    "西班牙文 prisa (匆忙、衝)",
+    "匆忙、衝"
+  ],
+  [
+    "root-profesor",
+    "root",
+    "profesor-",
+    "西班牙文 profesor (老師)",
+    "老師"
+  ],
+  [
+    "root-pronto",
+    "root",
+    "pronto-",
+    "西班牙文 pronto (早的、很快)",
+    "早的、很快"
+  ],
+  [
+    "root-prorroga",
+    "root",
+    "prorroga-",
+    "西班牙文 prórroga (延伸、分機)",
+    "延伸、分機"
+  ],
+  [
+    "root-proteg",
+    "root",
+    "proteg-",
+    "西班牙文 proteger (保護)",
+    "保護"
+  ],
+  [
+    "root-proximo",
+    "root",
+    "proximo-",
+    "西班牙文 próximo (下一個、旁邊的)",
+    "下一個、旁邊的"
+  ],
+  [
+    "root-proyecto",
+    "root",
+    "proyecto-",
+    "西班牙文 proyecto (專案、計畫)",
+    "專案、計畫"
+  ],
+  [
+    "root-puerta",
+    "root",
+    "puerta-",
+    "西班牙文 puerta (門)",
+    "門"
+  ],
+  [
+    "root-puerto",
+    "root",
+    "puerto-",
+    "西班牙文 puerto (港口)",
+    "港口"
+  ],
+  [
+    "root-pues",
+    "root",
+    "pues-",
+    "西班牙文 pues (然後、當時)",
+    "然後、當時、好地"
+  ],
+  [
+    "root-pulm",
+    "root",
+    "pulm-",
+    "西班牙文 pulmón (肺)",
+    "肺"
+  ],
+  [
+    "root-que",
+    "root",
+    "que-",
+    "西班牙文 qué (什麼、那個)",
+    "什麼、那個"
+  ],
+  [
+    "root-quebr",
+    "root",
+    "quebr-",
+    "西班牙文 quebrar (破產、折斷)",
+    "破產、折斷"
+  ],
+  [
+    "root-quej",
+    "root",
+    "quej-",
+    "西班牙文 quejarse (抱怨)",
+    "抱怨"
+  ],
+  [
+    "root-queja",
+    "root",
+    "queja-",
+    "西班牙文 queja (抱怨、投訴)",
+    "抱怨、投訴"
+  ],
+  [
+    "root-queso",
+    "root",
+    "queso-",
+    "西班牙文 queso (起司)",
+    "起司"
+  ],
+  [
+    "root-quien",
+    "root",
+    "quien-",
+    "西班牙文 quien (誰)",
+    "誰"
+  ],
+  [
+    "root-quienes",
+    "root",
+    "quienes-",
+    "西班牙文 quienes (誰)",
+    "誰"
+  ],
+  [
+    "root-quim",
+    "root",
+    "quim-",
+    "西班牙文 química (化學)",
+    "化學"
+  ],
+  [
+    "root-quince",
+    "root",
+    "quince-",
+    "西班牙文 quince (十五)",
+    "十五"
+  ],
+  [
+    "root-quinientos",
+    "root",
+    "quinientos-",
+    "西班牙文 quinientos (五百)",
+    "五百"
+  ],
+  [
+    "root-quinto",
+    "root",
+    "quinto-",
+    "西班牙文 quinto (第五)",
+    "第五"
+  ],
+  [
+    "root-quiosco",
+    "root",
+    "quiosco-",
+    "西班牙文 quiosco (報攤、亭子)",
+    "報攤、亭子"
+  ],
+  [
+    "root-quit",
+    "root",
+    "quit-",
+    "西班牙文 quitarse (脫下、起飛)",
+    "脫下、起飛、移除"
+  ],
+  [
+    "root-quiza",
+    "root",
+    "quiza-",
+    "西班牙文 quizá (也許、可能)",
+    "也許、可能"
+  ],
+  [
+    "root-quizas",
+    "root",
+    "quizas-",
+    "西班牙文 quizás (也許、可能)",
+    "也許、可能"
+  ],
+  [
+    "root-rab",
+    "root",
+    "rab-",
+    "西班牙文 rabia (憤怒)",
+    "憤怒"
+  ],
+  [
+    "root-rall",
+    "root",
+    "rall-",
+    "西班牙文 rallado (磨碎的)",
+    "磨碎的"
+  ],
+  [
+    "root-ramadan",
+    "root",
+    "ramadan-",
+    "西班牙文 Ramadán (齋戒月)",
+    "齋戒月"
+  ],
+  [
+    "root-ramo",
+    "root",
+    "ramo-",
+    "西班牙文 ramo (花束)",
+    "花束"
+  ],
+  [
+    "root-raqu",
+    "root",
+    "raqu-",
+    "西班牙文 raqueta (球拍、喧鬧)",
+    "球拍、喧鬧"
+  ],
+  [
+    "root-raro",
+    "root",
+    "raro-",
+    "西班牙文 raro (奇怪的)",
+    "奇怪的"
+  ],
+  [
+    "root-raya",
+    "root",
+    "raya-",
+    "西班牙文 raya (條紋)",
+    "條紋"
+  ],
+  [
+    "root-re",
+    "root",
+    "re-",
+    "西班牙文 real (真實的、女王)",
+    "真實的、女王、王后"
+  ],
+  [
+    "root-rec",
+    "root",
+    "rec-",
+    "西班牙文 recado (訊息、食譜)",
+    "訊息、食譜"
+  ],
+  [
+    "root-recib",
+    "root",
+    "recib-",
+    "西班牙文 recibo (收據、收到)",
+    "收據、收到"
+  ],
+  [
+    "root-rect",
+    "root",
+    "rect-",
+    "西班牙文 rectificar (更正、糾正)",
+    "更正、糾正"
+  ],
+  [
+    "root-red",
+    "root",
+    "red-",
+    "西班牙文 red (網路)",
+    "網路"
+  ],
+  [
+    "root-reir",
+    "root",
+    "reir-",
+    "西班牙文 reír (笑)",
+    "笑"
+  ],
+  [
+    "root-reloj",
+    "root",
+    "reloj-",
+    "西班牙文 reloj (時鐘、手錶)",
+    "時鐘、手錶、觀看"
+  ],
+  [
+    "root-rend",
+    "root",
+    "rend-",
+    "西班牙文 rendir (生產)",
+    "生產"
+  ],
+  [
+    "root-renta",
+    "root",
+    "renta-",
+    "西班牙文 renta (收入)",
+    "收入"
+  ],
+  [
+    "root-resaca",
+    "root",
+    "resaca-",
+    "西班牙文 resaca (暗流)",
+    "暗流"
+  ],
+  [
+    "root-resto",
+    "root",
+    "resto-",
+    "西班牙文 resto (剩餘部分、休息)",
+    "剩餘部分、休息、靜養"
+  ],
+  [
+    "root-restos",
+    "root",
+    "restos-",
+    "西班牙文 restos (遺骸、遺跡)",
+    "遺骸、遺跡"
+  ],
+  [
+    "root-reto",
+    "root",
+    "reto-",
+    "西班牙文 reto (挑戰)",
+    "挑戰"
+  ],
+  [
+    "root-reun",
+    "root",
+    "reun-",
+    "西班牙文 reunir (聚集、收集)",
+    "聚集、收集"
+  ],
+  [
+    "root-rey",
+    "root",
+    "rey-",
+    "西班牙文 rey (國王)",
+    "國王"
+  ],
+  [
+    "root-rez",
+    "root",
+    "rez-",
+    "西班牙文 rezar (祈禱)",
+    "祈禱"
+  ],
+  [
+    "root-ricardo",
+    "root",
+    "ricardo-",
+    "西班牙文 Ricardo (理查)",
+    "理查"
+  ],
+  [
+    "root-rico",
+    "root",
+    "rico-",
+    "西班牙文 rico (富有的、豐富的)",
+    "富有的、豐富的"
+  ],
+  [
+    "root-ridiculo",
+    "root",
+    "ridiculo-",
+    "西班牙文 ridículo (荒謬的)",
+    "荒謬的"
+  ],
+  [
+    "root-riego",
+    "root",
+    "riego-",
+    "西班牙文 riego (灌溉)",
+    "灌溉"
+  ],
+  [
+    "root-rinc",
+    "root",
+    "rinc-",
+    "西班牙文 rincón (角落、轉角)",
+    "角落、轉角"
+  ],
+  [
+    "root-rio",
+    "root",
+    "rio-",
+    "西班牙文 río (河流)",
+    "河流"
+  ],
+  [
+    "root-ritmo",
+    "root",
+    "ritmo-",
+    "西班牙文 ritmo (節奏)",
+    "節奏"
+  ],
+  [
+    "root-riv",
+    "root",
+    "riv-",
+    "西班牙文 rival (對手)",
+    "對手"
+  ],
+  [
+    "root-riz",
+    "root",
+    "riz-",
+    "西班牙文 rizado (捲曲的、捲曲)",
+    "捲曲的、捲曲"
+  ],
+  [
+    "root-rock",
+    "root",
+    "rock-",
+    "西班牙文 rock (岩石、搖滾)",
+    "岩石、搖滾"
+  ],
+  [
+    "root-rojo",
+    "root",
+    "rojo-",
+    "西班牙文 rojo (紅色)",
+    "紅色"
+  ],
+  [
+    "root-romant",
+    "root",
+    "romant-",
+    "西班牙文 romántico (浪漫的)",
+    "浪漫的"
+  ],
+  [
+    "root-ronc",
+    "root",
+    "ronc-",
+    "西班牙文 roncar (打呼)",
+    "打呼"
+  ],
+  [
+    "root-ronqu",
+    "root",
+    "ronqu-",
+    "西班牙文 ronquido (打呼)",
+    "打呼"
+  ],
+  [
+    "root-ropa",
+    "root",
+    "ropa-",
+    "西班牙文 ropa (衣服、服裝)",
+    "衣服、服裝"
+  ],
+  [
+    "root-ros",
+    "root",
+    "ros-",
+    "西班牙文 rosado (粉紅色)",
+    "粉紅色"
+  ],
+  [
+    "root-rosa",
+    "root",
+    "rosa-",
+    "西班牙文 rosa (粉紅色)",
+    "粉紅色"
+  ],
+  [
+    "root-ru",
+    "root",
+    "ru-",
+    "西班牙文 ruido (噪音)",
+    "噪音"
+  ],
+  [
+    "root-rub",
+    "root",
+    "rub-",
+    "西班牙文 rubio (金髮的)",
+    "金髮的"
+  ],
+  [
+    "root-rumor",
+    "root",
+    "rumor-",
+    "西班牙文 rumor (謠言)",
+    "謠言"
+  ],
+  [
+    "root-rur",
+    "root",
+    "rur-",
+    "西班牙文 rural (鄉村的)",
+    "鄉村的"
+  ],
+  [
+    "root-rus",
+    "root",
+    "rus-",
+    "西班牙文 ruso (俄語、俄羅斯的)",
+    "俄語、俄羅斯的、鄉村風味的"
+  ],
+  [
+    "root-rut",
+    "root",
+    "rut-",
+    "西班牙文 rutina (日常慣例)",
+    "日常慣例"
+  ],
+  [
+    "root-ruta",
+    "root",
+    "ruta-",
+    "西班牙文 ruta (路線)",
+    "路線"
+  ],
+  [
+    "root-sab",
+    "root",
+    "sab-",
+    "西班牙文 sé (我知道)",
+    "我知道"
+  ],
+  [
+    "root-sac",
+    "root",
+    "sac-",
+    "西班牙文 sacar (拿出)",
+    "拿出"
+  ],
+  [
+    "root-saci",
+    "root",
+    "saci-",
+    "西班牙文 saciar (使滿足、解渴/飽)",
+    "使滿足、解渴/飽"
+  ],
+  [
+    "root-saco",
+    "root",
+    "saco-",
+    "西班牙文 saco (麻袋、解僱)",
+    "麻袋、解僱"
+  ],
+  [
+    "root-sancion",
+    "root",
+    "sancion-",
+    "西班牙文 sancionar (處罰、制裁)",
+    "處罰、制裁、批准"
+  ],
+  [
+    "root-sard",
+    "root",
+    "sard-",
+    "西班牙文 sardina (沙丁魚)",
+    "沙丁魚"
+  ],
+  [
+    "root-sarten",
+    "root",
+    "sarten-",
+    "西班牙文 sartén (平底鍋)",
+    "平底鍋"
+  ],
+  [
+    "root-scal",
+    "root",
+    "scal-",
+    "西班牙文 escalar (攀爬、規模)",
+    "攀爬、規模、比例尺"
+  ],
+  [
+    "root-se",
+    "root",
+    "se-",
+    "西班牙文 se (他們自己)",
+    "他們自己"
+  ],
+  [
+    "root-segur",
+    "root",
+    "segur-",
+    "西班牙文 asegurar (確保、保證)",
+    "確保、保證"
+  ],
+  [
+    "root-seis",
+    "root",
+    "seis-",
+    "西班牙文 seis (六)",
+    "六"
+  ],
+  [
+    "root-seleccion",
+    "root",
+    "seleccion-",
+    "西班牙文 seleccionar (選擇)",
+    "選擇"
+  ],
+  [
+    "root-sello",
+    "root",
+    "sello-",
+    "西班牙文 sello (郵票、印章)",
+    "郵票、印章"
+  ],
+  [
+    "root-selva",
+    "root",
+    "selva-",
+    "西班牙文 selva (叢林)",
+    "叢林"
+  ],
+  [
+    "root-sent",
+    "root",
+    "sent-",
+    "西班牙文 presenciar (目擊、親眼見證)",
+    "目擊、親眼見證"
+  ],
+  [
+    "root-separ",
+    "root",
+    "separ-",
+    "西班牙文 separado (分開的、分手)",
+    "分開的、分手、分開"
+  ],
+  [
+    "root-septiembre",
+    "root",
+    "septiembre-",
+    "西班牙文 septiembre (九月)",
+    "九月"
+  ],
+  [
+    "root-septimo",
+    "root",
+    "septimo-",
+    "西班牙文 séptimo (第七)",
+    "第七"
+  ],
+  [
+    "root-ser",
+    "root",
+    "ser-",
+    "西班牙文 ser (是、在)",
+    "是、在、嚴肅的"
+  ],
+  [
+    "root-serie",
+    "root",
+    "serie-",
+    "西班牙文 serie (系列)",
+    "系列"
+  ],
+  [
+    "root-serr",
+    "root",
+    "serr-",
+    "西班牙文 serrano (山)",
+    "山"
+  ],
+  [
+    "root-seta",
+    "root",
+    "seta-",
+    "西班牙文 seta (蘑菇)",
+    "蘑菇"
+  ],
+  [
+    "root-sexo",
+    "root",
+    "sexo-",
+    "西班牙文 sexo (性別)",
+    "性別"
+  ],
+  [
+    "root-sexto",
+    "root",
+    "sexto-",
+    "西班牙文 sexto (第六)",
+    "第六"
+  ],
+  [
+    "root-short",
+    "root",
+    "short-",
+    "西班牙文 short (短褲)",
+    "短褲"
+  ],
+  [
+    "root-si",
+    "root",
+    "si-",
+    "西班牙文 sí (是、七)",
+    "是、七、如果"
+  ],
+  [
+    "root-siempre",
+    "root",
+    "siempre-",
+    "西班牙文 siempre (總是)",
+    "總是"
+  ],
+  [
+    "root-siesta",
+    "root",
+    "siesta-",
+    "西班牙文 siesta (小睡、午睡)",
+    "小睡、午睡"
+  ],
+  [
+    "root-siglo",
+    "root",
+    "siglo-",
+    "西班牙文 siglo (世紀)",
+    "世紀"
+  ],
+  [
+    "root-silenc",
+    "root",
+    "silenc-",
+    "西班牙文 silencio (沉默、安靜)",
+    "沉默、安靜"
+  ],
+  [
+    "root-sill",
+    "root",
+    "sill-",
+    "西班牙文 sillón (扶手椅)",
+    "扶手椅"
+  ],
+  [
+    "root-silla",
+    "root",
+    "silla-",
+    "西班牙文 silla (椅子)",
+    "椅子"
+  ],
+  [
+    "root-simple",
+    "root",
+    "simple-",
+    "西班牙文 simple (容易的)",
+    "容易的"
+  ],
+  [
+    "root-sin",
+    "root",
+    "sin-",
+    "西班牙文 sin (沒有)",
+    "沒有"
+  ],
+  [
+    "root-sino",
+    "root",
+    "sino-",
+    "西班牙文 sino (但是)",
+    "但是"
+  ],
+  [
+    "root-sintoma",
+    "root",
+    "sintoma-",
+    "西班牙文 síntoma (症狀)",
+    "症狀"
+  ],
+  [
+    "root-sit",
+    "root",
+    "sit-",
+    "西班牙文 situar (地方、場所)",
+    "地方、場所"
+  ],
+  [
+    "root-sobre",
+    "root",
+    "sobre-",
+    "西班牙文 sobre (在…上面)",
+    "在…上面"
+  ],
+  [
+    "root-sofa",
+    "root",
+    "sofa-",
+    "西班牙文 sofá (沙發)",
+    "沙發"
+  ],
+  [
+    "root-soga",
+    "root",
+    "soga-",
+    "西班牙文 soga (繩子)",
+    "繩子"
+  ],
+  [
+    "root-sombr",
+    "root",
+    "sombr-",
+    "西班牙文 sombrar (遮蔭、使有陰影)",
+    "遮蔭、使有陰影"
+  ],
+  [
+    "root-sombra",
+    "root",
+    "sombra-",
+    "西班牙文 sombra (影子)",
+    "影子"
+  ],
+  [
+    "root-sopa",
+    "root",
+    "sopa-",
+    "西班牙文 sopa (湯)",
+    "湯"
+  ],
+  [
+    "root-soso",
+    "root",
+    "soso-",
+    "西班牙文 soso (清淡的、乏味的)",
+    "清淡的、乏味的"
+  ],
+  [
+    "root-sot",
+    "root",
+    "sot-",
+    "西班牙文 sótano (地下室)",
+    "地下室"
+  ],
+  [
+    "root-stab",
+    "root",
+    "stab-",
+    "西班牙文 estable (穩定的)",
+    "穩定的"
+  ],
+  [
+    "root-stru",
+    "root",
+    "stru-",
+    "西班牙文 destruir (摧毀、破壞)",
+    "摧毀、破壞"
+  ],
+  [
+    "root-su",
+    "root",
+    "su-",
+    "西班牙文 su (他的)",
+    "他的"
+  ],
+  [
+    "root-suav",
+    "root",
+    "suav-",
+    "西班牙文 suavizar (軟化、緩和)",
+    "軟化、緩和"
+  ],
+  [
+    "root-suave",
+    "root",
+    "suave-",
+    "西班牙文 suave (光滑的、順利的)",
+    "光滑的、順利的"
+  ],
+  [
+    "root-sub",
+    "root",
+    "sub-",
+    "西班牙文 subir (上去)",
+    "上去"
+  ],
+  [
+    "root-suc",
+    "root",
+    "suc-",
+    "西班牙文 sucio (髒的)",
+    "髒的"
+  ],
+  [
+    "root-suced",
+    "root",
+    "suced-",
+    "西班牙文 suceder (發生)",
+    "發生"
+  ],
+  [
+    "root-sud",
+    "root",
+    "sud-",
+    "西班牙文 sudar (流汗)",
+    "流汗"
+  ],
+  [
+    "root-sudamer",
+    "root",
+    "sudamer-",
+    "西班牙文 Sudamérica (南美洲)",
+    "南美洲"
+  ],
+  [
+    "root-sudameric",
+    "root",
+    "sudameric-",
+    "西班牙文 sudamericano (南美洲的)",
+    "南美洲的"
+  ],
+  [
+    "root-sudeste",
+    "root",
+    "sudeste-",
+    "西班牙文 sudeste (東南方)",
+    "東南方"
+  ],
+  [
+    "root-sudoeste",
+    "root",
+    "sudoeste-",
+    "西班牙文 sudoeste (西南方)",
+    "西南方"
+  ],
+  [
+    "root-suegra",
+    "root",
+    "suegra-",
+    "西班牙文 suegra (岳母、婆婆)",
+    "岳母、婆婆"
+  ],
+  [
+    "root-suegro",
+    "root",
+    "suegro-",
+    "西班牙文 suegro (岳父、公公)",
+    "岳父、公公"
+  ],
+  [
+    "root-sueldo",
+    "root",
+    "sueldo-",
+    "西班牙文 sueldo (工資、薪水)",
+    "工資、薪水"
+  ],
+  [
+    "root-suele",
+    "root",
+    "suele-",
+    "西班牙文 suelear (丟、投擲)",
+    "丟、投擲"
+  ],
+  [
+    "root-suelo",
+    "root",
+    "suelo-",
+    "西班牙文 suelo (地面、理由)",
+    "地面、理由"
+  ],
+  [
+    "root-sueno",
+    "root",
+    "sueno-",
+    "西班牙文 sueño (夢想、夢)",
+    "夢想、夢"
+  ],
+  [
+    "root-sueter",
+    "root",
+    "sueter-",
+    "西班牙文 suéter (毛衣)",
+    "毛衣"
+  ],
+  [
+    "root-sufr",
+    "root",
+    "sufr-",
+    "西班牙文 sufrir (遭受、受苦)",
+    "遭受、受苦"
+  ],
+  [
+    "root-sup",
+    "root",
+    "sup-",
+    "西班牙文 súper (保費、溢價)",
+    "保費、溢價、高級的"
+  ],
+  [
+    "root-supon",
+    "root",
+    "supon-",
+    "西班牙文 suponer (假設)",
+    "假設"
+  ],
+  [
+    "root-sur",
+    "root",
+    "sur-",
+    "西班牙文 sur (南方的)",
+    "南方的"
+  ],
+  [
+    "root-surfe",
+    "root",
+    "surfe-",
+    "西班牙文 surfear (衝浪、上網)",
+    "衝浪、上網"
+  ],
+  [
+    "root-suroeste",
+    "root",
+    "suroeste-",
+    "西班牙文 suroeste (西南方)",
+    "西南方"
+  ],
+  [
+    "root-surt",
+    "root",
+    "surt-",
+    "西班牙文 surtir (供應)",
+    "供應"
+  ],
+  [
+    "root-sushi",
+    "root",
+    "sushi-",
+    "西班牙文 sushi (壽司)",
+    "壽司"
+  ],
+  [
+    "root-susto",
+    "root",
+    "susto-",
+    "西班牙文 susto (驚嚇)",
+    "驚嚇"
+  ],
+  [
+    "root-tabaco",
+    "root",
+    "tabaco-",
+    "西班牙文 tabaco (菸草)",
+    "菸草"
+  ],
+  [
+    "root-tabl",
+    "root",
+    "tabl-",
+    "西班牙文 tablón (木板、棋盤)",
+    "木板、棋盤、儀表板"
+  ],
+  [
+    "root-tabla",
+    "root",
+    "tabla-",
+    "西班牙文 tabla (木板、董事會)",
+    "木板、董事會"
+  ],
+  [
+    "root-tagalo",
+    "root",
+    "tagalo-",
+    "西班牙文 tagalo (他加祿語)",
+    "他加祿語"
+  ],
+  [
+    "root-tal",
+    "root",
+    "tal-",
+    "西班牙文 tal (如此的、砍伐)",
+    "如此的、砍伐"
+  ],
+  [
+    "root-talla",
+    "root",
+    "talla-",
+    "西班牙文 talla (尺寸、大小)",
+    "尺寸、大小"
+  ],
+  [
+    "root-taller",
+    "root",
+    "taller-",
+    "西班牙文 taller (工作坊、車間)",
+    "工作坊、車間"
+  ],
+  [
+    "root-tamano",
+    "root",
+    "tamano-",
+    "西班牙文 tamaño (尺寸、大小)",
+    "尺寸、大小"
+  ],
+  [
+    "root-tambien",
+    "root",
+    "tambien-",
+    "西班牙文 también (也)",
+    "也"
+  ],
+  [
+    "root-tampoco",
+    "root",
+    "tampoco-",
+    "西班牙文 tampoco (兩者都不)",
+    "兩者都不"
+  ],
+  [
+    "root-tan",
+    "root",
+    "tan-",
+    "西班牙文 tan (所以、如此)",
+    "所以、如此"
+  ],
+  [
+    "root-tanque",
+    "root",
+    "tanque-",
+    "西班牙文 tanque (水箱、坦克)",
+    "水箱、坦克"
+  ],
+  [
+    "root-tanto",
+    "root",
+    "tanto-",
+    "西班牙文 tanto (這麼多)",
+    "這麼多"
+  ],
+  [
+    "root-tantos",
+    "root",
+    "tantos-",
+    "西班牙文 tantos (這麼多)",
+    "這麼多"
+  ],
+  [
+    "root-tapa",
+    "root",
+    "tapa-",
+    "西班牙文 tapa (蓋子)",
+    "蓋子"
+  ],
+  [
+    "root-tapas",
+    "root",
+    "tapas-",
+    "西班牙文 tapas (西班牙下酒小菜)",
+    "西班牙下酒小菜"
+  ],
+  [
+    "root-taqu",
+    "root",
+    "taqu-",
+    "西班牙文 taquilla (售票處、票房)",
+    "售票處、票房"
+  ],
+  [
+    "root-tard",
+    "root",
+    "tard-",
+    "西班牙文 tardar (拿、取)",
+    "拿、取、帶"
+  ],
+  [
+    "root-tarde",
+    "root",
+    "tarde-",
+    "西班牙文 tarde (遲到的、晚的)",
+    "遲到的、晚的"
+  ],
+  [
+    "root-tarea",
+    "root",
+    "tarea-",
+    "西班牙文 tarea (家庭作業)",
+    "家庭作業"
+  ],
+  [
+    "root-tarifa",
+    "root",
+    "tarifa-",
+    "西班牙文 tarifa (比率、速度)",
+    "比率、速度、費率"
+  ],
+  [
+    "root-tarj",
+    "root",
+    "tarj-",
+    "西班牙文 tarjeta (卡片)",
+    "卡片"
+  ],
+  [
+    "root-tarta",
+    "root",
+    "tarta-",
+    "西班牙文 tarta (蛋糕、派)",
+    "蛋糕、派、餡餅"
+  ],
+  [
+    "root-tax",
+    "root",
+    "tax-",
+    "西班牙文 tasa (比率、速度)",
+    "比率、速度、費率"
+  ],
+  [
+    "root-taxi",
+    "root",
+    "taxi-",
+    "西班牙文 taxi (計程車)",
+    "計程車"
+  ],
+  [
+    "root-taza",
+    "root",
+    "taza-",
+    "西班牙文 taza (杯子)",
+    "杯子"
+  ],
+  [
+    "root-te",
+    "root",
+    "te-",
+    "西班牙文 té (茶、你)",
+    "茶、你、你們"
+  ],
+  [
+    "root-teatro",
+    "root",
+    "teatro-",
+    "西班牙文 teatro (劇院)",
+    "劇院"
+  ],
+  [
+    "root-techo",
+    "root",
+    "techo-",
+    "西班牙文 techo (屋頂)",
+    "屋頂"
+  ],
+  [
+    "root-tecl",
+    "root",
+    "tecl-",
+    "西班牙文 teclado (鍵盤)",
+    "鍵盤"
+  ],
+  [
+    "root-tecn",
+    "root",
+    "tecn-",
+    "西班牙文 tecnología (科技、技術)",
+    "科技、技術、技術的"
+  ],
+  [
+    "root-tela",
+    "root",
+    "tela-",
+    "西班牙文 tela (織物、布料)",
+    "織物、布料"
+  ],
+  [
+    "root-telefono",
+    "root",
+    "telefono-",
+    "西班牙文 teléfono (電話)",
+    "電話"
+  ],
+  [
+    "root-tema",
+    "root",
+    "tema-",
+    "西班牙文 tema (主題、科目)",
+    "主題、科目、受試者"
+  ],
+  [
+    "root-temasc",
+    "root",
+    "temasc-",
+    "西班牙文 temascal (汗蒸幕)",
+    "汗蒸幕"
+  ],
+  [
+    "root-temor",
+    "root",
+    "temor-",
+    "西班牙文 temor (恐懼、害怕)",
+    "恐懼、害怕"
+  ],
+  [
+    "root-tesoro",
+    "root",
+    "tesoro-",
+    "西班牙文 tesoro (寶藏)",
+    "寶藏"
+  ],
+  [
+    "root-ti",
+    "root",
+    "ti-",
+    "西班牙文 ti (你、你們)",
+    "你、你們"
+  ],
+  [
+    "root-tia",
+    "root",
+    "tia-",
+    "西班牙文 tía (阿姨、姑姑)",
+    "阿姨、姑姑"
+  ],
+  [
+    "root-tierno",
+    "root",
+    "tierno-",
+    "西班牙文 tierno (溫柔的、嫩的)",
+    "溫柔的、嫩的"
+  ],
+  [
+    "root-tif",
+    "root",
+    "tif-",
+    "西班牙文 tifón (颱風)",
+    "颱風"
+  ],
+  [
+    "root-tila",
+    "root",
+    "tila-",
+    "西班牙文 tila (菩提花)",
+    "菩提花"
+  ],
+  [
+    "root-tim",
+    "root",
+    "tim-",
+    "西班牙文 tímido (害羞的)",
+    "害羞的"
+  ],
+  [
+    "root-timbre",
+    "root",
+    "timbre-",
+    "西班牙文 timbre (鈴、鐘)",
+    "鈴、鐘"
+  ],
+  [
+    "root-tio",
+    "root",
+    "tio-",
+    "西班牙文 tío (叔叔、伯伯)",
+    "叔叔、伯伯、舅舅"
+  ],
+  [
+    "root-tip",
+    "root",
+    "tip-",
+    "西班牙文 típico (典型的)",
+    "典型的"
+  ],
+  [
+    "root-tipo",
+    "root",
+    "tipo-",
+    "西班牙文 tipo (類型、打字)",
+    "類型、打字"
+  ],
+  [
+    "root-titular",
+    "root",
+    "titular-",
+    "西班牙文 titular (持有者、支架)",
+    "持有者、支架"
+  ],
+  [
+    "root-titulo",
+    "root",
+    "titulo-",
+    "西班牙文 título (標題、頭銜)",
+    "標題、頭銜"
+  ],
+  [
+    "root-toalla",
+    "root",
+    "toalla-",
+    "西班牙文 toalla (毛巾)",
+    "毛巾"
+  ],
+  [
+    "root-tob",
+    "root",
+    "tob-",
+    "西班牙文 tobillo (腳踝)",
+    "腳踝"
+  ],
+  [
+    "root-toc",
+    "root",
+    "toc-",
+    "西班牙文 tocadiscos (唱片機)",
+    "唱片機"
+  ],
+  [
+    "root-toda",
+    "root",
+    "toda-",
+    "西班牙文 toda (全部、所有)",
+    "全部、所有"
+  ],
+  [
+    "root-todas",
+    "root",
+    "todas-",
+    "西班牙文 todas (全部、所有)",
+    "全部、所有"
+  ],
+  [
+    "root-todavia",
+    "root",
+    "todavia-",
+    "西班牙文 todavía (仍然、靜止的)",
+    "仍然、靜止的"
+  ],
+  [
+    "root-todo",
+    "root",
+    "todo-",
+    "西班牙文 todo (全部、所有)",
+    "全部、所有"
+  ],
+  [
+    "root-todos",
+    "root",
+    "todos-",
+    "西班牙文 todos (全部、所有)",
+    "全部、所有"
+  ],
+  [
+    "root-tom",
+    "root",
+    "tom-",
+    "西班牙文 tomarse (拿、取)",
+    "拿、取、帶"
+  ],
+  [
+    "root-toma",
+    "root",
+    "toma-",
+    "西班牙文 toma (拍攝、鏡頭)",
+    "拍攝、鏡頭、攝取"
+  ],
+  [
+    "root-tomas",
+    "root",
+    "tomas-",
+    "西班牙文 Tomás (湯瑪斯)",
+    "湯瑪斯"
+  ],
+  [
+    "root-tomate",
+    "root",
+    "tomate-",
+    "西班牙文 tomate (番茄)",
+    "番茄"
+  ],
+  [
+    "root-tomo",
+    "root",
+    "tomo-",
+    "西班牙文 tomo (音量、體積)",
+    "音量、體積、卷"
+  ],
+  [
+    "root-tono",
+    "root",
+    "tono-",
+    "西班牙文 tono (語氣、音調)",
+    "語氣、音調"
+  ],
+  [
+    "root-tonto",
+    "root",
+    "tonto-",
+    "西班牙文 tonto (愚蠢的)",
+    "愚蠢的"
+  ],
+  [
+    "root-torneo",
+    "root",
+    "torneo-",
+    "西班牙文 torneo (錦標賽)",
+    "錦標賽"
+  ],
+  [
+    "root-tort",
+    "root",
+    "tort-",
+    "西班牙文 tortilla (西班牙馬鈴薯烘蛋／墨西哥玉米餅)",
+    "西班牙馬鈴薯烘蛋／墨西哥玉米餅"
+  ],
+  [
+    "root-torta",
+    "root",
+    "torta-",
+    "西班牙文 torta (蛋糕)",
+    "蛋糕"
+  ],
+  [
+    "root-tos",
+    "root",
+    "tos-",
+    "西班牙文 tos (咳嗽)",
+    "咳嗽"
+  ],
+  [
+    "root-tost",
+    "root",
+    "tost-",
+    "西班牙文 tostada (吐司、乾杯)",
+    "吐司、乾杯"
+  ],
+  [
+    "root-tot",
+    "root",
+    "tot-",
+    "西班牙文 total (完整的、完成)",
+    "完整的、完成"
+  ],
+  [
+    "root-tour",
+    "root",
+    "tour-",
+    "西班牙文 tour (觀光旅遊)",
+    "觀光旅遊"
+  ],
+  [
+    "root-trac",
+    "root",
+    "trac-",
+    "西班牙文 atraído (被吸引的)",
+    "被吸引的"
+  ],
+  [
+    "root-trece",
+    "root",
+    "trece-",
+    "西班牙文 trece (十三)",
+    "十三"
+  ],
+  [
+    "root-treinta",
+    "root",
+    "treinta-",
+    "西班牙文 treinta (三十)",
+    "三十"
+  ],
+  [
+    "root-tren",
+    "root",
+    "tren-",
+    "西班牙文 tren (火車)",
+    "火車"
+  ],
+  [
+    "root-tres",
+    "root",
+    "tres-",
+    "西班牙文 tres (三)",
+    "三"
+  ],
+  [
+    "root-triste",
+    "root",
+    "triste-",
+    "西班牙文 triste (悲傷的)",
+    "悲傷的"
+  ],
+  [
+    "root-trop",
+    "root",
+    "trop-",
+    "西班牙文 atropellar (輾過)",
+    "輾過"
+  ],
+  [
+    "root-trot",
+    "root",
+    "trot-",
+    "西班牙文 trotar (慢跑)",
+    "慢跑"
+  ],
+  [
+    "root-troz",
+    "root",
+    "troz-",
+    "西班牙文 trozo (塊、片)",
+    "塊、片、件"
+  ],
+  [
+    "root-trueno",
+    "root",
+    "trueno-",
+    "西班牙文 trueno (雷聲、霹靂雷聲)",
+    "雷聲、霹靂雷聲"
+  ],
+  [
+    "root-tu",
+    "root",
+    "tu-",
+    "西班牙文 tu (你的、你們的)",
+    "你的、你們的、你"
+  ],
+  [
+    "root-turist",
+    "root",
+    "turist-",
+    "西班牙文 turístico (遊客)",
+    "遊客"
+  ],
+  [
+    "root-turno",
+    "root",
+    "turno-",
+    "西班牙文 turno (轉彎、輪流)",
+    "轉彎、輪流"
+  ],
+  [
+    "root-tutela",
+    "root",
+    "tutela-",
+    "西班牙文 tutela (監護權)",
+    "監護權"
+  ],
+  [
+    "root-tutor",
+    "root",
+    "tutor-",
+    "西班牙文 tutor (家教、導師)",
+    "家教、導師"
+  ],
+  [
+    "root-tuya",
+    "root",
+    "tuya-",
+    "西班牙文 tuya (你的)",
+    "你的"
+  ],
+  [
+    "root-tuyo",
+    "root",
+    "tuyo-",
+    "西班牙文 tuyo (你的)",
+    "你的"
+  ],
+  [
+    "root-u",
+    "root",
+    "u-",
+    "西班牙文 u (u)",
+    "u"
+  ],
+  [
+    "root-ucran",
+    "root",
+    "ucran-",
+    "西班牙文 Ucrania (烏克蘭)",
+    "烏克蘭"
+  ],
+  [
+    "root-ultimo",
+    "root",
+    "ultimo-",
+    "西班牙文 último (最後的、持續)",
+    "最後的、持續"
+  ],
+  [
+    "root-un",
+    "root",
+    "un-",
+    "西班牙文 un (a)",
+    "a"
+  ],
+  [
+    "root-una",
+    "root",
+    "una-",
+    "西班牙文 una (一、一個)",
+    "一、一個"
+  ],
+  [
+    "root-unesco",
+    "root",
+    "unesco-",
+    "西班牙文 UNESCO (聯合國教科文組織)",
+    "聯合國教科文組織"
+  ],
+  [
+    "root-uni",
+    "root",
+    "uni-",
+    "西班牙文 unir (加入、只有)",
+    "加入、只有、唯一的"
+  ],
+  [
+    "root-uno",
+    "root",
+    "uno-",
+    "西班牙文 uno (一、一個)",
+    "一、一個"
+  ],
+  [
+    "root-urb",
+    "root",
+    "urb-",
+    "西班牙文 urbano (城市的)",
+    "城市的"
+  ],
+  [
+    "root-urg",
+    "root",
+    "urg-",
+    "西班牙文 urgencia (緊急)",
+    "緊急"
+  ],
+  [
+    "root-us",
+    "root",
+    "us-",
+    "西班牙文 usar (使用)",
+    "使用"
+  ],
+  [
+    "root-usb",
+    "root",
+    "usb-",
+    "西班牙文 USB (USB隨身碟)",
+    "USB隨身碟"
+  ],
+  [
+    "root-uso",
+    "root",
+    "uso-",
+    "西班牙文 uso (使用、用途)",
+    "使用、用途"
+  ],
+  [
+    "root-usted",
+    "root",
+    "usted-",
+    "西班牙文 usted (你、你們)",
+    "你、你們"
+  ],
+  [
+    "root-ustedes",
+    "root",
+    "ustedes-",
+    "西班牙文 ustedes (你、你們)",
+    "你、你們"
+  ],
+  [
+    "root-util",
+    "root",
+    "util-",
+    "西班牙文 útil (有用的)",
+    "有用的"
+  ],
+  [
+    "root-uva",
+    "root",
+    "uva-",
+    "西班牙文 uva (葡萄)",
+    "葡萄"
+  ],
+  [
+    "root-vaca",
+    "root",
+    "vaca-",
+    "西班牙文 vaca (母牛)",
+    "母牛"
+  ],
+  [
+    "root-vacia",
+    "root",
+    "vacia-",
+    "西班牙文 vacía (空的)",
+    "空的"
+  ],
+  [
+    "root-vacio",
+    "root",
+    "vacio-",
+    "西班牙文 vacío (空的)",
+    "空的"
+  ],
+  [
+    "root-vacun",
+    "root",
+    "vacun-",
+    "西班牙文 vacunar (接種疫苗)",
+    "接種疫苗"
+  ],
+  [
+    "root-vago",
+    "root",
+    "vago-",
+    "西班牙文 vago (懶惰的)",
+    "懶惰的"
+  ],
+  [
+    "root-vain",
+    "root",
+    "vain-",
+    "西班牙文 vainilla (香草)",
+    "香草"
+  ],
+  [
+    "root-vais",
+    "root",
+    "vais-",
+    "西班牙文 vais (你去)",
+    "你去"
+  ],
+  [
+    "root-vamos",
+    "root",
+    "vamos-",
+    "西班牙文 vamos (我們走吧)",
+    "我們走吧"
+  ],
+  [
+    "root-vapor",
+    "root",
+    "vapor-",
+    "西班牙文 vapor (蒸氣)",
+    "蒸氣"
+  ],
+  [
+    "root-var",
+    "root",
+    "var-",
+    "西班牙文 varón (男性的、雄性的)",
+    "男性的、雄性的、各種各樣的"
+  ],
+  [
+    "root-vara",
+    "root",
+    "vara-",
+    "西班牙文 vara (棍子、黏貼)",
+    "棍子、黏貼"
+  ],
+  [
+    "root-varios",
+    "root",
+    "varios-",
+    "西班牙文 varios (幾個)",
+    "幾個"
+  ],
+  [
+    "root-vaso",
+    "root",
+    "vaso-",
+    "西班牙文 vaso (玻璃、玻璃杯)",
+    "玻璃、玻璃杯"
+  ],
+  [
+    "root-vaya",
+    "root",
+    "vaya-",
+    "西班牙文 vaya (好地、井)",
+    "好地、井"
+  ],
+  [
+    "root-ve",
+    "root",
+    "ve-",
+    "西班牙文 ve (v)",
+    "v"
+  ],
+  [
+    "root-vec",
+    "root",
+    "vec-",
+    "西班牙文 vecino (鄰居)",
+    "鄰居"
+  ],
+  [
+    "root-veg",
+    "root",
+    "veg-",
+    "西班牙文 vegano (純素食者)",
+    "純素食者"
+  ],
+  [
+    "root-vegetari",
+    "root",
+    "vegetari-",
+    "西班牙文 vegetariano (素食者)",
+    "素食者"
+  ],
+  [
+    "root-veinte",
+    "root",
+    "veinte-",
+    "西班牙文 veinte (二十)",
+    "二十"
+  ],
+  [
+    "root-veinticinco",
+    "root",
+    "veinticinco-",
+    "西班牙文 veinticinco (二十五)",
+    "二十五"
+  ],
+  [
+    "root-veinticuatro",
+    "root",
+    "veinticuatro-",
+    "西班牙文 veinticuatro (二十四)",
+    "二十四"
+  ],
+  [
+    "root-veintidos",
+    "root",
+    "veintidos-",
+    "西班牙文 veintidós (二十二)",
+    "二十二"
+  ],
+  [
+    "root-veintiocho",
+    "root",
+    "veintiocho-",
+    "西班牙文 veintiocho (二十八)",
+    "二十八"
+  ],
+  [
+    "root-veintiseis",
+    "root",
+    "veintiseis-",
+    "西班牙文 veintiséis (二十六)",
+    "二十六"
+  ],
+  [
+    "root-veintisi",
+    "root",
+    "veintisi-",
+    "西班牙文 veintisiete (二十七)",
+    "二十七"
+  ],
+  [
+    "root-veintitr",
+    "root",
+    "veintitr-",
+    "西班牙文 veintitrés (二十三)",
+    "二十三"
+  ],
+  [
+    "root-veintiuno",
+    "root",
+    "veintiuno-",
+    "西班牙文 veintiuno (二十一)",
+    "二十一"
+  ],
+  [
+    "root-vela",
+    "root",
+    "vela-",
+    "西班牙文 vela (蠟燭)",
+    "蠟燭"
+  ],
+  [
+    "root-vest",
+    "root",
+    "vest-",
+    "西班牙文 vestido (洋裝、穿著)",
+    "洋裝、穿著、穿衣服"
+  ],
+  [
+    "root-vez",
+    "root",
+    "vez-",
+    "西班牙文 vez (時間、次數)",
+    "時間、次數"
+  ],
+  [
+    "root-vi",
+    "root",
+    "vi-",
+    "西班牙文 extraviar (遺失、迷路)",
+    "遺失、迷路"
+  ],
+  [
+    "root-victima",
+    "root",
+    "victima-",
+    "西班牙文 víctima (受害者)",
+    "受害者"
+  ],
+  [
+    "root-vieja",
+    "root",
+    "vieja-",
+    "西班牙文 vieja (女人)",
+    "女人"
+  ],
+  [
+    "root-viejo",
+    "root",
+    "viejo-",
+    "西班牙文 viejo (老的、舊的)",
+    "老的、舊的"
+  ],
+  [
+    "root-vill",
+    "root",
+    "vill-",
+    "西班牙文 villeta (小鎮)",
+    "小鎮"
+  ],
+  [
+    "root-villa",
+    "root",
+    "villa-",
+    "西班牙文 villa (別墅)",
+    "別墅"
+  ],
+  [
+    "root-violin",
+    "root",
+    "violin-",
+    "西班牙文 violín (小提琴)",
+    "小提琴"
+  ],
+  [
+    "root-virgen",
+    "root",
+    "virgen-",
+    "西班牙文 virgen (處女、未開發的)",
+    "處女、未開發的"
+  ],
+  [
+    "root-virus",
+    "root",
+    "virus-",
+    "西班牙文 virus (病毒)",
+    "病毒"
+  ],
+  [
+    "root-viv",
+    "root",
+    "viv-",
+    "西班牙文 supervivencia (生存、存活)",
+    "生存、存活"
+  ],
+  [
+    "root-viñ",
+    "root",
+    "viñ-",
+    "西班牙文 viñeta (漫畫格、小插圖)",
+    "漫畫格、小插圖"
+  ],
+  [
+    "root-vom",
+    "root",
+    "vom-",
+    "西班牙文 vómito (嘔吐)",
+    "嘔吐"
+  ],
+  [
+    "root-vosotras",
+    "root",
+    "vosotras-",
+    "西班牙文 vosotras (你、你們)",
+    "你、你們"
+  ],
+  [
+    "root-vosotros",
+    "root",
+    "vosotros-",
+    "西班牙文 vosotros (你、你們)",
+    "你、你們"
+  ],
+  [
+    "root-vostr",
+    "root",
+    "vostr-",
+    "西班牙文 vuestra (你的、你們的)",
+    "你的、你們的"
+  ],
+  [
+    "root-voz",
+    "root",
+    "voz-",
+    "西班牙文 voz (聲音)",
+    "聲音"
+  ],
+  [
+    "root-waterpolo",
+    "root",
+    "waterpolo-",
+    "西班牙文 waterpolo (水球)",
+    "水球"
+  ],
+  [
+    "root-wifi",
+    "root",
+    "wifi-",
+    "西班牙文 wifi (無線網路)",
+    "無線網路"
+  ],
+  [
+    "root-y",
+    "root",
+    "y-",
+    "西班牙文 y (和、與)",
+    "和、與"
+  ],
+  [
+    "root-ya",
+    "root",
+    "ya-",
+    "西班牙文 ya (已經)",
+    "已經"
+  ],
+  [
+    "root-yema",
+    "root",
+    "yema-",
+    "西班牙文 yema (蛋黃)",
+    "蛋黃"
+  ],
+  [
+    "root-yerno",
+    "root",
+    "yerno-",
+    "西班牙文 yerno (女婿)",
+    "女婿"
+  ],
+  [
+    "root-yo",
+    "root",
+    "yo-",
+    "西班牙文 yo (I)",
+    "I"
+  ],
+  [
+    "root-yoga",
+    "root",
+    "yoga-",
+    "西班牙文 yoga (瑜伽)",
+    "瑜伽"
+  ],
+  [
+    "root-yogur",
+    "root",
+    "yogur-",
+    "西班牙文 yogur (優格)",
+    "優格"
+  ],
+  [
+    "root-youtube",
+    "root",
+    "youtube-",
+    "西班牙文 YouTube (YouTube)",
+    "YouTube"
+  ],
+  [
+    "root-zanah",
+    "root",
+    "zanah-",
+    "西班牙文 zanahoria (胡蘿蔔)",
+    "胡蘿蔔"
+  ],
+  [
+    "root-zapat",
+    "root",
+    "zapat-",
+    "西班牙文 zapatilla (拖鞋)",
+    "拖鞋"
+  ],
+  [
+    "root-zapato",
+    "root",
+    "zapato-",
+    "西班牙文 zapato (鞋子)",
+    "鞋子"
+  ],
+  [
+    "root-zona",
+    "root",
+    "zona-",
+    "西班牙文 zona (區域、面積)",
+    "區域、面積"
+  ],
+  [
+    "root-zoolog",
+    "root",
+    "zoolog-",
+    "西班牙文 zoológico (動物園)",
+    "動物園"
+  ],
+  [
+    "root-zumo",
+    "root",
+    "zumo-",
+    "西班牙文 zumo (果汁)",
+    "果汁"
+  ],
+  [
+    "suf-ado",
+    "suffix",
+    "-ado / -ada",
+    "拉丁文 -atus",
+    "分詞/形、狀態"
+  ],
+  [
+    "suf-ble",
+    "suffix",
+    "-ble",
+    "拉丁文 -bilis",
+    "能夠、可…的"
+  ],
+  [
+    "suf-encia",
+    "suffix",
+    "-encia / -ancia",
+    "拉丁文 -entia",
+    "抽象狀態、名詞"
+  ],
+  [
+    "suf-ero",
+    "suffix",
+    "-ero / -era",
+    "拉丁文 -arius",
+    "相關人、場所、物品"
+  ],
+  [
+    "suf-eta",
+    "suffix",
+    "-eta / -ete",
+    "羅曼語 -eta (小)",
+    "小、細小、指小"
+  ],
+  [
+    "suf-ficar",
+    "suffix",
+    "-ificar",
+    "拉丁文 -ficare",
+    "使成為(v.)"
+  ],
+  [
+    "suf-ico",
+    "suffix",
+    "-ico / -ica",
+    "希臘文 -ikos / 拉丁文 -icus (…的)",
+    "…的、相關的、屬性"
+  ],
+  [
+    "suf-ido",
+    "suffix",
+    "-ido / -ida",
+    "拉丁文 -itus",
+    "分詞/形、名詞"
+  ],
+  [
+    "suf-illa",
+    "suffix",
+    "-illa",
+    "詞尾",
+    "-illa 字尾"
+  ],
+  [
+    "suf-illo",
+    "suffix",
+    "-illo / -illa",
+    "拉丁文 -ellus",
+    "小"
+  ],
+  [
+    "suf-ito",
+    "suffix",
+    "-ito / -ita",
+    "拉丁文 -itus (小)",
+    "小、可愛、指小"
   ]
 ];
 
@@ -2803,7 +11287,7 @@ window.WORDS = [
     [
       "root-serv"
     ],
-    "serv- (服務/保存) + -icio (名詞字尾)"
+    "serv- (服務/保存) + -icio (n.)"
   ],
   [
     "valer",
@@ -2812,7 +11296,7 @@ window.WORDS = [
     [
       "root-val"
     ],
-    "val- (價值/強壯) + -er (動詞不定式)"
+    "val- (價值/強壯) + -er (v.)"
   ],
   [
     "propio",
@@ -2849,7 +11333,7 @@ window.WORDS = [
       "pre-pro",
       "root-sec"
     ],
-    "pro- (向前/代替) + seg- (跟隨/繼續) + -ir (動詞不定式)"
+    "pro- (向前/代替) + seg- (跟隨/繼續) + -ir (v.)"
   ],
   [
     "sujeto",
@@ -2876,7 +11360,7 @@ window.WORDS = [
     [
       "root-text"
     ],
-    "tej- (編織/文本) + -ido (過去分詞/形容詞)"
+    "tej- (編織/文本) + -ido (分詞/形)"
   ],
   [
     "estrés",
@@ -2895,7 +11379,7 @@ window.WORDS = [
       "pre-con",
       "root-vert"
     ],
-    "con- (共同/一起) + vert- (轉向/改變) + -ido (過去分詞/形容詞)"
+    "con- (共同/一起) + vert- (轉向/改變) + -ido (分詞/形)"
   ],
   [
     "desplegar",
@@ -2905,7 +11389,7 @@ window.WORDS = [
       "pre-de",
       "root-plic"
     ],
-    "de- (否定/去除) + pleg- (摺疊/複雜) + -ar (動詞不定式)"
+    "de- (否定/去除) + pleg- (摺疊/複雜) + -ar (v.)"
   ],
   [
     "especialidad",
@@ -2915,7 +11399,7 @@ window.WORDS = [
       "root-spec",
       "suf-dad"
     ],
-    "spec- (觀看/觀察) + -dad (抽象性質或狀態)"
+    "spec- (觀看/觀察) + -dad (抽象名詞)"
   ],
   [
     "pendiente",
@@ -2925,7 +11409,7 @@ window.WORDS = [
       "root-pend",
       "suf-ante"
     ],
-    "pend- (懸掛/衡量) + -ente (主動執行/處於…狀態)"
+    "pend- (懸掛/衡量) + -ente (執行者/…狀態)"
   ],
   [
     "sugerir",
@@ -2934,7 +11418,7 @@ window.WORDS = [
     [
       "root-ger"
     ],
-    "suger- (管理/姿勢) + -ir (動詞不定式)"
+    "suger- (管理/姿勢) + -ir (v.)"
   ],
   [
     "niebla",
@@ -2949,7 +11433,10 @@ window.WORDS = [
     "en serio",
     "adv./phr.",
     "認真地、當真",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "acostado",
@@ -2959,7 +11446,7 @@ window.WORDS = [
       "pre-ad",
       "root-cost"
     ],
-    "a- (朝向/使成為) + cost- (側面/肋骨) + -ado (過去分詞/形容詞)"
+    "a- (朝向/使成為) + cost- (側面/肋骨) + -ado (分詞/形)"
   ],
   [
     "toma",
@@ -2978,7 +11465,7 @@ window.WORDS = [
       "pre-con",
       "root-prob"
     ],
-    "com- (共同/一起) + prob- (測試/證明) + -ar (動詞不定式)"
+    "com- (共同/一起) + prob- (測試/證明) + -ar (v.)"
   ],
   [
     "comisaría",
@@ -3025,7 +11512,7 @@ window.WORDS = [
       "root-frecu",
       "suf-miento"
     ],
-    "frecu- (頻率) + -encia (抽象性質或狀態)"
+    "frecu- (頻率) + -encia (抽象名詞)"
   ],
   [
     "contaminar",
@@ -3034,7 +11521,7 @@ window.WORDS = [
     [
       "pre-con"
     ],
-    "con- (共同/一起) + tamin (汙染) + -ar (動詞不定式)"
+    "con- (共同/一起) + tamin (汙染) + -ar (v.)"
   ],
   [
     "abajo",
@@ -3079,7 +11566,7 @@ window.WORDS = [
     [
       "root-odor"
     ],
-    "ol- (氣味/嗅覺) + -er (動詞不定式)"
+    "ol- (氣味/嗅覺) + -er (v.)"
   ],
   [
     "maquillar",
@@ -3088,7 +11575,7 @@ window.WORDS = [
     [
       "root-maquill"
     ],
-    "maquill- (化妝/修飾) + -ar (動詞不定式)"
+    "maquill- (化妝/修飾) + -ar (v.)"
   ],
   [
     "señal",
@@ -3135,7 +11622,7 @@ window.WORDS = [
     [
       "suf-dad"
     ],
-    "amis- (友誼) + -tad (抽象性質或狀態)"
+    "amis- (友誼) + -tad (抽象名詞)"
   ],
   [
     "prestar",
@@ -3183,7 +11670,7 @@ window.WORDS = [
       "pre-pre",
       "root-jud"
     ],
-    "pre- (預先/在…之前) + juic- (判斷/審判) + -icio (名詞字尾)"
+    "pre- (預先/在…之前) + juic- (判斷/審判) + -icio (n.)"
   ],
   [
     "ingresar",
@@ -3193,7 +11680,7 @@ window.WORDS = [
       "pre-in",
       "root-grad"
     ],
-    "in- (1.否定/不 2.向內) + gres- (邁步/進展) + -ar (動詞不定式)"
+    "in- (1.否定/不 2.向內) + gres- (邁步/進展) + -ar (v.)"
   ],
   [
     "pomada",
@@ -3202,7 +11689,7 @@ window.WORDS = [
     [
       "root-pom"
     ],
-    "pom- (果實/藥膏) + -ada (過去分詞/形容詞)"
+    "pom- (果實/藥膏) + -ada (分詞/形)"
   ],
   [
     "sede",
@@ -3267,7 +11754,7 @@ window.WORDS = [
     [
       "pre-in"
     ],
-    "in- (1.否定/不 2.向內) + stal (安裝) + -ar (動詞不定式)"
+    "in- (1.否定/不 2.向內) + stal (安裝) + -ar (v.)"
   ],
   [
     "trayecto",
@@ -3294,7 +11781,7 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + sult (結果) + -ado (過去分詞/形容詞)"
+    "re- (再次/重複) + sult (結果) + -ado (分詞/形)"
   ],
   [
     "garbanzo",
@@ -3313,7 +11800,7 @@ window.WORDS = [
       "root-cad",
       "suf-dad"
     ],
-    "cad- (落下/發生) + -dad (抽象性質或狀態)"
+    "cad- (落下/發生) + -dad (抽象名詞)"
   ],
   [
     "juego",
@@ -3331,7 +11818,7 @@ window.WORDS = [
     [
       "suf-dad"
     ],
-    "ent- (實體、機構) + -dad (抽象性質或狀態)"
+    "ent- (實體、機構) + -dad (抽象名詞)"
   ],
   [
     "temporada",
@@ -3340,7 +11827,7 @@ window.WORDS = [
     [
       "root-temp"
     ],
-    "temp- (時間/時期) + -ada (過去分詞/形容詞)"
+    "temp- (時間/時期) + -ada (分詞/形)"
   ],
   [
     "relacionar",
@@ -3349,7 +11836,7 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + lacion (連接) + -ar (動詞不定式)"
+    "re- (再次/重複) + lacion (連接) + -ar (v.)"
   ],
   [
     "tasa",
@@ -3396,7 +11883,7 @@ window.WORDS = [
       "pre-de",
       "root-sec"
     ],
-    "de- (否定/去除) + sec- (跟隨/繼續) + -ar (動詞不定式)"
+    "de- (否定/去除) + sec- (跟隨/繼續) + -ar (v.)"
   ],
   [
     "técnico",
@@ -3414,7 +11901,7 @@ window.WORDS = [
     [
       "pre-en"
     ],
-    "en- (在…裡面/使成為…狀態) + chuf (插上插頭) + -ar (動詞不定式)"
+    "en- (在…裡面/使成為…狀態) + chuf (插上插頭) + -ar (v.)"
   ],
   [
     "redondo",
@@ -3481,7 +11968,7 @@ window.WORDS = [
       "pre-con",
       "root-cent"
     ],
-    "con- (共同/一起) + cent- (百/百分之一) + -ar (動詞不定式)"
+    "con- (共同/一起) + cent- (百/百分之一) + -ar (v.)"
   ],
   [
     "cierro",
@@ -3546,7 +12033,7 @@ window.WORDS = [
     [
       "pre-de"
     ],
-    "de- (否定/去除) + spej (清楚的) + -ado (過去分詞/形容詞)"
+    "de- (否定/去除) + spej (清楚的) + -ado (分詞/形)"
   ],
   [
     "molestia",
@@ -3564,7 +12051,7 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + dact (寫) + -ar (動詞不定式)"
+    "re- (再次/重複) + dact (寫) + -ar (v.)"
   ],
   [
     "coincidir",
@@ -3609,7 +12096,7 @@ window.WORDS = [
     [
       "root-sist"
     ],
-    "sist- (站立/存在) + -ir (動詞不定式)"
+    "sist- (站立/存在) + -ir (v.)"
   ],
   [
     "muela",
@@ -3637,7 +12124,7 @@ window.WORDS = [
       "pre-sub",
       "root-curr"
     ],
-    "so- (在…之下/次級) + corr- (跑/流動) + -er (動詞不定式)"
+    "so- (在…之下/次級) + corr- (跑/流動) + -er (v.)"
   ],
   [
     "protagonista",
@@ -3676,7 +12163,7 @@ window.WORDS = [
     [
       "root-alb"
     ],
-    "alb- (白色/黎明) + -ar (動詞不定式)"
+    "alb- (白色/黎明) + -ar (v.)"
   ],
   [
     "cremallera",
@@ -3742,7 +12229,7 @@ window.WORDS = [
       "pre-con",
       "root-fund"
     ],
-    "con- (共同/一起) + fund- (基礎/建立) + -ido (過去分詞/形容詞)"
+    "con- (共同/一起) + fund- (基礎/建立) + -ido (分詞/形)"
   ],
   [
     "debido",
@@ -3751,7 +12238,7 @@ window.WORDS = [
     [
       "root-deb"
     ],
-    "deb- (應該/欠債) + -ido (過去分詞/形容詞)"
+    "deb- (應該/欠債) + -ido (分詞/形)"
   ],
   [
     "calcetín",
@@ -3824,7 +12311,7 @@ window.WORDS = [
     [
       "root-mut"
     ],
-    "mud- (改變/交換) + -ar (動詞不定式)"
+    "mud- (改變/交換) + -ar (v.)"
   ],
   [
     "alemán",
@@ -3850,7 +12337,10 @@ window.WORDS = [
     "algunas veces",
     "phr.",
     "有時候",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "musculoso",
@@ -3869,7 +12359,7 @@ window.WORDS = [
       "root-sist",
       "suf-ante"
     ],
-    "sist- (站立/存在) + -ente (主動執行…的/處於…狀態的)"
+    "sist- (站立/存在) + -ente (執行者/…狀態)"
   ],
   [
     "cédula",
@@ -3915,7 +12405,7 @@ window.WORDS = [
     [
       "root-bar"
     ],
-    "bar- (重量/壓力) + -er (動詞不定式)"
+    "bar- (重量/壓力) + -er (v.)"
   ],
   [
     "manchar",
@@ -3924,7 +12414,7 @@ window.WORDS = [
     [
       "root-manch"
     ],
-    "manch- (污點/沾污) + -ar (動詞不定式)"
+    "manch- (污點/沾污) + -ar (v.)"
   ],
   [
     "ruso",
@@ -3961,7 +12451,7 @@ window.WORDS = [
       "pre-in",
       "root-pel"
     ],
-    "im- (1.否定/不 2.向內) + puls- (推動/驅動) + -ar (動詞不定式)"
+    "im- (1.否定/不 2.向內) + puls- (推動/驅動) + -ar (v.)"
   ],
   [
     "olvido",
@@ -3970,13 +12460,16 @@ window.WORDS = [
     [
       "root-olv"
     ],
-    "olv- (遺忘) + -ido (過去分詞/形容詞)"
+    "olv- (遺忘) + -ido (分詞/形)"
   ],
   [
     "así es",
     "phr.",
     "沒錯",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "medida",
@@ -3985,13 +12478,16 @@ window.WORDS = [
     [
       "root-metr"
     ],
-    "medid- (測量/公尺) + -ida (過去分詞/形容詞)"
+    "medid- (測量/公尺) + -ida (分詞/形)"
   ],
   [
     "por aquí",
     "adv./phr.",
     "這邊、這樣",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "viudo",
@@ -4019,7 +12515,7 @@ window.WORDS = [
       "pre-re",
       "root-pas"
     ],
-    "re- (再次/重複) + pas- (腳步/通過) + -ar (動詞不定式)"
+    "re- (再次/重複) + pas- (腳步/通過) + -ar (v.)"
   ],
   [
     "grúa",
@@ -4043,7 +12539,10 @@ window.WORDS = [
     "es verdad",
     "phr.",
     "是真的",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "aguantar",
@@ -4052,7 +12551,7 @@ window.WORDS = [
     [
       "root-aqu"
     ],
-    "agu- (水/液體) + -ar (動詞不定式)"
+    "agu- (水/液體) + -ar (v.)"
   ],
   [
     "terraza",
@@ -4067,7 +12566,10 @@ window.WORDS = [
     "sin duda",
     "adv./phr.",
     "毫無疑問",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "gestionar",
@@ -4076,7 +12578,7 @@ window.WORDS = [
     [
       "root-ger"
     ],
-    "gest- (管理/姿勢) + -ar (動詞不定式)"
+    "gest- (管理/姿勢) + -ar (v.)"
   ],
   [
     "recuerdo",
@@ -4104,13 +12606,16 @@ window.WORDS = [
     [
       "root-cog"
     ],
-    "escog- (選擇) + -er (動詞不定式)"
+    "escog- (選擇) + -er (v.)"
   ],
   [
     "¡Qué asco!",
     "phr.",
     "真噁心！",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "cotización",
@@ -4182,7 +12687,10 @@ window.WORDS = [
     "correo electrónico",
     "n.",
     "電子郵件",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "fianza",
@@ -4244,7 +12752,10 @@ window.WORDS = [
     "tener razón",
     "v.",
     "是對的、有道理",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "cutre",
@@ -4327,7 +12838,7 @@ window.WORDS = [
     [
       "root-lig"
     ],
-    "lig- (綁定/連結) + -ar (動詞不定式)"
+    "lig- (綁定/連結) + -ar (v.)"
   ],
   [
     "vendaje",
@@ -4356,7 +12867,7 @@ window.WORDS = [
     [
       "root-trop"
     ],
-    "atropell- (轉向/衝撞) + -ar (動詞不定式)"
+    "atropell- (轉向/衝撞) + -ar (v.)"
   ],
   [
     "anfitrión",
@@ -4375,7 +12886,7 @@ window.WORDS = [
       "root-fr",
       "suf-miento"
     ],
-    "fr- (法國) + -ancia (抽象性質或狀態)"
+    "fr- (法國) + -ancia (抽象名詞)"
   ],
   [
     "transporte",
@@ -4394,7 +12905,7 @@ window.WORDS = [
     [
       "root-suele"
     ],
-    "suele- (丟、投擲) + -ar (動詞不定式)"
+    "suele- (丟、投擲) + -ar (v.)"
   ],
   [
     "fregar",
@@ -4403,7 +12914,7 @@ window.WORDS = [
     [
       "root-fric"
     ],
-    "freg- (摩擦/擦洗) + -ar (動詞不定式)"
+    "freg- (摩擦/擦洗) + -ar (v.)"
   ],
   [
     "durazno",
@@ -4438,7 +12949,10 @@ window.WORDS = [
     "obra de teatro",
     "n.",
     "戲劇、玩耍",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "tranquilidad",
@@ -4448,7 +12962,7 @@ window.WORDS = [
       "pre-trans",
       "suf-dad"
     ],
-    "tra- (穿過/橫越) + nquili (平靜的) + -dad (抽象性質或狀態)"
+    "tra- (穿過/橫越) + nquili (平靜的) + -dad (抽象名詞)"
   ],
   [
     "cruce",
@@ -4503,7 +13017,7 @@ window.WORDS = [
       "root-punct",
       "suf-ante"
     ],
-    "pic- (點/尖銳) + -ante (主動執行…的/處於…狀態的)"
+    "pic- (點/尖銳) + -ante (執行者/…狀態)"
   ],
   [
     "atraer",
@@ -4512,7 +13026,7 @@ window.WORDS = [
     [
       "root-tract"
     ],
-    "atra- (拉/拖) + -er (動詞不定式)"
+    "atra- (拉/拖) + -er (v.)"
   ],
   [
     "situar",
@@ -4521,7 +13035,7 @@ window.WORDS = [
     [
       "root-sit"
     ],
-    "situ- (位置/放置) + -ar (動詞不定式)"
+    "situ- (位置/放置) + -ar (v.)"
   ],
   [
     "complicado",
@@ -4531,7 +13045,7 @@ window.WORDS = [
       "pre-con",
       "root-plic"
     ],
-    "com- (共同/一起) + plic- (摺疊/複雜) + -ado (過去分詞/形容詞)"
+    "com- (共同/一起) + plic- (摺疊/複雜) + -ado (分詞/形)"
   ],
   [
     "uniforme",
@@ -4570,7 +13084,7 @@ window.WORDS = [
     [
       "root-text"
     ],
-    "tej- (編織/文本) + -ado (過去分詞/形容詞)"
+    "tej- (編織/文本) + -ado (分詞/形)"
   ],
   [
     "cámara",
@@ -4607,7 +13121,7 @@ window.WORDS = [
     [
       "root-sist"
     ],
-    "est- (站立/存在) + -ado (過去分詞/形容詞)"
+    "est- (站立/存在) + -ado (分詞/形)"
   ],
   [
     "vuestra",
@@ -4626,7 +13140,7 @@ window.WORDS = [
       "root-tract",
       "suf-ante"
     ],
-    "tir- (拉/拖) + -ante (主動執行…的/處於…狀態的)"
+    "tir- (拉/拖) + -ante (執行者/…狀態)"
   ],
   [
     "balón",
@@ -4655,7 +13169,7 @@ window.WORDS = [
       "pre-de",
       "root-pon"
     ],
-    "dis- (否定/去除) + pon- (放置/位置) + -er (動詞不定式)"
+    "dis- (否定/去除) + pon- (放置/位置) + -er (v.)"
   ],
   [
     "panadero",
@@ -4673,7 +13187,7 @@ window.WORDS = [
     [
       "pre-de"
     ],
-    "de- (否定/去除) + sped (火) + -ir (動詞不定式)"
+    "de- (否定/去除) + sped (火) + -ir (v.)"
   ],
   [
     "frente",
@@ -4683,7 +13197,7 @@ window.WORDS = [
       "root-front",
       "suf-ante"
     ],
-    "fr- (額頭/前方) + -ente (主動執行…的/處於…狀態的)"
+    "fr- (額頭/前方) + -ente (執行者/…狀態)"
   ],
   [
     "tinta",
@@ -4702,7 +13216,7 @@ window.WORDS = [
       "pre-de",
       "root-cart"
     ],
-    "de- (否定/去除) + cart- (紙張/卡片) + -ar (動詞不定式)"
+    "de- (否定/去除) + cart- (紙張/卡片) + -ar (v.)"
   ],
   [
     "ceja",
@@ -4775,7 +13289,7 @@ window.WORDS = [
     [
       "root-paus"
     ],
-    "paus- (停止/暫停) + -ar (動詞不定式)"
+    "paus- (停止/暫停) + -ar (v.)"
   ],
   [
     "secretario",
@@ -4791,7 +13305,10 @@ window.WORDS = [
     "tarjeta de crédito",
     "n.",
     "信用卡",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "recepcionista",
@@ -4906,7 +13423,7 @@ window.WORDS = [
       "pre-ad",
       "root-ced"
     ],
-    "ac- (朝向/接近) + ced- (行走/讓步) + -er (動詞不定式)"
+    "ac- (朝向/接近) + ced- (行走/讓步) + -er (v.)"
   ],
   [
     "mantener",
@@ -4915,7 +13432,7 @@ window.WORDS = [
     [
       "root-man"
     ],
-    "man- (手/手工) + -er (動詞不定式)"
+    "man- (手/手工) + -er (v.)"
   ],
   [
     "escalar",
@@ -4924,7 +13441,7 @@ window.WORDS = [
     [
       "root-scal"
     ],
-    "escal- (階梯/攀爬) + -ar (動詞不定式)"
+    "escal- (階梯/攀爬) + -ar (v.)"
   ],
   [
     "recorrido",
@@ -4934,7 +13451,7 @@ window.WORDS = [
       "pre-re",
       "root-curr"
     ],
-    "re- (再次/重複) + corr- (跑/流動) + -ido (過去分詞/形容詞)"
+    "re- (再次/重複) + corr- (跑/流動) + -ido (分詞/形)"
   ],
   [
     "agotar",
@@ -4943,7 +13460,7 @@ window.WORDS = [
     [
       "root-gutt"
     ],
-    "agot- (滴/耗盡) + -ar (動詞不定式)"
+    "agot- (滴/耗盡) + -ar (v.)"
   ],
   [
     "recorrer",
@@ -4953,7 +13470,7 @@ window.WORDS = [
       "pre-re",
       "root-curr"
     ],
-    "re- (再次/重複) + corr- (跑/流動) + -er (動詞不定式)"
+    "re- (再次/重複) + corr- (跑/流動) + -er (v.)"
   ],
   [
     "short",
@@ -4971,7 +13488,7 @@ window.WORDS = [
     [
       "root-sum"
     ],
-    "asum- (取用/消耗) + -ir (動詞不定式)"
+    "asum- (取用/消耗) + -ir (v.)"
   ],
   [
     "orgullo",
@@ -4990,7 +13507,7 @@ window.WORDS = [
       "pre-en",
       "root-pac"
     ],
-    "em- (在…裡面/使成為…狀態) + pac- (和平/平靜) + -ar (動詞不定式)"
+    "em- (在…裡面/使成為…狀態) + pac- (和平/平靜) + -ar (v.)"
   ],
   [
     "raqueta",
@@ -5009,7 +13526,7 @@ window.WORDS = [
     [
       "root-astr"
     ],
-    "estrell- (星星/天體) + -ado (過去分詞/形容詞)"
+    "estrell- (星星/天體) + -ado (分詞/形)"
   ],
   [
     "reciclaje",
@@ -5049,7 +13566,7 @@ window.WORDS = [
       "root-odor",
       "suf-ante"
     ],
-    "de- (否定/去除) + odor- (氣味/嗅覺) + -ante (主動執行…的/處於…狀態的)"
+    "de- (否定/去除) + odor- (氣味/嗅覺) + -ante (執行者/…狀態)"
   ],
   [
     "trescientos",
@@ -5105,7 +13622,7 @@ window.WORDS = [
       "root-par",
       "suf-ante"
     ],
-    "par- (相等/成對) + -ente (主動執行…的/處於…狀態的)"
+    "par- (相等/成對) + -ente (執行者/…狀態)"
   ],
   [
     "callejero",
@@ -5130,7 +13647,10 @@ window.WORDS = [
     "no importa",
     "phr.",
     "沒關係",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "escala",
@@ -5148,7 +13668,7 @@ window.WORDS = [
     [
       "root-pac"
     ],
-    "apag- (和平/平靜) + -ado (過去分詞/形容詞)"
+    "apag- (和平/平靜) + -ado (分詞/形)"
   ],
   [
     "atentamente",
@@ -5164,7 +13684,10 @@ window.WORDS = [
     "tener sueño",
     "v.",
     "想睡覺",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "costilla",
@@ -5219,7 +13742,7 @@ window.WORDS = [
     [
       "root-uni"
     ],
-    "un- (加入) + -ir (動詞不定式)"
+    "un- (加入) + -ir (v.)"
   ],
   [
     "repente",
@@ -5247,7 +13770,7 @@ window.WORDS = [
     [
       "root-priv"
     ],
-    "priv- (私人/剝奪) + -ado (過去分詞/形容詞)"
+    "priv- (私人/剝奪) + -ado (分詞/形)"
   ],
   [
     "político",
@@ -5274,7 +13797,7 @@ window.WORDS = [
     [
       "root-ped"
     ],
-    "ped- (腳/足部) + -ido (過去分詞/形容詞)"
+    "ped- (腳/足部) + -ido (分詞/形)"
   ],
   [
     "retirar",
@@ -5283,13 +13806,16 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + tir (移除) + -ar (動詞不定式)"
+    "re- (再次/重複) + tir (移除) + -ar (v.)"
   ],
   [
     "pasta de dientes",
     "n.",
     "牙膏",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "planificar",
@@ -5298,7 +13824,7 @@ window.WORDS = [
     [
       "root-plan"
     ],
-    "plan- (平面/計畫) + -ar (動詞不定式)"
+    "plan- (平面/計畫) + -ar (v.)"
   ],
   [
     "dejo",
@@ -5399,7 +13925,7 @@ window.WORDS = [
     [
       "root-anad"
     ],
-    "añad- (增加、相加) + -ir (動詞不定式)"
+    "añad- (增加、相加) + -ir (v.)"
   ],
   [
     "teclado",
@@ -5408,7 +13934,7 @@ window.WORDS = [
     [
       "root-tecl"
     ],
-    "tecl- (鍵盤) + -ado (過去分詞/形容詞)"
+    "tecl- (鍵盤) + -ado (分詞/形)"
   ],
   [
     "milla",
@@ -5454,7 +13980,7 @@ window.WORDS = [
     [
       "root-rec"
     ],
-    "rec- (訊息) + -ado (過去分詞/形容詞)"
+    "rec- (訊息) + -ado (分詞/形)"
   ],
   [
     "marear",
@@ -5463,7 +13989,7 @@ window.WORDS = [
     [
       "root-mar"
     ],
-    "mare- (海洋/海上) + -ar (動詞不定式)"
+    "mare- (海洋/海上) + -ar (v.)"
   ],
   [
     "músico",
@@ -5478,7 +14004,10 @@ window.WORDS = [
     "pasarlo bien",
     "v.",
     "玩得開心",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "lograr",
@@ -5487,7 +14016,7 @@ window.WORDS = [
     [
       "root-log"
     ],
-    "log- (言詞/邏輯) + -ar (動詞不定式)"
+    "log- (言詞/邏輯) + -ar (v.)"
   ],
   [
     "ventaja",
@@ -5525,7 +14054,7 @@ window.WORDS = [
       "root-prehend",
       "suf-ante"
     ],
-    "so- (在…之下/次級) + prend- (抓住/理解) + -ente (主動執行…的/處於…狀態的)"
+    "so- (在…之下/次級) + prend- (抓住/理解) + -ente (執行者/…狀態)"
   ],
   [
     "margen",
@@ -5544,7 +14073,7 @@ window.WORDS = [
       "root-loc",
       "suf-dad"
     ],
-    "loc- (地方/位置) + -dad (抽象性質或狀態)"
+    "loc- (地方/位置) + -dad (抽象名詞)"
   ],
   [
     "medicamento",
@@ -5562,7 +14091,7 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + caud (收集) + -ar (動詞不定式)"
+    "re- (再次/重複) + caud (收集) + -ar (v.)"
   ],
   [
     "artesanía",
@@ -5589,7 +14118,7 @@ window.WORDS = [
     [
       "root-cap"
     ],
-    "ocup- (頭/首領) + -ar (動詞不定式)"
+    "ocup- (頭/首領) + -ar (v.)"
   ],
   [
     "lidiar",
@@ -5598,7 +14127,7 @@ window.WORDS = [
     [
       "root-lit"
     ],
-    "lidi- (爭端/處理) + -ar (動詞不定式)"
+    "lidi- (爭端/處理) + -ar (v.)"
   ],
   [
     "patineta",
@@ -5793,7 +14322,7 @@ window.WORDS = [
     [
       "pre-en"
     ],
-    "em- (在…裡面/使成為…狀態) + baj (大使館) + -ada (過去分詞/形容詞)"
+    "em- (在…裡面/使成為…狀態) + baj (大使館) + -ada (分詞/形)"
   ],
   [
     "bien",
@@ -5817,7 +14346,10 @@ window.WORDS = [
     "de nada",
     "adv./phr.",
     "不客氣",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "pero",
@@ -5845,7 +14377,7 @@ window.WORDS = [
       "pre-de",
       "root-cub"
     ],
-    "de- (否定/去除) + cubr- (覆蓋/遮蔽) + -ir (動詞不定式)"
+    "de- (否定/去除) + cubr- (覆蓋/遮蔽) + -ir (v.)"
   ],
   [
     "meter",
@@ -5854,7 +14386,7 @@ window.WORDS = [
     [
       "root-met"
     ],
-    "met- (放) + -er (動詞不定式)"
+    "met- (放) + -er (v.)"
   ],
   [
     "fingir",
@@ -5863,7 +14395,7 @@ window.WORDS = [
     [
       "root-fig"
     ],
-    "fing- (形狀/塑造) + -ir (動詞不定式)"
+    "fing- (形狀/塑造) + -ir (v.)"
   ],
   [
     "desarrollar",
@@ -5888,7 +14420,10 @@ window.WORDS = [
     "que viene",
     "phr.",
     "下一個、旁邊的",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "caos",
@@ -5906,7 +14441,7 @@ window.WORDS = [
     [
       "root-lastim"
     ],
-    "lastim- (傷害、疼痛) + -ar (動詞不定式)"
+    "lastim- (傷害、疼痛) + -ar (v.)"
   ],
   [
     "imprenta",
@@ -5943,7 +14478,7 @@ window.WORDS = [
     [
       "suf-ante"
     ],
-    "sufici- (足夠的) + -ente (主動執行…的/處於…狀態的)"
+    "sufici- (足夠的) + -ente (執行者/…狀態)"
   ],
   [
     "inmueble",
@@ -5994,7 +14529,10 @@ window.WORDS = [
     "más tarde",
     "phr.",
     "稍後",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "terremoto",
@@ -6012,7 +14550,7 @@ window.WORDS = [
     [
       "pre-in"
     ],
-    "in- (1.否定/不 2.向內) + vestig (調查) + -ar (動詞不定式)"
+    "in- (1.否定/不 2.向內) + vestig (調查) + -ar (v.)"
   ],
   [
     "huracán",
@@ -6049,7 +14587,7 @@ window.WORDS = [
     [
       "root-greg"
     ],
-    "greg- (群體/集合) + -ar (動詞不定式)"
+    "greg- (群體/集合) + -ar (v.)"
   ],
   [
     "remedio",
@@ -6068,7 +14606,7 @@ window.WORDS = [
     [
       "root-sol"
     ],
-    "sol- (太陽/單獨) + -ar (動詞不定式)"
+    "sol- (太陽/單獨) + -ar (v.)"
   ],
   [
     "calefacción",
@@ -6115,7 +14653,7 @@ window.WORDS = [
     [
       "root-moj"
     ],
-    "moj- (濕的) + -ado (過去分詞/形容詞)"
+    "moj- (濕的) + -ado (分詞/形)"
   ],
   [
     "extensión",
@@ -6136,7 +14674,7 @@ window.WORDS = [
       "pre-sub",
       "suf-dad"
     ],
-    "so- (在…之下/次級) + cie (社會) + -dad (抽象性質或狀態)"
+    "so- (在…之下/次級) + cie (社會) + -dad (抽象名詞)"
   ],
   [
     "frutería",
@@ -6155,7 +14693,7 @@ window.WORDS = [
     [
       "root-agr"
     ],
-    "agr- (田地/農業) + -ir (動詞不定式)"
+    "agr- (田地/農業) + -ir (v.)"
   ],
   [
     "resumen",
@@ -6217,7 +14755,10 @@ window.WORDS = [
     "por cierto",
     "adv./phr.",
     "順便一提",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "mandato",
@@ -6273,7 +14814,7 @@ window.WORDS = [
     [
       "root-felicit"
     ],
-    "felicit- (祝賀) + -ar (動詞不定式)"
+    "felicit- (祝賀) + -ar (v.)"
   ],
   [
     "chileno",
@@ -6348,13 +14889,16 @@ window.WORDS = [
       "pre-entre",
       "root-ten"
     ],
-    "entre- (在…之間/相互) + ten- (持有/保持) + -ido (過去分詞/形容詞)"
+    "entre- (在…之間/相互) + ten- (持有/保持) + -ido (分詞/形)"
   ],
   [
     "ir de compras",
     "v.",
     "去購物",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "hacienda",
@@ -6391,7 +14935,7 @@ window.WORDS = [
     [
       "pre-en"
     ],
-    "em- (在…裡面/使成為…狀態) + but (香腸) + -ido (過去分詞/形容詞)"
+    "em- (在…裡面/使成為…狀態) + but (香腸) + -ido (分詞/形)"
   ],
   [
     "novedad",
@@ -6401,7 +14945,7 @@ window.WORDS = [
       "root-nov",
       "suf-dad"
     ],
-    "nov- (新的/創新) + -dad (抽象性質或狀態)"
+    "nov- (新的/創新) + -dad (抽象名詞)"
   ],
   [
     "cava",
@@ -6478,7 +15022,7 @@ window.WORDS = [
       "root-vol",
       "suf-ante"
     ],
-    "vol- (飛翔/翻轉) + -ante (主動執行…的/處於…狀態的)"
+    "vol- (飛翔/翻轉) + -ante (執行者/…狀態)"
   ],
   [
     "callado",
@@ -6487,7 +15031,7 @@ window.WORDS = [
     [
       "root-cal"
     ],
-    "cal- (熱/溫暖) + -ado (過去分詞/形容詞)"
+    "cal- (熱/溫暖) + -ado (分詞/形)"
   ],
   [
     "fontanero",
@@ -6515,7 +15059,7 @@ window.WORDS = [
     [
       "root-suced"
     ],
-    "suced- (發生) + -er (動詞不定式)"
+    "suced- (發生) + -er (v.)"
   ],
   [
     "decena",
@@ -6551,7 +15095,7 @@ window.WORDS = [
     [
       "pre-en"
     ],
-    "en- (在…裡面/使成為…狀態) + fad (惱怒的) + -ado (過去分詞/形容詞)"
+    "en- (在…裡面/使成為…狀態) + fad (惱怒的) + -ado (分詞/形)"
   ],
   [
     "blando",
@@ -6570,7 +15114,7 @@ window.WORDS = [
       "root-ped",
       "suf-dad"
     ],
-    "pie- (腳/足部) + -dad (抽象性質或狀態)"
+    "pie- (腳/足部) + -dad (抽象名詞)"
   ],
   [
     "detestar",
@@ -6580,7 +15124,7 @@ window.WORDS = [
       "pre-de",
       "root-test"
     ],
-    "de- (否定/去除) + test- (見證/證明) + -ar (動詞不定式)"
+    "de- (否定/去除) + test- (見證/證明) + -ar (v.)"
   ],
   [
     "enfermedad",
@@ -6591,7 +15135,7 @@ window.WORDS = [
       "root-fer",
       "suf-dad"
     ],
-    "en- (在…裡面/使成為…狀態) + ferm- (攜帶/帶來) + -dad (抽象性質或狀態)"
+    "en- (在…裡面/使成為…狀態) + ferm- (攜帶/帶來) + -dad (抽象名詞)"
   ],
   [
     "directo",
@@ -6628,7 +15172,7 @@ window.WORDS = [
     [
       "pre-sub"
     ],
-    "so- (在…之下/次級) + licit (請求) + -ar (動詞不定式)"
+    "so- (在…之下/次級) + licit (請求) + -ar (v.)"
   ],
   [
     "diecisiete",
@@ -6648,7 +15192,7 @@ window.WORDS = [
       "pre-re",
       "root-tract"
     ],
-    "re- (再次/重複) + tra- (拉/拖) + -ar (動詞不定式)"
+    "re- (再次/重複) + tra- (拉/拖) + -ar (v.)"
   ],
   [
     "distancia",
@@ -6663,7 +15207,10 @@ window.WORDS = [
     "debajo de",
     "phr.",
     "在…下面",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "muestra",
@@ -6699,7 +15246,7 @@ window.WORDS = [
     [
       "pre-de"
     ],
-    "de- (否定/去除) + spist (誤導) + -ar (動詞不定式)"
+    "de- (否定/去除) + spist (誤導) + -ar (v.)"
   ],
   [
     "pérdida",
@@ -6708,7 +15255,7 @@ window.WORDS = [
     [
       "root-perd"
     ],
-    "pérd- (失去/迷失) + -ida (過去分詞/形容詞)"
+    "pérd- (失去/迷失) + -ida (分詞/形)"
   ],
   [
     "vulnerable",
@@ -6735,7 +15282,7 @@ window.WORDS = [
     [
       "root-jorn"
     ],
-    "jorn- (工作日) + -ada (過去分詞/形容詞)"
+    "jorn- (工作日) + -ada (分詞/形)"
   ],
   [
     "científico",
@@ -6781,7 +15328,7 @@ window.WORDS = [
       "pre-sobre",
       "root-bio"
     ],
-    "sobre- (在…之上/超越) + viv- (生命/生活) + -ir (動詞不定式)"
+    "sobre- (在…之上/超越) + viv- (生命/生活) + -ir (v.)"
   ],
   [
     "conservar",
@@ -6791,7 +15338,7 @@ window.WORDS = [
       "pre-con",
       "root-serv"
     ],
-    "con- (共同/一起) + serv- (服務/保存) + -ar (動詞不定式)"
+    "con- (共同/一起) + serv- (服務/保存) + -ar (v.)"
   ],
   [
     "ofertar",
@@ -6800,7 +15347,7 @@ window.WORDS = [
     [
       "root-ofert"
     ],
-    "ofert- (提供) + -ar (動詞不定式)"
+    "ofert- (提供) + -ar (v.)"
   ],
   [
     "hablante",
@@ -6810,7 +15357,7 @@ window.WORDS = [
       "root-fab",
       "suf-ante"
     ],
-    "habl- (說話/寓言) + -ante (主動執行…的/處於…狀態的)"
+    "habl- (說話/寓言) + -ante (執行者/…狀態)"
   ],
   [
     "ansiedad",
@@ -6820,7 +15367,7 @@ window.WORDS = [
       "pre-a",
       "suf-dad"
     ],
-    "an- (否定/缺乏) + sie (焦慮) + -dad (抽象性質或狀態)"
+    "an- (否定/缺乏) + sie (焦慮) + -dad (抽象名詞)"
   ],
   [
     "merluza",
@@ -6838,7 +15385,7 @@ window.WORDS = [
     [
       "root-riz"
     ],
-    "riz- (捲曲的) + -ado (過去分詞/形容詞)"
+    "riz- (捲曲的) + -ado (分詞/形)"
   ],
   [
     "veintiuno",
@@ -7041,7 +15588,7 @@ window.WORDS = [
       "pre-ex",
       "root-press"
     ],
-    "ex- (向外/離開) + pres- (按壓/擠壓) + -ar (動詞不定式)"
+    "ex- (向外/離開) + pres- (按壓/擠壓) + -ar (v.)"
   ],
   [
     "vainilla",
@@ -7061,7 +15608,7 @@ window.WORDS = [
       "pre-en",
       "root-vol"
     ],
-    "en- (在…裡面/使成為…狀態) + vol- (飛翔/翻轉) + -er (動詞不定式)"
+    "en- (在…裡面/使成為…狀態) + vol- (飛翔/翻轉) + -er (v.)"
   ],
   [
     "apuntar",
@@ -7070,7 +15617,7 @@ window.WORDS = [
     [
       "root-punct"
     ],
-    "punt- (點/尖銳) + -ar (動詞不定式)"
+    "punt- (點/尖銳) + -ar (v.)"
   ],
   [
     "estacionamiento",
@@ -7217,7 +15764,10 @@ window.WORDS = [
     "al lado de",
     "adv./phr.",
     "在…旁邊",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "portal",
@@ -7236,7 +15786,7 @@ window.WORDS = [
       "pre-en",
       "root-fer"
     ],
-    "en- (在…裡面/使成為…狀態) + fer- (攜帶/帶來) + -ar (動詞不定式)"
+    "en- (在…裡面/使成為…狀態) + fer- (攜帶/帶來) + -ar (v.)"
   ],
   [
     "seguridad",
@@ -7246,7 +15796,7 @@ window.WORDS = [
       "root-sec",
       "suf-dad"
     ],
-    "seg- (跟隨/繼續) + -dad (抽象性質或狀態)"
+    "seg- (跟隨/繼續) + -dad (抽象名詞)"
   ],
   [
     "sanidad",
@@ -7256,7 +15806,7 @@ window.WORDS = [
       "root-san",
       "suf-dad"
     ],
-    "san- (健康/治癒) + -dad (抽象性質或狀態)"
+    "san- (健康/治癒) + -dad (抽象名詞)"
   ],
   [
     "tamaño",
@@ -7274,7 +15824,7 @@ window.WORDS = [
     [
       "suf-dad"
     ],
-    "veloc- (速度) + -dad (抽象性質或狀態)"
+    "veloc- (速度) + -dad (抽象名詞)"
   ],
   [
     "remitente",
@@ -7285,7 +15835,7 @@ window.WORDS = [
       "root-mit",
       "suf-ante"
     ],
-    "re- (再次/重複) + mit- (送出/發射) + -ente (主動執行…的/處於…狀態的)"
+    "re- (再次/重複) + mit- (送出/發射) + -ente (執行者/…狀態)"
   ],
   [
     "servidumbre",
@@ -7351,7 +15901,7 @@ window.WORDS = [
     [
       "root-ejerc"
     ],
-    "ejerc- (練習、實踐) + -er (動詞不定式)"
+    "ejerc- (練習、實踐) + -er (v.)"
   ],
   [
     "dato",
@@ -7366,7 +15916,10 @@ window.WORDS = [
     "hacer la cama",
     "v.",
     "鋪床",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "aplaudir",
@@ -7375,7 +15928,7 @@ window.WORDS = [
     [
       "root-aplaud"
     ],
-    "aplaud- (鼓掌) + -ir (動詞不定式)"
+    "aplaud- (鼓掌) + -ir (v.)"
   ],
   [
     "setecientos",
@@ -7411,7 +15964,7 @@ window.WORDS = [
     [
       "root-sen"
     ],
-    "señ- (年老/資深) + -ar (動詞不定式)"
+    "señ- (年老/資深) + -ar (v.)"
   ],
   [
     "maravilla",
@@ -7430,7 +15983,7 @@ window.WORDS = [
       "pre-re",
       "root-mit"
     ],
-    "re- (再次/重複) + mit- (送出/發射) + -ir (動詞不定式)"
+    "re- (再次/重複) + mit- (送出/發射) + -ir (v.)"
   ],
   [
     "nuestra",
@@ -7458,7 +16011,7 @@ window.WORDS = [
       "root-ped",
       "suf-ante"
     ],
-    "ped- (腳/足部) + -ante (主動執行…的/處於…狀態的)"
+    "ped- (腳/足部) + -ante (執行者/…狀態)"
   ],
   [
     "noroeste",
@@ -7477,13 +16030,16 @@ window.WORDS = [
       "pre-de",
       "root-vol"
     ],
-    "de- (否定/去除) + vol- (飛翔/翻轉) + -er (動詞不定式)"
+    "de- (否定/去除) + vol- (飛翔/翻轉) + -er (v.)"
   ],
   [
     "en vez de",
     "adv./phr.",
     "代替、而不是",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "distraerse",
@@ -7538,7 +16094,7 @@ window.WORDS = [
     [
       "root-part"
     ],
-    "part- (部分/分開) + -ida (過去分詞/形容詞)"
+    "part- (部分/分開) + -ida (分詞/形)"
   ],
   [
     "compartido",
@@ -7548,7 +16104,7 @@ window.WORDS = [
       "pre-con",
       "root-part"
     ],
-    "com- (共同/一起) + part- (部分/分開) + -ido (過去分詞/形容詞)"
+    "com- (共同/一起) + part- (部分/分開) + -ido (分詞/形)"
   ],
   [
     "sentimiento",
@@ -7564,7 +16120,10 @@ window.WORDS = [
     "hay que",
     "phr.",
     "必須",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "seguido",
@@ -7573,7 +16132,7 @@ window.WORDS = [
     [
       "root-sec"
     ],
-    "seg- (跟隨/繼續) + -ido (過去分詞/形容詞)"
+    "seg- (跟隨/繼續) + -ido (分詞/形)"
   ],
   [
     "cobrar",
@@ -7582,7 +16141,7 @@ window.WORDS = [
     [
       "root-cobr"
     ],
-    "cobr- (收費) + -ar (動詞不定式)"
+    "cobr- (收費) + -ar (v.)"
   ],
   [
     "nuevamente",
@@ -7611,7 +16170,7 @@ window.WORDS = [
       "pre-sub",
       "root-pend"
     ],
-    "sus- (在…之下/次級) + pend- (懸掛/衡量) + -er (動詞不定式)"
+    "sus- (在…之下/次級) + pend- (懸掛/衡量) + -er (v.)"
   ],
   [
     "ofrecer",
@@ -7676,7 +16235,7 @@ window.WORDS = [
     [
       "pre-de"
     ],
-    "de- (否定/去除) + sped (告別) + -ida (過去分詞/形容詞)"
+    "de- (否定/去除) + sped (告別) + -ida (分詞/形)"
   ],
   [
     "postura",
@@ -7811,7 +16370,7 @@ window.WORDS = [
     [
       "root-sal"
     ],
-    "sal- (跳躍/健康) + -ar (動詞不定式)"
+    "sal- (跳躍/健康) + -ar (v.)"
   ],
   [
     "su",
@@ -7885,7 +16444,7 @@ window.WORDS = [
     [
       "root-esforz"
     ],
-    "esforz- (過濾、拉傷) + -ar (動詞不定式)"
+    "esforz- (過濾、拉傷) + -ar (v.)"
   ],
   [
     "facultad",
@@ -7895,7 +16454,7 @@ window.WORDS = [
       "root-fac",
       "suf-dad"
     ],
-    "fac- (做/製造) + -tad (抽象性質或狀態)"
+    "fac- (做/製造) + -tad (抽象名詞)"
   ],
   [
     "responder",
@@ -7904,7 +16463,7 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + spond (答案) + -er (動詞不定式)"
+    "re- (再次/重複) + spond (答案) + -er (v.)"
   ],
   [
     "pinchar",
@@ -7913,7 +16472,7 @@ window.WORDS = [
     [
       "root-pinch"
     ],
-    "pinch- (刺、扎) + -ar (動詞不定式)"
+    "pinch- (刺、扎) + -ar (v.)"
   ],
   [
     "zanahoria",
@@ -7942,7 +16501,7 @@ window.WORDS = [
       "root-difer",
       "suf-miento"
     ],
-    "difer- (差異) + -encia (抽象性質或狀態)"
+    "difer- (差異) + -encia (抽象名詞)"
   ],
   [
     "músculo",
@@ -8052,7 +16611,7 @@ window.WORDS = [
     [
       "root-sist"
     ],
-    "est- (站立/存在) + -ado (過去分詞/形容詞)"
+    "est- (站立/存在) + -ado (分詞/形)"
   ],
   [
     "desempleo",
@@ -8100,7 +16659,7 @@ window.WORDS = [
       "root-dilig",
       "suf-miento"
     ],
-    "dilig- (勤奮) + -encia (抽象性質或狀態)"
+    "dilig- (勤奮) + -encia (抽象名詞)"
   ],
   [
     "emplear",
@@ -8109,7 +16668,7 @@ window.WORDS = [
     [
       "pre-en"
     ],
-    "em- (在…裡面/使成為…狀態) + ple (使用) + -ar (動詞不定式)"
+    "em- (在…裡面/使成為…狀態) + ple (使用) + -ar (v.)"
   ],
   [
     "tu",
@@ -8147,7 +16706,7 @@ window.WORDS = [
       "pre-de",
       "root-sem"
     ],
-    "de- (否定/去除) + sem- (種子/播種) + -ado (過去分詞/形容詞)"
+    "de- (否定/去除) + sem- (種子/播種) + -ado (分詞/形)"
   ],
   [
     "ingredientes",
@@ -8259,7 +16818,7 @@ window.WORDS = [
       "pre-in",
       "suf-ante"
     ],
-    "in- (1.否定/不 2.向內) + conveni (不便的) + -ente (主動執行…的/處於…狀態的)"
+    "in- (1.否定/不 2.向內) + conveni (不便的) + -ente (執行者/…狀態)"
   ],
   [
     "lote",
@@ -8324,7 +16883,7 @@ window.WORDS = [
     [
       "pre-ad"
     ],
-    "ad- (朝向/接近) + ivin (預測) + -ar (動詞不定式)"
+    "ad- (朝向/接近) + ivin (預測) + -ar (v.)"
   ],
   [
     "único",
@@ -8343,13 +16902,16 @@ window.WORDS = [
       "root-vol",
       "suf-dad"
     ],
-    "vol- (飛翔/翻轉) + -tad (抽象性質或狀態)"
+    "vol- (飛翔/翻轉) + -tad (抽象名詞)"
   ],
   [
     "casi siempre",
     "phr.",
     "幾乎總是",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "calzado",
@@ -8358,7 +16920,7 @@ window.WORDS = [
     [
       "root-cal"
     ],
-    "cal- (熱/溫暖) + -ado (過去分詞/形容詞)"
+    "cal- (熱/溫暖) + -ado (分詞/形)"
   ],
   [
     "desafiar",
@@ -8367,7 +16929,7 @@ window.WORDS = [
     [
       "pre-de"
     ],
-    "de- (否定/去除) + safi (挑戰) + -ar (動詞不定式)"
+    "de- (否定/去除) + safi (挑戰) + -ar (v.)"
   ],
   [
     "estanque",
@@ -8386,7 +16948,7 @@ window.WORDS = [
       "pre-pre",
       "root-dec"
     ],
-    "pre- (預先/在…之前) + dec- (十/十分之一) + -ir (動詞不定式)"
+    "pre- (預先/在…之前) + dec- (十/十分之一) + -ir (v.)"
   ],
   [
     "registro",
@@ -8414,7 +16976,7 @@ window.WORDS = [
       "pre-re",
       "root-tract"
     ],
-    "re- (再次/重複) + tra- (拉/拖) + -ado (過去分詞/形容詞)"
+    "re- (再次/重複) + tra- (拉/拖) + -ado (分詞/形)"
   ],
   [
     "kilómetro",
@@ -8441,7 +17003,7 @@ window.WORDS = [
     [
       "suf-ante"
     ],
-    "enfr- (在前面) + -ente (主動執行…的/處於…狀態的)"
+    "enfr- (在前面) + -ente (執行者/…狀態)"
   ],
   [
     "destinatario",
@@ -8461,7 +17023,7 @@ window.WORDS = [
       "pre-in",
       "root-spir"
     ],
-    "in- (1.否定/不 2.向內) + spir- (呼吸/精神) + -ar (動詞不定式)"
+    "in- (1.否定/不 2.向內) + spir- (呼吸/精神) + -ar (v.)"
   ],
   [
     "acontecimiento",
@@ -8527,7 +17089,7 @@ window.WORDS = [
     [
       "root-ferv"
     ],
-    "herv- (沸騰/熱情) + -ir (動詞不定式)"
+    "herv- (沸騰/熱情) + -ir (v.)"
   ],
   [
     "enorme",
@@ -8573,7 +17135,7 @@ window.WORDS = [
       "pre-con",
       "root-vert"
     ],
-    "con- (共同/一起) + vers- (轉向/改變) + -ar (動詞不定式)"
+    "con- (共同/一起) + vers- (轉向/改變) + -ar (v.)"
   ],
   [
     "término",
@@ -8628,7 +17190,7 @@ window.WORDS = [
     [
       "root-ajust"
     ],
-    "ajust- (調整) + -ar (動詞不定式)"
+    "ajust- (調整) + -ar (v.)"
   ],
   [
     "papelería",
@@ -8655,7 +17217,7 @@ window.WORDS = [
     [
       "root-luc"
     ],
-    "luc- (光線/明亮) + -ar (動詞不定式)"
+    "luc- (光線/明亮) + -ar (v.)"
   ],
   [
     "cilantro",
@@ -8673,7 +17235,7 @@ window.WORDS = [
     [
       "root-espant"
     ],
-    "espant- (使驚嚇) + -ar (動詞不定式)"
+    "espant- (使驚嚇) + -ar (v.)"
   ],
   [
     "seda",
@@ -8807,7 +17369,10 @@ window.WORDS = [
     "estar de acuerdo",
     "v.",
     "同意…",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "afeitarse",
@@ -8869,7 +17434,10 @@ window.WORDS = [
     "por casualidad",
     "adv./phr.",
     "偶然、碰巧",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "sartén",
@@ -8887,7 +17455,7 @@ window.WORDS = [
     [
       "root-her"
     ],
-    "her- (傷口) + -ida (過去分詞/形容詞)"
+    "her- (傷口) + -ida (分詞/形)"
   ],
   [
     "jardinero",
@@ -8915,7 +17483,7 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + sfri (冷的) + -ado (過去分詞/形容詞)"
+    "re- (再次/重複) + sfri (冷的) + -ado (分詞/形)"
   ],
   [
     "donde",
@@ -8930,7 +17498,10 @@ window.WORDS = [
     "por eso",
     "adv./phr.",
     "這就是為什麼",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "nosotros",
@@ -8976,7 +17547,7 @@ window.WORDS = [
     [
       "root-aven"
     ],
-    "aven- (大道) + -ida (過去分詞/形容詞)"
+    "aven- (大道) + -ida (分詞/形)"
   ],
   [
     "chicle",
@@ -8994,7 +17565,7 @@ window.WORDS = [
     [
       "suf-ante"
     ],
-    "guis- (豌豆) + -ante (主動執行…的/處於…狀態的)"
+    "guis- (豌豆) + -ante (執行者/…狀態)"
   ],
   [
     "carnicería",
@@ -9029,7 +17600,10 @@ window.WORDS = [
     "sacar la basura",
     "v.",
     "倒垃圾",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "colchón",
@@ -9044,7 +17618,10 @@ window.WORDS = [
     "cepillo de dientes",
     "n.",
     "牙刷",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "christmas",
@@ -9116,7 +17693,7 @@ window.WORDS = [
     [
       "root-nat"
     ],
-    "nac- (出生/天性) + -ido (過去分詞/形容詞)"
+    "nac- (出生/天性) + -ido (分詞/形)"
   ],
   [
     "cierre",
@@ -9152,7 +17729,7 @@ window.WORDS = [
     [
       "root-acog"
     ],
-    "acog- (收到) + -er (動詞不定式)"
+    "acog- (收到) + -er (v.)"
   ],
   [
     "fascinante",
@@ -9161,7 +17738,7 @@ window.WORDS = [
     [
       "suf-ante"
     ],
-    "fascin- (迷人的) + -ante (主動執行…的/處於…狀態的)"
+    "fascin- (迷人的) + -ante (執行者/…狀態)"
   ],
   [
     "femenino",
@@ -9186,7 +17763,10 @@ window.WORDS = [
     "montar en bicicleta",
     "v.",
     "騎腳踏車",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "chico",
@@ -9217,7 +17797,7 @@ window.WORDS = [
       "root-ped",
       "suf-ante"
     ],
-    "ex- (向外/離開) + ped- (腳/足部) + -ente (主動執行…的/處於…狀態的)"
+    "ex- (向外/離開) + ped- (腳/足部) + -ente (執行者/…狀態)"
   ],
   [
     "cocido",
@@ -9226,7 +17806,7 @@ window.WORDS = [
     [
       "root-coc"
     ],
-    "coc- (煮熟的) + -ido (過去分詞/形容詞)"
+    "coc- (煮熟的) + -ido (分詞/形)"
   ],
   [
     "femenino",
@@ -9245,7 +17825,7 @@ window.WORDS = [
     [
       "root-part"
     ],
-    "part- (部分/分開) + -ado (過去分詞/形容詞)"
+    "part- (部分/分開) + -ado (分詞/形)"
   ],
   [
     "despedir",
@@ -9254,7 +17834,7 @@ window.WORDS = [
     [
       "pre-de"
     ],
-    "de- (否定/去除) + sped (向…道別) + -ir (動詞不定式)"
+    "de- (否定/去除) + sped (向…道別) + -ir (v.)"
   ],
   [
     "no",
@@ -9287,7 +17867,10 @@ window.WORDS = [
     "mucho gusto",
     "phr.",
     "很高興認識你",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "usted",
@@ -9311,7 +17894,10 @@ window.WORDS = [
     "tener que",
     "v.",
     "必須",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "prima",
@@ -9329,7 +17915,7 @@ window.WORDS = [
     [
       "root-mand"
     ],
-    "mand- (命令/委託) + -ar (動詞不定式)"
+    "mand- (命令/委託) + -ar (v.)"
   ],
   [
     "con",
@@ -9428,7 +18014,7 @@ window.WORDS = [
     [
       "root-cap"
     ],
-    "ocup- (頭/首領) + -ado (過去分詞/形容詞)"
+    "ocup- (頭/首領) + -ado (分詞/形)"
   ],
   [
     "vale",
@@ -9553,7 +18139,10 @@ window.WORDS = [
     "sobre todo",
     "phr.",
     "最重要的是、首先",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "pelar",
@@ -9562,7 +18151,7 @@ window.WORDS = [
     [
       "root-pel"
     ],
-    "pel- (推動/驅動) + -ar (動詞不定式)"
+    "pel- (推動/驅動) + -ar (v.)"
   ],
   [
     "cobro",
@@ -9648,7 +18237,7 @@ window.WORDS = [
     [
       "root-golpe"
     ],
-    "golpe- (打擊) + -ar (動詞不定式)"
+    "golpe- (打擊) + -ar (v.)"
   ],
   [
     "probador",
@@ -9675,7 +18264,7 @@ window.WORDS = [
     [
       "pre-con"
     ],
-    "co- (共同/一起) + tiz (引用) + -ar (動詞不定式)"
+    "co- (共同/一起) + tiz (引用) + -ar (v.)"
   ],
   [
     "propuesta",
@@ -9866,7 +18455,7 @@ window.WORDS = [
     [
       "root-deb"
     ],
-    "deb- (應該/欠債) + -er (動詞不定式)"
+    "deb- (應該/欠債) + -er (v.)"
   ],
   [
     "tuya",
@@ -9918,7 +18507,10 @@ window.WORDS = [
     "todo el mundo",
     "phr.",
     "每個人",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "agencia",
@@ -9928,7 +18520,7 @@ window.WORDS = [
       "root-ag",
       "suf-miento"
     ],
-    "ag- (機構、代理處) + -encia (抽象性質或狀態)"
+    "ag- (機構、代理處) + -encia (抽象名詞)"
   ],
   [
     "normativa",
@@ -10092,7 +18684,7 @@ window.WORDS = [
     [
       "root-sed"
     ],
-    "asesor- (坐/安撫) + -ar (動詞不定式)"
+    "asesor- (坐/安撫) + -ar (v.)"
   ],
   [
     "película",
@@ -10120,7 +18712,7 @@ window.WORDS = [
       "root-ambul",
       "suf-ante"
     ],
-    "ambul- (走/移動) + -ante (主動執行…的/處於…狀態的)"
+    "ambul- (走/移動) + -ante (執行者/…狀態)"
   ],
   [
     "representante",
@@ -10131,7 +18723,7 @@ window.WORDS = [
       "root-press",
       "suf-ante"
     ],
-    "re- (再次/重複) + pres- (按壓/擠壓) + -ante (主動執行…的/處於…狀態的)"
+    "re- (再次/重複) + pres- (按壓/擠壓) + -ante (執行者/…狀態)"
   ],
   [
     "jubilarse",
@@ -10194,7 +18786,7 @@ window.WORDS = [
     [
       "root-apur"
     ],
-    "apur- (匆忙地) + -ado (過去分詞/形容詞)"
+    "apur- (匆忙地) + -ado (分詞/形)"
   ],
   [
     "complemento",
@@ -10219,7 +18811,10 @@ window.WORDS = [
     "centro comercial",
     "n.",
     "購物中心",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "identidad",
@@ -10229,13 +18824,16 @@ window.WORDS = [
       "root-dent",
       "suf-dad"
     ],
-    "dent- (牙齒/齒狀) + -dad (抽象性質或狀態)"
+    "dent- (牙齒/齒狀) + -dad (抽象名詞)"
   ],
   [
     "oficina de correos",
     "n.",
     "郵局",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "alguno",
@@ -10339,7 +18937,7 @@ window.WORDS = [
       "pre-con",
       "root-ten"
     ],
-    "con- (共同/一起) + tin- (持有/保持) + -ar (動詞不定式)"
+    "con- (共同/一起) + tin- (持有/保持) + -ar (v.)"
   ],
   [
     "cuarenta",
@@ -10363,7 +18961,10 @@ window.WORDS = [
     "por favor",
     "adv./phr.",
     "請、使高興",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "doce",
@@ -10417,7 +19018,7 @@ window.WORDS = [
     [
       "root-cad"
     ],
-    "cas- (落下/發生) + -ado (過去分詞/形容詞)"
+    "cas- (落下/發生) + -ado (分詞/形)"
   ],
   [
     "para",
@@ -10436,7 +19037,7 @@ window.WORDS = [
       "pre-in",
       "root-sist"
     ],
-    "in- (1.否定/不 2.向內) + sist- (站立/存在) + -ir (動詞不定式)"
+    "in- (1.否定/不 2.向內) + sist- (站立/存在) + -ir (v.)"
   ],
   [
     "quién",
@@ -10529,7 +19130,7 @@ window.WORDS = [
       "pre-equi",
       "root-voc"
     ],
-    "equi- (相等/平均) + voc- (聲音/呼喚) + -ado (過去分詞/形容詞)"
+    "equi- (相等/平均) + voc- (聲音/呼喚) + -ado (分詞/形)"
   ],
   [
     "urgente",
@@ -10538,7 +19139,7 @@ window.WORDS = [
     [
       "suf-ante"
     ],
-    "urg- (緊急的) + -ente (主動執行…的/處於…狀態的)"
+    "urg- (緊急的) + -ente (執行者/…狀態)"
   ],
   [
     "solomillo",
@@ -10556,7 +19157,7 @@ window.WORDS = [
     [
       "pre-con"
     ],
-    "com- (共同/一起) + ent (討論) + -ar (動詞不定式)"
+    "com- (共同/一起) + ent (討論) + -ar (v.)"
   ],
   [
     "vosotros",
@@ -10659,7 +19260,7 @@ window.WORDS = [
     [
       "root-part"
     ],
-    "part- (部分/分開) + -ado (過去分詞/形容詞)"
+    "part- (部分/分開) + -ado (分詞/形)"
   ],
   [
     "conservador",
@@ -10727,7 +19328,7 @@ window.WORDS = [
     [
       "suf-dad"
     ],
-    "neces- (需要、需求) + -dad (抽象性質或狀態)"
+    "neces- (需要、需求) + -dad (抽象名詞)"
   ],
   [
     "pulmón",
@@ -10765,7 +19366,7 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + sfri (冷卻) + -ar (動詞不定式)"
+    "re- (再次/重複) + sfri (冷卻) + -ar (v.)"
   ],
   [
     "tarifa",
@@ -10783,7 +19384,7 @@ window.WORDS = [
     [
       "pre-de"
     ],
-    "de- (否定/去除) + nunci (報告) + -ar (動詞不定式)"
+    "de- (否定/去除) + nunci (報告) + -ar (v.)"
   ],
   [
     "segundo",
@@ -10829,13 +19430,16 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + tir (提款) + -ada (過去分詞/形容詞)"
+    "re- (再次/重複) + tir (提款) + -ada (分詞/形)"
   ],
   [
     "en punto",
     "adv./phr.",
     "鋒利的、準時的",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "previo",
@@ -10863,7 +19467,7 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + cog (收集) + -ida (過去分詞/形容詞)"
+    "re- (再次/重複) + cog (收集) + -ida (分詞/形)"
   ],
   [
     "pintor",
@@ -10918,7 +19522,7 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + gistr (搜尋) + -ar (動詞不定式)"
+    "re- (再次/重複) + gistr (搜尋) + -ar (v.)"
   ],
   [
     "imprudente",
@@ -10928,7 +19532,7 @@ window.WORDS = [
       "pre-in",
       "suf-ante"
     ],
-    "im- (1.否定/不 2.向內) + prud (粗心的) + -ente (主動執行…的/處於…狀態的)"
+    "im- (1.否定/不 2.向內) + prud (粗心的) + -ente (執行者/…狀態)"
   ],
   [
     "jubilación",
@@ -10946,7 +19550,7 @@ window.WORDS = [
     [
       "root-entr"
     ],
-    "entr- (進入) + -ada (過去分詞/形容詞)"
+    "entr- (進入) + -ada (分詞/形)"
   ],
   [
     "cantante",
@@ -10956,7 +19560,7 @@ window.WORDS = [
       "root-cant",
       "suf-ante"
     ],
-    "cant- (歌唱/歌曲) + -ante (主動執行…的/處於…狀態的)"
+    "cant- (歌唱/歌曲) + -ante (執行者/…狀態)"
   ],
   [
     "antiguo",
@@ -10974,7 +19578,7 @@ window.WORDS = [
     [
       "root-cand"
     ],
-    "cend- (發光/潔白) + -ado (過去分詞/形容詞)"
+    "cend- (發光/潔白) + -ado (分詞/形)"
   ],
   [
     "millón",
@@ -10990,7 +19594,10 @@ window.WORDS = [
     "por qué",
     "adv./phr.",
     "為什麼",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "despertarse",
@@ -11065,7 +19672,7 @@ window.WORDS = [
     [
       "root-dese"
     ],
-    "dese- (想要) + -ar (動詞不定式)"
+    "dese- (想要) + -ar (v.)"
   ],
   [
     "costa",
@@ -11197,7 +19804,7 @@ window.WORDS = [
       "root-popul",
       "suf-dad"
     ],
-    "public- (人民/大眾) + -dad (抽象性質或狀態)"
+    "public- (人民/大眾) + -dad (抽象名詞)"
   ],
   [
     "vigilar",
@@ -11206,7 +19813,7 @@ window.WORDS = [
     [
       "pre-vice"
     ],
-    "vi- (副/代理) + gil (觀看) + -ar (動詞不定式)"
+    "vi- (副/代理) + gil (觀看) + -ar (v.)"
   ],
   [
     "asistencia",
@@ -11225,7 +19832,7 @@ window.WORDS = [
       "pre-de",
       "suf-ante"
     ],
-    "de- (否定/去除) + terg (清潔劑) + -ente (主動執行…的/處於…狀態的)"
+    "de- (否定/去除) + terg (清潔劑) + -ente (執行者/…狀態)"
   ],
   [
     "industrial",
@@ -11262,7 +19869,7 @@ window.WORDS = [
     [
       "pre-pro"
     ],
-    "pro- (向前/代替) + porcion (提供) + -ar (動詞不定式)"
+    "pro- (向前/代替) + porcion (提供) + -ar (v.)"
   ],
   [
     "desplazamiento",
@@ -11284,7 +19891,7 @@ window.WORDS = [
       "root-prob",
       "suf-ante"
     ],
-    "com- (共同/一起) + prob- (測試/證明) + -ante (主動執行…的/處於…狀態的)"
+    "com- (共同/一起) + prob- (測試/證明) + -ante (執行者/…狀態)"
   ],
   [
     "mediodía",
@@ -11424,7 +20031,7 @@ window.WORDS = [
       "root-spir",
       "suf-ante"
     ],
-    "spir- (呼吸/精神) + -ante (主動執行…的/處於…狀態的)"
+    "spir- (呼吸/精神) + -ante (執行者/…狀態)"
   ],
   [
     "sacerdote",
@@ -11479,7 +20086,7 @@ window.WORDS = [
     [
       "root-dan"
     ],
-    "dañ- (損壞的) + -ado (過去分詞/形容詞)"
+    "dañ- (損壞的) + -ado (分詞/形)"
   ],
   [
     "sustentar",
@@ -11489,7 +20096,7 @@ window.WORDS = [
       "pre-sub",
       "root-ten"
     ],
-    "sus- (在…之下/次級) + tent- (持有/保持) + -ar (動詞不定式)"
+    "sus- (在…之下/次級) + tent- (持有/保持) + -ar (v.)"
   ],
   [
     "franja",
@@ -11527,7 +20134,7 @@ window.WORDS = [
     [
       "root-tard"
     ],
-    "tard- (拿、取、帶) + -ar (動詞不定式)"
+    "tard- (拿、取、帶) + -ar (v.)"
   ],
   [
     "argumentar",
@@ -11536,7 +20143,7 @@ window.WORDS = [
     [
       "root-mem"
     ],
-    "ment- (記憶/心智) + -ar (動詞不定式)"
+    "ment- (記憶/心智) + -ar (v.)"
   ],
   [
     "percha",
@@ -11583,7 +20190,7 @@ window.WORDS = [
     [
       "root-cert"
     ],
-    "cert- (確定/確實) + -ado (過去分詞/形容詞)"
+    "cert- (確定/確實) + -ado (分詞/形)"
   ],
   [
     "sabroso",
@@ -11629,7 +20236,7 @@ window.WORDS = [
     [
       "root-chup"
     ],
-    "chup- (吸吮) + -ar (動詞不定式)"
+    "chup- (吸吮) + -ar (v.)"
   ],
   [
     "calabacín",
@@ -11666,7 +20273,7 @@ window.WORDS = [
     [
       "root-rend"
     ],
-    "rend- (生產) + -ir (動詞不定式)"
+    "rend- (生產) + -ir (v.)"
   ],
   [
     "chícharo",
@@ -11712,7 +20319,7 @@ window.WORDS = [
     [
       "root-avanz"
     ],
-    "avanz- (前進、提前) + -ar (動詞不定式)"
+    "avanz- (前進、提前) + -ar (v.)"
   ],
   [
     "mensual",
@@ -11740,7 +20347,7 @@ window.WORDS = [
       "pre-trans",
       "root-mit"
     ],
-    "tra- (穿過/橫越) + mit- (送出/發射) + -ar (動詞不定式)"
+    "tra- (穿過/橫越) + mit- (送出/發射) + -ar (v.)"
   ],
   [
     "convenio",
@@ -11768,7 +20375,7 @@ window.WORDS = [
     [
       "root-guard"
     ],
-    "guard- (守護/看管) + -ar (動詞不定式)"
+    "guard- (守護/看管) + -ar (v.)"
   ],
   [
     "convencer",
@@ -11778,7 +20385,7 @@ window.WORDS = [
       "pre-con",
       "root-ven"
     ],
-    "con- (共同/一起) + ven- (來到/發生) + -er (動詞不定式)"
+    "con- (共同/一起) + ven- (來到/發生) + -er (v.)"
   ],
   [
     "eh",
@@ -11796,7 +20403,7 @@ window.WORDS = [
     [
       "root-chate"
     ],
-    "chate- (聊天) + -ar (動詞不定式)"
+    "chate- (聊天) + -ar (v.)"
   ],
   [
     "lomo",
@@ -11850,7 +20457,7 @@ window.WORDS = [
     [
       "root-sed"
     ],
-    "ase- (坐/安撫) + -ar (動詞不定式)"
+    "ase- (坐/安撫) + -ar (v.)"
   ],
   [
     "conectar",
@@ -11859,7 +20466,7 @@ window.WORDS = [
     [
       "pre-con"
     ],
-    "con- (共同/一起) + ect (連接) + -ar (動詞不定式)"
+    "con- (共同/一起) + ect (連接) + -ar (v.)"
   ],
   [
     "zapatilla",
@@ -11878,7 +20485,7 @@ window.WORDS = [
     [
       "root-at"
     ],
-    "at- (綁、繫) + -ar (動詞不定式)"
+    "at- (綁、繫) + -ar (v.)"
   ],
   [
     "mala",
@@ -11914,7 +20521,7 @@ window.WORDS = [
     [
       "root-hab"
     ],
-    "hab- (擁有/居住) + -er (動詞不定式)"
+    "hab- (擁有/居住) + -er (v.)"
   ],
   [
     "dormirse",
@@ -11933,7 +20540,7 @@ window.WORDS = [
       "root-cur",
       "suf-dad"
     ],
-    "cur- (照顧/治療) + -dad (抽象性質或狀態)"
+    "cur- (照顧/治療) + -dad (抽象名詞)"
   ],
   [
     "mantel",
@@ -11961,7 +20568,7 @@ window.WORDS = [
       "pre-con",
       "root-cord"
     ],
-    "con- (共同/一起) + cord- (心臟/心靈) + -ar (動詞不定式)"
+    "con- (共同/一起) + cord- (心臟/心靈) + -ar (v.)"
   ],
   [
     "piedra",
@@ -11979,7 +20586,7 @@ window.WORDS = [
     [
       "suf-dad"
     ],
-    "dificul- (困難) + -tad (抽象性質或狀態)"
+    "dificul- (困難) + -tad (抽象名詞)"
   ],
   [
     "pedazo",
@@ -12127,7 +20734,7 @@ window.WORDS = [
     [
       "root-bes"
     ],
-    "bes- (親吻) + -ar (動詞不定式)"
+    "bes- (親吻) + -ar (v.)"
   ],
   [
     "dirección",
@@ -12182,7 +20789,7 @@ window.WORDS = [
     [
       "root-popul"
     ],
-    "popul- (人民/大眾) + -ar (動詞不定式)"
+    "popul- (人民/大眾) + -ar (v.)"
   ],
   [
     "bruja",
@@ -12218,7 +20825,7 @@ window.WORDS = [
     [
       "root-tract"
     ],
-    "atrap- (拉/拖) + -ar (動詞不定式)"
+    "atrap- (拉/拖) + -ar (v.)"
   ],
   [
     "matiz",
@@ -12301,7 +20908,7 @@ window.WORDS = [
     [
       "root-mem"
     ],
-    "ment- (記憶/心智) + -ar (動詞不定式)"
+    "ment- (記憶/心智) + -ar (v.)"
   ],
   [
     "agobiado",
@@ -12310,7 +20917,7 @@ window.WORDS = [
     [
       "root-agobi"
     ],
-    "agobi- (不知所措的) + -ado (過去分詞/形容詞)"
+    "agobi- (不知所措的) + -ado (分詞/形)"
   ],
   [
     "cosecha",
@@ -12329,7 +20936,7 @@ window.WORDS = [
     [
       "root-sum"
     ],
-    "sum- (取用/消耗) + -ar (動詞不定式)"
+    "sum- (取用/消耗) + -ar (v.)"
   ],
   [
     "mirada",
@@ -12338,7 +20945,7 @@ window.WORDS = [
     [
       "root-mir"
     ],
-    "mir- (觀看/驚奇) + -ada (過去分詞/形容詞)"
+    "mir- (觀看/驚奇) + -ada (分詞/形)"
   ],
   [
     "apurar",
@@ -12347,7 +20954,7 @@ window.WORDS = [
     [
       "root-apur"
     ],
-    "apur- (完成、結束) + -ar (動詞不定式)"
+    "apur- (完成、結束) + -ar (v.)"
   ],
   [
     "ciervo",
@@ -12383,13 +20990,16 @@ window.WORDS = [
     [
       "root-rog"
     ],
-    "rog- (請求/詢問) + -ar (動詞不定式)"
+    "rog- (請求/詢問) + -ar (v.)"
   ],
   [
     "mejor amigo",
     "phr.",
     "最好的朋友",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "encomienda",
@@ -12428,7 +21038,7 @@ window.WORDS = [
       "pre-equi",
       "root-liber"
     ],
-    "equi- (相等/平均) + libr- (自由/釋放) + -ado (過去分詞/形容詞)"
+    "equi- (相等/平均) + libr- (自由/釋放) + -ado (分詞/形)"
   ],
   [
     "morena",
@@ -12461,7 +21071,10 @@ window.WORDS = [
     "por fin",
     "adv./phr.",
     "最後、終於",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "figura",
@@ -12498,7 +21111,7 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + gate (討價還價) + -ar (動詞不定式)"
+    "re- (再次/重複) + gate (討價還價) + -ar (v.)"
   ],
   [
     "ternera",
@@ -12532,7 +21145,10 @@ window.WORDS = [
     "cerca de",
     "phr.",
     "靠近",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "vivencia",
@@ -12552,7 +21168,7 @@ window.WORDS = [
       "pre-re",
       "root-nov"
     ],
-    "re- (再次/重複) + nov- (新的/創新) + -ar (動詞不定式)"
+    "re- (再次/重複) + nov- (新的/創新) + -ar (v.)"
   ],
   [
     "súper",
@@ -12561,7 +21177,7 @@ window.WORDS = [
     [
       "root-sup"
     ],
-    "súp- (保費、溢價、高級的) + -er (動詞不定式)"
+    "súp- (保費、溢價、高級的) + -er (v.)"
   ],
   [
     "manzanilla",
@@ -12666,7 +21282,7 @@ window.WORDS = [
     [
       "root-plic"
     ],
-    "pleg- (摺疊/複雜) + -ar (動詞不定式)"
+    "pleg- (摺疊/複雜) + -ar (v.)"
   ],
   [
     "informe",
@@ -12703,7 +21319,7 @@ window.WORDS = [
     [
       "pre-de"
     ],
-    "de- (否定/去除) + spej (清除) + -ar (動詞不定式)"
+    "de- (否定/去除) + spej (清除) + -ar (v.)"
   ],
   [
     "alquiler",
@@ -12760,7 +21376,7 @@ window.WORDS = [
     [
       "suf-dad"
     ],
-    "felic- (幸福、快樂) + -dad (抽象性質或狀態)"
+    "felic- (幸福、快樂) + -dad (抽象名詞)"
   ],
   [
     "juguete",
@@ -12778,7 +21394,7 @@ window.WORDS = [
     [
       "pre-con"
     ],
-    "con- (共同/一起) + gel (結冰) + -ar (動詞不定式)"
+    "con- (共同/一起) + gel (結冰) + -ar (v.)"
   ],
   [
     "calificación",
@@ -12825,7 +21441,7 @@ window.WORDS = [
     [
       "suf-ante"
     ],
-    "arrog- (傲慢的) + -ante (主動執行…的/處於…狀態的)"
+    "arrog- (傲慢的) + -ante (執行者/…狀態)"
   ],
   [
     "despierto",
@@ -12881,7 +21497,7 @@ window.WORDS = [
     [
       "suf-dad"
     ],
-    "cual- (品質、質量) + -dad (抽象性質或狀態)"
+    "cual- (品質、質量) + -dad (抽象名詞)"
   ],
   [
     "usuario",
@@ -12899,7 +21515,7 @@ window.WORDS = [
     [
       "root-surt"
     ],
-    "surt- (供應) + -ir (動詞不定式)"
+    "surt- (供應) + -ir (v.)"
   ],
   [
     "dicho",
@@ -12917,7 +21533,7 @@ window.WORDS = [
     [
       "root-agarr"
     ],
-    "agarr- (抓取) + -ar (動詞不定式)"
+    "agarr- (抓取) + -ar (v.)"
   ],
   [
     "utilidad",
@@ -12926,7 +21542,7 @@ window.WORDS = [
     [
       "suf-dad"
     ],
-    "util- (有用性) + -dad (抽象性質或狀態)"
+    "util- (有用性) + -dad (抽象名詞)"
   ],
   [
     "impresionante",
@@ -12937,7 +21553,7 @@ window.WORDS = [
       "root-press",
       "suf-ante"
     ],
-    "im- (1.否定/不 2.向內) + pres- (按壓/擠壓) + -ante (主動執行…的/處於…狀態的)"
+    "im- (1.否定/不 2.向內) + pres- (按壓/擠壓) + -ante (執行者/…狀態)"
   ],
   [
     "asunto",
@@ -13008,7 +21624,10 @@ window.WORDS = [
     "al aire libre",
     "adv./phr.",
     "在戶外",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "atrasar",
@@ -13017,7 +21636,7 @@ window.WORDS = [
     [
       "root-tract"
     ],
-    "atras- (拉/拖) + -ar (動詞不定式)"
+    "atras- (拉/拖) + -ar (v.)"
   ],
   [
     "investigación",
@@ -13073,7 +21692,7 @@ window.WORDS = [
     [
       "root-arrend"
     ],
-    "arrend- (租借) + -ar (動詞不定式)"
+    "arrend- (租借) + -ar (v.)"
   ],
   [
     "mosca",
@@ -13130,7 +21749,7 @@ window.WORDS = [
       "pre-en",
       "root-bar"
     ],
-    "em- (在…裡面/使成為…狀態) + bar- (重量/壓力) + -ada (過去分詞/形容詞)"
+    "em- (在…裡面/使成為…狀態) + bar- (重量/壓力) + -ada (分詞/形)"
   ],
   [
     "profundo",
@@ -13167,7 +21786,7 @@ window.WORDS = [
     [
       "root-loqu"
     ],
-    "loqu- (說話/言談) + -ar (動詞不定式)"
+    "loqu- (說話/言談) + -ar (v.)"
   ],
   [
     "estructura",
@@ -13183,7 +21802,10 @@ window.WORDS = [
     "ya no",
     "phr.",
     "不再",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "plano",
@@ -13324,7 +21946,7 @@ window.WORDS = [
     [
       "pre-de"
     ],
-    "de- (否定/去除) + stac (傑出的) + -ado (過去分詞/形容詞)"
+    "de- (否定/去除) + stac (傑出的) + -ado (分詞/形)"
   ],
   [
     "pelirrojo",
@@ -13396,7 +22018,10 @@ window.WORDS = [
     "tengo que",
     "phr.",
     "我必須",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "deportes",
@@ -13434,7 +22059,7 @@ window.WORDS = [
     [
       "root-cresc"
     ],
-    "crec- (成長/增加) + -er (動詞不定式)"
+    "crec- (成長/增加) + -er (v.)"
   ],
   [
     "audífono",
@@ -13510,7 +22135,7 @@ window.WORDS = [
       "pre-re",
       "root-clam"
     ],
-    "re- (再次/重複) + clam- (呼喊/叫喚) + -ar (動詞不定式)"
+    "re- (再次/重複) + clam- (呼喊/叫喚) + -ar (v.)"
   ],
   [
     "económico",
@@ -13603,7 +22228,7 @@ window.WORDS = [
     [
       "root-almoh"
     ],
-    "almoh- (枕頭) + -ada (過去分詞/形容詞)"
+    "almoh- (枕頭) + -ada (分詞/形)"
   ],
   [
     "comprensión",
@@ -13619,7 +22244,10 @@ window.WORDS = [
     "muchas veces",
     "phr.",
     "經常",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "aval",
@@ -13646,7 +22274,7 @@ window.WORDS = [
     [
       "root-quer"
     ],
-    "quer- (尋求/詢問) + -ido (過去分詞/形容詞)"
+    "quer- (尋求/詢問) + -ido (分詞/形)"
   ],
   [
     "quinientos",
@@ -13684,7 +22312,7 @@ window.WORDS = [
       "pre-trans",
       "root-lat"
     ],
-    "tras- (穿過/橫越) + lad- (側面/寬廣) + -ado (過去分詞/形容詞)"
+    "tras- (穿過/橫越) + lad- (側面/寬廣) + -ado (分詞/形)"
   ],
   [
     "hermandad",
@@ -13693,7 +22321,7 @@ window.WORDS = [
     [
       "suf-dad"
     ],
-    "herman- (兄弟情誼、協會) + -dad (抽象性質或狀態)"
+    "herman- (兄弟情誼、協會) + -dad (抽象名詞)"
   ],
   [
     "calzada",
@@ -13702,7 +22330,7 @@ window.WORDS = [
     [
       "root-cal"
     ],
-    "cal- (熱/溫暖) + -ada (過去分詞/形容詞)"
+    "cal- (熱/溫暖) + -ada (分詞/形)"
   ],
   [
     "taquilla",
@@ -13727,7 +22355,10 @@ window.WORDS = [
     "desde hace",
     "phr.",
     "為了、給",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "cortina",
@@ -13791,7 +22422,7 @@ window.WORDS = [
     [
       "root-atasc"
     ],
-    "atasc- (街區、阻擋) + -ar (動詞不定式)"
+    "atasc- (街區、阻擋) + -ar (v.)"
   ],
   [
     "anillo",
@@ -13837,7 +22468,7 @@ window.WORDS = [
     [
       "root-ten"
     ],
-    "tent- (持有/保持) + -ar (動詞不定式)"
+    "tent- (持有/保持) + -ar (v.)"
   ],
   [
     "peluquero",
@@ -13863,7 +22494,10 @@ window.WORDS = [
     "hacer un viaje",
     "v.",
     "去旅行",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "teñir",
@@ -13872,7 +22506,7 @@ window.WORDS = [
     [
       "root-ten"
     ],
-    "teñ- (持有/保持) + -ir (動詞不定式)"
+    "teñ- (持有/保持) + -ir (v.)"
   ],
   [
     "desastre",
@@ -13910,7 +22544,7 @@ window.WORDS = [
       "pre-de",
       "root-press"
     ],
-    "de- (否定/去除) + prim- (按壓/擠壓) + -ido (過去分詞/形容詞)"
+    "de- (否定/去除) + prim- (按壓/擠壓) + -ido (分詞/形)"
   ],
   [
     "joya",
@@ -13958,7 +22592,7 @@ window.WORDS = [
     [
       "suf-ante"
     ],
-    "enfr- (相反的、對面) + -ente (主動執行…的/處於…狀態的)"
+    "enfr- (相反的、對面) + -ente (執行者/…狀態)"
   ],
   [
     "universidad",
@@ -13969,7 +22603,7 @@ window.WORDS = [
       "root-vert",
       "suf-dad"
     ],
-    "uni- (單一/統一) + vers- (轉向/改變) + -dad (抽象性質或狀態)"
+    "uni- (單一/統一) + vers- (轉向/改變) + -dad (抽象名詞)"
   ],
   [
     "desafortunadamente",
@@ -14080,7 +22714,7 @@ window.WORDS = [
       "pre-equi",
       "root-voc"
     ],
-    "equi- (相等/平均) + voc- (聲音/呼喚) + -ar (動詞不定式)"
+    "equi- (相等/平均) + voc- (聲音/呼喚) + -ar (v.)"
   ],
   [
     "aprovechar",
@@ -14089,7 +22723,7 @@ window.WORDS = [
     [
       "root-aprovech"
     ],
-    "aprovech- (利用) + -ar (動詞不定式)"
+    "aprovech- (利用) + -ar (v.)"
   ],
   [
     "susto",
@@ -14175,7 +22809,7 @@ window.WORDS = [
       "pre-mal",
       "root-tend"
     ],
-    "mal- (壞/錯誤) + tend- (伸展/拉緊) + -ido (過去分詞/形容詞)"
+    "mal- (壞/錯誤) + tend- (伸展/拉緊) + -ido (分詞/形)"
   ],
   [
     "colocar",
@@ -14185,7 +22819,7 @@ window.WORDS = [
       "pre-con",
       "root-loc"
     ],
-    "co- (共同/一起) + loc- (地方/位置) + -ar (動詞不定式)"
+    "co- (共同/一起) + loc- (地方/位置) + -ar (v.)"
   ],
   [
     "época",
@@ -14203,7 +22837,7 @@ window.WORDS = [
     [
       "root-sufr"
     ],
-    "sufr- (遭受、受苦) + -ir (動詞不定式)"
+    "sufr- (遭受、受苦) + -ir (v.)"
   ],
   [
     "cansancio",
@@ -14270,7 +22904,7 @@ window.WORDS = [
       "root-sist",
       "suf-ante"
     ],
-    "est- (站立/存在) + -ante (主動執行…的/處於…狀態的)"
+    "est- (站立/存在) + -ante (執行者/…狀態)"
   ],
   [
     "frustrado",
@@ -14279,7 +22913,7 @@ window.WORDS = [
     [
       "root-frustr"
     ],
-    "frustr- (挫折的) + -ado (過去分詞/形容詞)"
+    "frustr- (挫折的) + -ado (分詞/形)"
   ],
   [
     "gasolinera",
@@ -14298,7 +22932,7 @@ window.WORDS = [
     [
       "pre-con"
     ],
-    "com- (共同/一起) + enz (開始) + -ar (動詞不定式)"
+    "com- (共同/一起) + enz (開始) + -ar (v.)"
   ],
   [
     "finalidad",
@@ -14308,7 +22942,7 @@ window.WORDS = [
       "root-fin",
       "suf-dad"
     ],
-    "fin- (結束/界限) + -dad (抽象性質或狀態)"
+    "fin- (結束/界限) + -dad (抽象名詞)"
   ],
   [
     "tostada",
@@ -14317,7 +22951,7 @@ window.WORDS = [
     [
       "root-tost"
     ],
-    "tost- (吐司、乾杯) + -ada (過去分詞/形容詞)"
+    "tost- (吐司、乾杯) + -ada (分詞/形)"
   ],
   [
     "repartidor",
@@ -14356,7 +22990,7 @@ window.WORDS = [
     [
       "root-seleccion"
     ],
-    "seleccion- (選擇) + -ar (動詞不定式)"
+    "seleccion- (選擇) + -ar (v.)"
   ],
   [
     "escondite",
@@ -14384,7 +23018,7 @@ window.WORDS = [
     [
       "pre-ad"
     ],
-    "ad- (朝向/接近) + erez (季節) + -ar (動詞不定式)"
+    "ad- (朝向/接近) + erez (季節) + -ar (v.)"
   ],
   [
     "huerto",
@@ -14420,7 +23054,7 @@ window.WORDS = [
     [
       "root-mem"
     ],
-    "ment- (記憶/心智) + -ar (動詞不定式)"
+    "ment- (記憶/心智) + -ar (v.)"
   ],
   [
     "manejar",
@@ -14429,7 +23063,7 @@ window.WORDS = [
     [
       "root-man"
     ],
-    "man- (手/手工) + -ar (動詞不定式)"
+    "man- (手/手工) + -ar (v.)"
   ],
   [
     "averiguar",
@@ -14438,7 +23072,7 @@ window.WORDS = [
     [
       "root-averigu"
     ],
-    "averigu- (發現、查明) + -ar (動詞不定式)"
+    "averigu- (發現、查明) + -ar (v.)"
   ],
   [
     "timbre",
@@ -14456,7 +23090,7 @@ window.WORDS = [
     [
       "root-riz"
     ],
-    "riz- (捲曲) + -ar (動詞不定式)"
+    "riz- (捲曲) + -ar (v.)"
   ],
   [
     "juzgado",
@@ -14465,7 +23099,7 @@ window.WORDS = [
     [
       "root-jud"
     ],
-    "juzg- (判斷/審判) + -ado (過去分詞/形容詞)"
+    "juzg- (判斷/審判) + -ado (分詞/形)"
   ],
   [
     "alumbrado",
@@ -14474,7 +23108,7 @@ window.WORDS = [
     [
       "root-alumbr"
     ],
-    "alumbr- (照明) + -ado (過去分詞/形容詞)"
+    "alumbr- (照明) + -ado (分詞/形)"
   ],
   [
     "adoptar",
@@ -14484,7 +23118,7 @@ window.WORDS = [
       "pre-ad",
       "root-opt"
     ],
-    "ad- (朝向/接近) + opt- (選擇/最佳) + -ar (動詞不定式)"
+    "ad- (朝向/接近) + opt- (選擇/最佳) + -ar (v.)"
   ],
   [
     "descargar",
@@ -14493,7 +23127,7 @@ window.WORDS = [
     [
       "pre-de"
     ],
-    "de- (否定/去除) + scarg (下載) + -ar (動詞不定式)"
+    "de- (否定/去除) + scarg (下載) + -ar (v.)"
   ],
   [
     "abono",
@@ -14512,7 +23146,7 @@ window.WORDS = [
       "pre-ab",
       "root-arc"
     ],
-    "ab- (分離/脫離) + arc- (弓/拱形) + -ar (動詞不定式)"
+    "ab- (分離/脫離) + arc- (弓/拱形) + -ar (v.)"
   ],
   [
     "formas",
@@ -14568,7 +23202,7 @@ window.WORDS = [
       "pre-re",
       "root-vid"
     ],
-    "re- (再次/重複) + vis- (看見/視野) + -sión (名詞字尾)"
+    "re- (再次/重複) + vis- (看見/視野) + -sión (n.)"
   ],
   [
     "prórroga",
@@ -14605,7 +23239,7 @@ window.WORDS = [
     [
       "root-cad"
     ],
-    "cad- (落下/發生) + -ar (動詞不定式)"
+    "cad- (落下/發生) + -ar (v.)"
   ],
   [
     "igualdad",
@@ -14615,7 +23249,7 @@ window.WORDS = [
       "root-equ",
       "suf-dad"
     ],
-    "igual- (平等/相同) + -dad (抽象性質或狀態)"
+    "igual- (平等/相同) + -dad (抽象名詞)"
   ],
   [
     "débil",
@@ -14652,7 +23286,7 @@ window.WORDS = [
     [
       "root-bat"
     ],
-    "bat- (擊敗、跳動) + -ir (動詞不定式)"
+    "bat- (擊敗、跳動) + -ir (v.)"
   ],
   [
     "repetir",
@@ -14662,7 +23296,7 @@ window.WORDS = [
       "pre-re",
       "root-pet"
     ],
-    "re- (再次/重複) + pet- (請求/尋求) + -ir (動詞不定式)"
+    "re- (再次/重複) + pet- (請求/尋求) + -ir (v.)"
   ],
   [
     "pronunciación",
@@ -14706,7 +23340,10 @@ window.WORDS = [
     "ahora mismo",
     "phr.",
     "現在、馬上",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "finalmente",
@@ -14773,7 +23410,7 @@ window.WORDS = [
     [
       "pre-ad"
     ],
-    "ad- (朝向/接近) + elgaz (減肥) + -ar (動詞不定式)"
+    "ad- (朝向/接近) + elgaz (減肥) + -ar (v.)"
   ],
   [
     "refrigerador",
@@ -14793,7 +23430,7 @@ window.WORDS = [
     [
       "root-llev"
     ],
-    "llev- (攜帶/穿戴) + -ar (動詞不定式)"
+    "llev- (攜帶/穿戴) + -ar (v.)"
   ],
   [
     "obtener",
@@ -14802,7 +23439,7 @@ window.WORDS = [
     [
       "root-obten"
     ],
-    "obten- (獲得) + -er (動詞不定式)"
+    "obten- (獲得) + -er (v.)"
   ],
   [
     "senderismo",
@@ -14822,7 +23459,7 @@ window.WORDS = [
       "pre-re",
       "root-part"
     ],
-    "re- (再次/重複) + part- (部分/分開) + -ir (動詞不定式)"
+    "re- (再次/重複) + part- (部分/分開) + -ir (v.)"
   ],
   [
     "cero",
@@ -14940,7 +23577,7 @@ window.WORDS = [
     [
       "root-deb"
     ],
-    "deb- (應該/欠債) + -er (動詞不定式)"
+    "deb- (應該/欠債) + -er (v.)"
   ],
   [
     "producto",
@@ -14958,7 +23595,7 @@ window.WORDS = [
     [
       "root-evit"
     ],
-    "evit- (避免) + -ar (動詞不定式)"
+    "evit- (避免) + -ar (v.)"
   ],
   [
     "pobre",
@@ -14985,7 +23622,7 @@ window.WORDS = [
     [
       "root-pas"
     ],
-    "pas- (腳步/通過) + -ar (動詞不定式)"
+    "pas- (腳步/通過) + -ar (v.)"
   ],
   [
     "ascensor",
@@ -15040,13 +23677,16 @@ window.WORDS = [
     [
       "root-entr"
     ],
-    "entr- (進入) + -ada (過去分詞/形容詞)"
+    "entr- (進入) + -ada (分詞/形)"
   ],
   [
     "tengo hambre",
     "phr.",
     "我餓了",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "portar",
@@ -15055,7 +23695,7 @@ window.WORDS = [
     [
       "root-port"
     ],
-    "port- (攜帶/運送) + -ar (動詞不定式)"
+    "port- (攜帶/運送) + -ar (v.)"
   ],
   [
     "diez",
@@ -15073,7 +23713,7 @@ window.WORDS = [
     [
       "root-press"
     ],
-    "prim- (按壓/擠壓) + -er (動詞不定式)"
+    "prim- (按壓/擠壓) + -er (v.)"
   ],
   [
     "desordenado",
@@ -15082,7 +23722,7 @@ window.WORDS = [
     [
       "pre-de"
     ],
-    "de- (否定/去除) + sorden (不整潔的) + -ado (過去分詞/形容詞)"
+    "de- (否定/去除) + sorden (不整潔的) + -ado (分詞/形)"
   ],
   [
     "tutor",
@@ -15100,7 +23740,7 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + laj (放鬆) + -ar (動詞不定式)"
+    "re- (再次/重複) + laj (放鬆) + -ar (v.)"
   ],
   [
     "u",
@@ -15136,7 +23776,7 @@ window.WORDS = [
     [
       "root-charl"
     ],
-    "charl- (聊天) + -ar (動詞不定式)"
+    "charl- (聊天) + -ar (v.)"
   ],
   [
     "quitarse",
@@ -15192,7 +23832,7 @@ window.WORDS = [
       "pre-sub",
       "root-luc"
     ],
-    "so- (在…之下/次級) + luc- (光線/明亮) + -ar (動詞不定式)"
+    "so- (在…之下/次級) + luc- (光線/明亮) + -ar (v.)"
   ],
   [
     "rey",
@@ -15210,7 +23850,7 @@ window.WORDS = [
     [
       "pre-in"
     ],
-    "in- (1.否定/不 2.向內) + vit (客人) + -ado (過去分詞/形容詞)"
+    "in- (1.否定/不 2.向內) + vit (客人) + -ado (分詞/形)"
   ],
   [
     "pijama",
@@ -15283,7 +23923,7 @@ window.WORDS = [
     [
       "root-funcion"
     ],
-    "funcion- (工作、作品) + -ar (動詞不定式)"
+    "funcion- (工作、作品) + -ar (v.)"
   ],
   [
     "director",
@@ -15319,7 +23959,7 @@ window.WORDS = [
     [
       "root-claud"
     ],
-    "cerr- (關閉/封閉) + -ado (過去分詞/形容詞)"
+    "cerr- (關閉/封閉) + -ado (分詞/形)"
   ],
   [
     "tobillo",
@@ -15371,13 +24011,19 @@ window.WORDS = [
     "lejos de",
     "phr.",
     "遠離",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "por la noche",
     "adv./phr.",
     "在晚上",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "trece",
@@ -15432,7 +24078,7 @@ window.WORDS = [
       "pre-in",
       "suf-ante"
     ],
-    "in- (1.否定/不 2.向內) + gredi (成分) + -ente (主動執行…的/處於…狀態的)"
+    "in- (1.否定/不 2.向內) + gredi (成分) + -ente (執行者/…狀態)"
   ],
   [
     "conejo",
@@ -15466,7 +24112,10 @@ window.WORDS = [
     "no sé",
     "phr.",
     "我不知道",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "chino",
@@ -15486,7 +24135,7 @@ window.WORDS = [
       "pre-re",
       "root-vol"
     ],
-    "re- (再次/重複) + vol- (飛翔/翻轉) + -er (動詞不定式)"
+    "re- (再次/重複) + vol- (飛翔/翻轉) + -er (v.)"
   ],
   [
     "lástima",
@@ -15574,7 +24223,10 @@ window.WORDS = [
     "practicar deportes",
     "v.",
     "做運動",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "cargador",
@@ -15603,7 +24255,7 @@ window.WORDS = [
     [
       "root-ambul"
     ],
-    "and- (走/移動) + -ar (動詞不定式)"
+    "and- (走/移動) + -ar (v.)"
   ],
   [
     "tráfico",
@@ -15618,7 +24270,10 @@ window.WORDS = [
     "por ejemplo",
     "adv./phr.",
     "例如",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "ciento",
@@ -15645,7 +24300,7 @@ window.WORDS = [
     [
       "root-loc"
     ],
-    "aloj- (地方/位置) + -ar (動詞不定式)"
+    "aloj- (地方/位置) + -ar (v.)"
   ],
   [
     "saludo",
@@ -15791,7 +24446,7 @@ window.WORDS = [
     [
       "suf-ante"
     ],
-    "serpi- (蛇) + -ente (主動執行…的/處於…狀態的)"
+    "serpi- (蛇) + -ente (執行者/…狀態)"
   ],
   [
     "caer",
@@ -15800,7 +24455,7 @@ window.WORDS = [
     [
       "root-ca"
     ],
-    "ca- (秋天、落下) + -er (動詞不定式)"
+    "ca- (秋天、落下) + -er (v.)"
   ],
   [
     "estatua",
@@ -15881,7 +24536,7 @@ window.WORDS = [
     [
       "root-educ"
     ],
-    "educ- (有禮貌的) + -ado (過去分詞/形容詞)"
+    "educ- (有禮貌的) + -ado (分詞/形)"
   ],
   [
     "pronombre",
@@ -15900,7 +24555,7 @@ window.WORDS = [
     [
       "root-limon"
     ],
-    "limon- (檸檬水) + -ada (過去分詞/形容詞)"
+    "limon- (檸檬水) + -ada (分詞/形)"
   ],
   [
     "uso",
@@ -15973,7 +24628,7 @@ window.WORDS = [
     [
       "pre-ad"
     ],
-    "ac- (朝向/接近) + erc (靠近) + -ar (動詞不定式)"
+    "ac- (朝向/接近) + erc (靠近) + -ar (v.)"
   ],
   [
     "abrirse",
@@ -16017,7 +24672,10 @@ window.WORDS = [
     "buenas noches",
     "phr.",
     "晚安",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "mermelada",
@@ -16026,13 +24684,16 @@ window.WORDS = [
     [
       "root-mermel"
     ],
-    "mermel- (果醬、塞車) + -ada (過去分詞/形容詞)"
+    "mermel- (果醬、塞車) + -ada (分詞/形)"
   ],
   [
     "muchas gracias",
     "phr.",
     "非常感謝",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "preocuparse",
@@ -16069,7 +24730,7 @@ window.WORDS = [
     [
       "pre-con"
     ],
-    "co- (共同/一起) + leccion (收集) + -ar (動詞不定式)"
+    "co- (共同/一起) + leccion (收集) + -ar (v.)"
   ],
   [
     "utilizar",
@@ -16087,7 +24748,7 @@ window.WORDS = [
     [
       "root-spir"
     ],
-    "spir- (呼吸/精神) + -ar (動詞不定式)"
+    "spir- (呼吸/精神) + -ar (v.)"
   ],
   [
     "opinión",
@@ -16125,7 +24786,7 @@ window.WORDS = [
       "pre-con",
       "root-labor"
     ],
-    "co- (共同/一起) + labor- (勞動/工作) + -ar (動詞不定式)"
+    "co- (共同/一起) + labor- (勞動/工作) + -ar (v.)"
   ],
   [
     "sangre",
@@ -16398,7 +25059,10 @@ window.WORDS = [
     "muy bien",
     "phr.",
     "非常好",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "jamón",
@@ -16417,7 +25081,7 @@ window.WORDS = [
     [
       "root-part"
     ],
-    "part- (部分/分開) + -ir (動詞不定式)"
+    "part- (部分/分開) + -ir (v.)"
   ],
   [
     "local",
@@ -16453,7 +25117,7 @@ window.WORDS = [
     [
       "root-choc"
     ],
-    "choc- (撞擊、當機) + -ar (動詞不定式)"
+    "choc- (撞擊、當機) + -ar (v.)"
   ],
   [
     "vago",
@@ -16550,7 +25214,10 @@ window.WORDS = [
     "ir a",
     "v.",
     "去…",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "gas",
@@ -16593,7 +25260,10 @@ window.WORDS = [
     "a la izquierda",
     "v.",
     "向左邊",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "artículo",
@@ -16630,7 +25300,7 @@ window.WORDS = [
       "pre-re",
       "root-serv"
     ],
-    "re- (再次/重複) + serv- (服務/保存) + -ar (動詞不定式)"
+    "re- (再次/重複) + serv- (服務/保存) + -ar (v.)"
   ],
   [
     "dieciocho",
@@ -16696,7 +25366,7 @@ window.WORDS = [
       "root-sist",
       "suf-ante"
     ],
-    "est- (站立/存在) + -ante (主動執行…的/處於…狀態的)"
+    "est- (站立/存在) + -ante (執行者/…狀態)"
   ],
   [
     "encuentro",
@@ -16723,7 +25393,7 @@ window.WORDS = [
     [
       "root-alquil"
     ],
-    "alquil- (租借) + -ar (動詞不定式)"
+    "alquil- (租借) + -ar (v.)"
   ],
   [
     "basta",
@@ -16759,7 +25429,7 @@ window.WORDS = [
     [
       "pre-de"
     ],
-    "de- (否定/去除) + scans (休息) + -ar (動詞不定式)"
+    "de- (否定/去除) + scans (休息) + -ar (v.)"
   ],
   [
     "valle",
@@ -16833,13 +25503,16 @@ window.WORDS = [
       "pre-re",
       "root-sol"
     ],
-    "re- (再次/重複) + sol- (太陽/單獨) + -er (動詞不定式)"
+    "re- (再次/重複) + sol- (太陽/單獨) + -er (v.)"
   ],
   [
     "qué bien",
     "phr.",
     "太好了",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "campus",
@@ -16867,7 +25540,7 @@ window.WORDS = [
     [
       "root-fac"
     ],
-    "fac- (做/製造) + -ar (動詞不定式)"
+    "fac- (做/製造) + -ar (v.)"
   ],
   [
     "despistado",
@@ -16876,7 +25549,7 @@ window.WORDS = [
     [
       "pre-de"
     ],
-    "de- (否定/去除) + spist (健忘的人) + -ado (過去分詞/形容詞)"
+    "de- (否定/去除) + spist (健忘的人) + -ado (分詞/形)"
   ],
   [
     "cabello",
@@ -16895,7 +25568,7 @@ window.WORDS = [
       "root-fac",
       "suf-dad"
     ],
-    "fac- (做/製造) + -tad (抽象性質或狀態)"
+    "fac- (做/製造) + -tad (抽象名詞)"
   ],
   [
     "opción",
@@ -16948,7 +25621,10 @@ window.WORDS = [
     "tener hambre",
     "v.",
     "感到飢餓",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "dónde",
@@ -17055,7 +25731,10 @@ window.WORDS = [
     "tiempo libre",
     "n.",
     "空閒時間",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "objetivo",
@@ -17070,7 +25749,10 @@ window.WORDS = [
     "más o menos",
     "phr.",
     "或多或少、大約",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "izquierdo",
@@ -17088,7 +25770,7 @@ window.WORDS = [
     [
       "pre-ad"
     ],
-    "af- (朝向/接近) + ect (影響) + -ar (動詞不定式)"
+    "af- (朝向/接近) + ect (影響) + -ar (v.)"
   ],
   [
     "aquello",
@@ -17133,7 +25815,7 @@ window.WORDS = [
     [
       "root-sign"
     ],
-    "sign- (記號/標誌) + -ar (動詞不定式)"
+    "sign- (記號/標誌) + -ar (v.)"
   ],
   [
     "ellas",
@@ -17148,7 +25830,10 @@ window.WORDS = [
     "soy de",
     "phr.",
     "我來自…",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "dulce",
@@ -17167,7 +25852,7 @@ window.WORDS = [
       "pre-in",
       "root-form"
     ],
-    "in- (1.否定/不 2.向內) + form- (形狀/形成) + -ar (動詞不定式)"
+    "in- (1.否定/不 2.向內) + form- (形狀/形成) + -ar (v.)"
   ],
   [
     "borrador",
@@ -17185,7 +25870,7 @@ window.WORDS = [
     [
       "root-cag"
     ],
-    "cag- (排便) + -ar (動詞不定式)"
+    "cag- (排便) + -ar (v.)"
   ],
   [
     "siguiente",
@@ -17195,7 +25880,7 @@ window.WORDS = [
       "root-sec",
       "suf-ante"
     ],
-    "sigu- (跟隨/繼續) + -ente (主動執行…的/處於…狀態的)"
+    "sigu- (跟隨/繼續) + -ente (執行者/…狀態)"
   ],
   [
     "niñero",
@@ -17288,7 +25973,7 @@ window.WORDS = [
       "pre-con",
       "root-tract"
     ],
-    "con- (共同/一起) + tra- (拉/拖) + -er (動詞不定式)"
+    "con- (共同/一起) + tra- (拉/拖) + -er (v.)"
   ],
   [
     "depender",
@@ -17298,7 +25983,7 @@ window.WORDS = [
       "pre-de",
       "root-pend"
     ],
-    "de- (否定/去除) + pend- (懸掛/衡量) + -er (動詞不定式)"
+    "de- (否定/去除) + pend- (懸掛/衡量) + -er (v.)"
   ],
   [
     "mecánico",
@@ -17352,7 +26037,7 @@ window.WORDS = [
     [
       "root-cal"
     ],
-    "cal- (熱/溫暖) + -ar (動詞不定式)"
+    "cal- (熱/溫暖) + -ar (v.)"
   ],
   [
     "anaranjado",
@@ -17361,7 +26046,7 @@ window.WORDS = [
     [
       "pre-ana"
     ],
-    "ana- (重新/向後) + ranj (柳橙) + -ado (過去分詞/形容詞)"
+    "ana- (重新/向後) + ranj (柳橙) + -ado (分詞/形)"
   ],
   [
     "vestido",
@@ -17370,7 +26055,7 @@ window.WORDS = [
     [
       "root-vest"
     ],
-    "vest- (穿衣) + -ido (過去分詞/形容詞)"
+    "vest- (穿衣) + -ido (分詞/形)"
   ],
   [
     "oro",
@@ -17388,7 +26073,7 @@ window.WORDS = [
     [
       "root-dec"
     ],
-    "dec- (十/十分之一) + -ir (動詞不定式)"
+    "dec- (十/十分之一) + -ir (v.)"
   ],
   [
     "observar",
@@ -17397,7 +26082,7 @@ window.WORDS = [
     [
       "root-serv"
     ],
-    "serv- (服務/保存) + -ar (動詞不定式)"
+    "serv- (服務/保存) + -ar (v.)"
   ],
   [
     "veinticinco",
@@ -17416,13 +26101,16 @@ window.WORDS = [
       "pre-re",
       "root-press"
     ],
-    "re- (再次/重複) + pres- (按壓/擠壓) + -ar (動詞不定式)"
+    "re- (再次/重複) + pres- (按壓/擠壓) + -ar (v.)"
   ],
   [
     "hace sol",
     "phr.",
     "天氣晴朗",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "extraño",
@@ -17477,7 +26165,7 @@ window.WORDS = [
     [
       "root-port"
     ],
-    "port- (攜帶/運送) + -ar (動詞不定式)"
+    "port- (攜帶/運送) + -ar (v.)"
   ],
   [
     "conductor",
@@ -17561,7 +26249,7 @@ window.WORDS = [
     [
       "root-part"
     ],
-    "part- (部分/分開) + -ar (動詞不定式)"
+    "part- (部分/分開) + -ar (v.)"
   ],
   [
     "original",
@@ -17580,7 +26268,7 @@ window.WORDS = [
       "root-cap",
       "suf-dad"
     ],
-    "cap- (頭/首領) + -dad (抽象性質或狀態)"
+    "cap- (頭/首領) + -dad (抽象名詞)"
   ],
   [
     "vosotras",
@@ -17598,7 +26286,7 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + laj (放鬆的) + -ado (過去分詞/形容詞)"
+    "re- (再次/重複) + laj (放鬆的) + -ado (分詞/形)"
   ],
   [
     "especialmente",
@@ -17617,7 +26305,7 @@ window.WORDS = [
     [
       "root-sal"
     ],
-    "sal- (跳躍/健康) + -ado (過去分詞/形容詞)"
+    "sal- (跳躍/健康) + -ado (分詞/形)"
   ],
   [
     "kilo",
@@ -17653,7 +26341,7 @@ window.WORDS = [
     [
       "root-jud"
     ],
-    "ju- (判斷/審判) + -icio (名詞字尾)"
+    "ju- (判斷/審判) + -icio (n.)"
   ],
   [
     "curioso",
@@ -17737,7 +26425,7 @@ window.WORDS = [
     [
       "root-esqui"
     ],
-    "esqui- (滑雪) + -ar (動詞不定式)"
+    "esqui- (滑雪) + -ar (v.)"
   ],
   [
     "empresario",
@@ -17952,7 +26640,7 @@ window.WORDS = [
     [
       "pre-de"
     ],
-    "de- (否定/去除) + sorganiz (雜亂無章的) + -ado (過去分詞/形容詞)"
+    "de- (否定/去除) + sorganiz (雜亂無章的) + -ado (分詞/形)"
   ],
   [
     "carnet",
@@ -18043,7 +26731,7 @@ window.WORDS = [
     [
       "root-cuid"
     ],
-    "cuid- (照顧、關心) + -ado (過去分詞/形容詞)"
+    "cuid- (照顧、關心) + -ado (分詞/形)"
   ],
   [
     "entrevista",
@@ -18058,7 +26746,10 @@ window.WORDS = [
     "qué pena",
     "phr.",
     "真可惜",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "ventanilla",
@@ -18077,7 +26768,7 @@ window.WORDS = [
       "pre-re",
       "root-vid"
     ],
-    "re- (再次/重複) + vis- (看見/視野) + -ar (動詞不定式)"
+    "re- (再次/重複) + vis- (看見/視野) + -ar (v.)"
   ],
   [
     "contestar",
@@ -18087,7 +26778,7 @@ window.WORDS = [
       "pre-con",
       "root-test"
     ],
-    "con- (共同/一起) + test- (見證/證明) + -ar (動詞不定式)"
+    "con- (共同/一起) + test- (見證/證明) + -ar (v.)"
   ],
   [
     "peso",
@@ -18105,7 +26796,7 @@ window.WORDS = [
     [
       "pre-pre"
     ],
-    "pre- (預先/在…之前) + ocup (擔心的) + -ado (過去分詞/形容詞)"
+    "pre- (預先/在…之前) + ocup (擔心的) + -ado (分詞/形)"
   ],
   [
     "prueba",
@@ -18123,7 +26814,7 @@ window.WORDS = [
     [
       "root-sol"
     ],
-    "sol- (太陽/單獨) + -er (動詞不定式)"
+    "sol- (太陽/單獨) + -er (v.)"
   ],
   [
     "verdura",
@@ -18235,7 +26926,7 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + lacion (相關的) + -ado (過去分詞/形容詞)"
+    "re- (再次/重複) + lacion (相關的) + -ado (分詞/形)"
   ],
   [
     "sino",
@@ -18280,7 +26971,7 @@ window.WORDS = [
     [
       "root-sed"
     ],
-    "sent- (坐/安撫) + -ido (過去分詞/形容詞)"
+    "sent- (坐/安撫) + -ido (分詞/形)"
   ],
   [
     "igual",
@@ -18317,7 +27008,7 @@ window.WORDS = [
     [
       "suf-dad"
     ],
-    "un- (單位、單元) + -dad (抽象性質或狀態)"
+    "un- (單位、單元) + -dad (抽象名詞)"
   ],
   [
     "objeto",
@@ -18355,7 +27046,7 @@ window.WORDS = [
       "root-son",
       "suf-dad"
     ],
-    "per- (貫穿/通過) + son- (聲音/響聲) + -dad (抽象性質或狀態)"
+    "per- (貫穿/通過) + son- (聲音/響聲) + -dad (抽象名詞)"
   ],
   [
     "facilitar",
@@ -18364,7 +27055,7 @@ window.WORDS = [
     [
       "root-fac"
     ],
-    "fac- (做/製造) + -ar (動詞不定式)"
+    "fac- (做/製造) + -ar (v.)"
   ],
   [
     "salario",
@@ -18384,7 +27075,7 @@ window.WORDS = [
       "pre-re",
       "root-pon"
     ],
-    "re- (再次/重複) + pon- (放置/位置) + -er (動詞不定式)"
+    "re- (再次/重複) + pon- (放置/位置) + -er (v.)"
   ],
   [
     "estúpido",
@@ -18393,7 +27084,7 @@ window.WORDS = [
     [
       "root-sist"
     ],
-    "est- (站立/存在) + -ido (過去分詞/形容詞)"
+    "est- (站立/存在) + -ido (分詞/形)"
   ],
   [
     "masaje",
@@ -18485,7 +27176,7 @@ window.WORDS = [
     [
       "root-cal"
     ],
-    "cal- (熱/溫暖) + -ar (動詞不定式)"
+    "cal- (熱/溫暖) + -ar (v.)"
   ],
   [
     "roncar",
@@ -18494,7 +27185,7 @@ window.WORDS = [
     [
       "root-ronc"
     ],
-    "ronc- (打呼) + -ar (動詞不定式)"
+    "ronc- (打呼) + -ar (v.)"
   ],
   [
     "limón",
@@ -18540,7 +27231,7 @@ window.WORDS = [
     [
       "root-pend"
     ],
-    "pens- (懸掛/衡量) + -ado (過去分詞/形容詞)"
+    "pens- (懸掛/衡量) + -ado (分詞/形)"
   ],
   [
     "sobrina",
@@ -18558,7 +27249,7 @@ window.WORDS = [
     [
       "root-ampli"
     ],
-    "ampli- (擴展) + -ar (動詞不定式)"
+    "ampli- (擴展) + -ar (v.)"
   ],
   [
     "propina",
@@ -18639,7 +27330,7 @@ window.WORDS = [
     [
       "pre-de"
     ],
-    "de- (否定/去除) + sconect (斷開連接) + -ar (動詞不定式)"
+    "de- (否定/去除) + sconect (斷開連接) + -ar (v.)"
   ],
   [
     "estado",
@@ -18648,7 +27339,7 @@ window.WORDS = [
     [
       "root-sist"
     ],
-    "est- (站立/存在) + -ado (過去分詞/形容詞)"
+    "est- (站立/存在) + -ado (分詞/形)"
   ],
   [
     "adulto",
@@ -18740,7 +27431,7 @@ window.WORDS = [
       "pre-re",
       "root-duc"
     ],
-    "re- (再次/重複) + duc- (引導/帶領) + -ir (動詞不定式)"
+    "re- (再次/重複) + duc- (引導/帶領) + -ir (v.)"
   ],
   [
     "muchacho",
@@ -18807,7 +27498,7 @@ window.WORDS = [
       "root-liber",
       "suf-dad"
     ],
-    "liber- (自由/釋放) + -tad (抽象性質或狀態)"
+    "liber- (自由/釋放) + -tad (抽象名詞)"
   ],
   [
     "santo",
@@ -18844,7 +27535,7 @@ window.WORDS = [
       "pre-per",
       "root-sec"
     ],
-    "per- (貫穿/通過) + seg- (跟隨/繼續) + -ir (動詞不定式)"
+    "per- (貫穿/通過) + seg- (跟隨/繼續) + -ir (v.)"
   ],
   [
     "jugar",
@@ -18853,7 +27544,7 @@ window.WORDS = [
     [
       "root-joc"
     ],
-    "jug- (遊戲/玩笑) + -ar (動詞不定式)"
+    "jug- (遊戲/玩笑) + -ar (v.)"
   ],
   [
     "además",
@@ -18865,25 +27556,22 @@ window.WORDS = [
     "además- (此外、除了)"
   ],
   [
-    "enorme",
-    "adj./n.",
-    "巨大的",
-    [
-      "root-norm"
-    ],
-    "enorm- (規範/標準) + -e"
-  ],
-  [
     "un poco",
     "n.",
     "一點點",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "a pie",
     "adv./phr.",
     "步行",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "mexicano",
@@ -18899,7 +27587,10 @@ window.WORDS = [
     "tal vez",
     "phr.",
     "也許、可能",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "vista",
@@ -18917,7 +27608,7 @@ window.WORDS = [
     [
       "root-ven"
     ],
-    "ven- (來到/發生) + -er (動詞不定式)"
+    "ven- (來到/發生) + -er (v.)"
   ],
   [
     "proteger",
@@ -18926,7 +27617,7 @@ window.WORDS = [
     [
       "root-proteg"
     ],
-    "proteg- (保護) + -er (動詞不定式)"
+    "proteg- (保護) + -er (v.)"
   ],
   [
     "arreglar",
@@ -18935,7 +27626,7 @@ window.WORDS = [
     [
       "root-arregl"
     ],
-    "arregl- (修理/整理) + -ar (動詞不定式)"
+    "arregl- (修理/整理) + -ar (v.)"
   ],
   [
     "concurso",
@@ -18955,7 +27646,7 @@ window.WORDS = [
       "pre-re",
       "root-cord"
     ],
-    "re- (再次/重複) + cord- (心臟/心靈) + -ar (動詞不定式)"
+    "re- (再次/重複) + cord- (心臟/心靈) + -ar (v.)"
   ],
   [
     "imposible",
@@ -18975,7 +27666,7 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + sult (結果是) + -ar (動詞不定式)"
+    "re- (再次/重複) + sult (結果是) + -ar (v.)"
   ],
   [
     "meta",
@@ -18993,7 +27684,7 @@ window.WORDS = [
     [
       "root-mar"
     ],
-    "mar- (海洋/海上) + -ado (過去分詞/形容詞)"
+    "mar- (海洋/海上) + -ado (分詞/形)"
   ],
   [
     "ajedrez",
@@ -19057,7 +27748,7 @@ window.WORDS = [
       "pre-ex",
       "root-tract"
     ],
-    "ex- (向外/離開) + tra- (拉/拖) + -ar (動詞不定式)"
+    "ex- (向外/離開) + tra- (拉/拖) + -ar (v.)"
   ],
   [
     "valiente",
@@ -19067,7 +27758,7 @@ window.WORDS = [
       "root-val",
       "suf-ante"
     ],
-    "val- (價值/強壯) + -ente (主動執行…的/處於…狀態的)"
+    "val- (價值/強壯) + -ente (執行者/…狀態)"
   ],
   [
     "tercero",
@@ -19094,7 +27785,7 @@ window.WORDS = [
     [
       "root-quiet"
     ],
-    "qued- (安靜/平靜) + -ar (動詞不定式)"
+    "qued- (安靜/平靜) + -ar (v.)"
   ],
   [
     "vaya",
@@ -19113,7 +27804,7 @@ window.WORDS = [
       "root-ger",
       "suf-ante"
     ],
-    "ger- (管理/姿勢) + -ente (主動執行…的/處於…狀態的)"
+    "ger- (管理/姿勢) + -ente (執行者/…狀態)"
   ],
   [
     "molestar",
@@ -19122,7 +27813,7 @@ window.WORDS = [
     [
       "root-mol"
     ],
-    "mol- (研磨/質量) + -ar (動詞不定式)"
+    "mol- (研磨/質量) + -ar (v.)"
   ],
   [
     "acabar",
@@ -19131,7 +27822,7 @@ window.WORDS = [
     [
       "root-acab"
     ],
-    "acab- (完成/結束) + -ar (動詞不定式)"
+    "acab- (完成/結束) + -ar (v.)"
   ],
   [
     "solamente",
@@ -19141,7 +27832,7 @@ window.WORDS = [
       "pre-sub",
       "suf-ante"
     ],
-    "so- (在…之下/次級) + lam (只有) + -ente (主動執行…的/處於…狀態的)"
+    "so- (在…之下/次級) + lam (只有) + -ente (執行者/…狀態)"
   ],
   [
     "fascinar",
@@ -19150,7 +27841,7 @@ window.WORDS = [
     [
       "root-fascin"
     ],
-    "fascin- (使著迷) + -ar (動詞不定式)"
+    "fascin- (使著迷) + -ar (v.)"
   ],
   [
     "batido",
@@ -19159,7 +27850,7 @@ window.WORDS = [
     [
       "root-bat"
     ],
-    "bat- (打發的) + -ido (過去分詞/形容詞)"
+    "bat- (打發的) + -ido (分詞/形)"
   ],
   [
     "gimnasio",
@@ -19178,7 +27869,7 @@ window.WORDS = [
     [
       "root-bat"
     ],
-    "bat- (奶昔) + -ido (過去分詞/形容詞)"
+    "bat- (奶昔) + -ido (分詞/形)"
   ],
   [
     "vacío",
@@ -19226,7 +27917,7 @@ window.WORDS = [
     [
       "root-apell"
     ],
-    "apell- (姓氏) + -ido (過去分詞/形容詞)"
+    "apell- (姓氏) + -ido (分詞/形)"
   ],
   [
     "suelo",
@@ -19244,7 +27935,7 @@ window.WORDS = [
     [
       "root-col"
     ],
-    "col- (過濾/耕種) + -ar (動詞不定式)"
+    "col- (過濾/耕種) + -ar (v.)"
   ],
   [
     "vuelta",
@@ -19297,7 +27988,10 @@ window.WORDS = [
     "está bien",
     "phr.",
     "好的、沒問題",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "guardar",
@@ -19306,7 +28000,7 @@ window.WORDS = [
     [
       "root-guard"
     ],
-    "guard- (守護/看管) + -ar (動詞不定式)"
+    "guard- (守護/看管) + -ar (v.)"
   ],
   [
     "mundial",
@@ -19362,7 +28056,7 @@ window.WORDS = [
       "pre-con",
       "root-fund"
     ],
-    "con- (共同/一起) + fund- (基礎/建立) + -ir (動詞不定式)"
+    "con- (共同/一起) + fund- (基礎/建立) + -ir (v.)"
   ],
   [
     "ópera",
@@ -19396,7 +28090,10 @@ window.WORDS = [
     "por la mañana",
     "adv./phr.",
     "在早上",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "duda",
@@ -19415,7 +28112,7 @@ window.WORDS = [
       "root-mit",
       "suf-dad"
     ],
-    "mi- (送出/發射) + -tad (抽象性質或狀態)"
+    "mi- (送出/發射) + -tad (抽象名詞)"
   ],
   [
     "pájaro",
@@ -19452,7 +28149,7 @@ window.WORDS = [
     [
       "root-separ"
     ],
-    "separ- (分開的) + -ado (過去分詞/形容詞)"
+    "separ- (分開的) + -ado (分詞/形)"
   ],
   [
     "reglar",
@@ -19461,7 +28158,7 @@ window.WORDS = [
     [
       "root-reg"
     ],
-    "reg- (規則/筆直) + -ar (動詞不定式)"
+    "reg- (規則/筆直) + -ar (v.)"
   ],
   [
     "fundar",
@@ -19470,7 +28167,7 @@ window.WORDS = [
     [
       "root-fund"
     ],
-    "fund- (基礎/建立) + -ar (動詞不定式)"
+    "fund- (基礎/建立) + -ar (v.)"
   ],
   [
     "enamorarse",
@@ -19497,13 +28194,16 @@ window.WORDS = [
     [
       "root-cumpl"
     ],
-    "cumpl- (達成、實現) + -ir (動詞不定式)"
+    "cumpl- (達成、實現) + -ir (v.)"
   ],
   [
     "y media",
     "phr.",
     "三十",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "convivir",
@@ -19550,7 +28250,7 @@ window.WORDS = [
     [
       "pre-sub"
     ],
-    "sub- (在…之下/次級) + ray (畫底線) + -ar (動詞不定式)"
+    "sub- (在…之下/次級) + ray (畫底線) + -ar (v.)"
   ],
   [
     "cierto",
@@ -19569,16 +28269,6 @@ window.WORDS = [
       "root-jarabe"
     ],
     "jarab- (糖漿) + -e"
-  ],
-  [
-    "cartero",
-    "n.",
-    "郵差",
-    [
-      "root-cart",
-      "suf-ario"
-    ],
-    "cart- (紙張/卡片) + -ero (相關人員/場所或集合)"
   ],
   [
     "deseo",
@@ -19606,7 +28296,7 @@ window.WORDS = [
       "pre-en",
       "root-cant"
     ],
-    "en- (在…裡面/使成為…狀態) + cant- (歌唱/歌曲) + -ado (過去分詞/形容詞)"
+    "en- (在…裡面/使成為…狀態) + cant- (歌唱/歌曲) + -ado (分詞/形)"
   ],
   [
     "escaparse",
@@ -19633,7 +28323,7 @@ window.WORDS = [
     [
       "root-apoy"
     ],
-    "apoy- (支持、支援) + -ar (動詞不定式)"
+    "apoy- (支持、支援) + -ar (v.)"
   ],
   [
     "contrato",
@@ -19670,7 +28360,7 @@ window.WORDS = [
     [
       "root-nav"
     ],
-    "nav- (船隻/航行) + -ar (動詞不定式)"
+    "nav- (船隻/航行) + -ar (v.)"
   ],
   [
     "estirar",
@@ -19679,7 +28369,7 @@ window.WORDS = [
     [
       "root-sist"
     ],
-    "est- (站立/存在) + -ar (動詞不定式)"
+    "est- (站立/存在) + -ar (v.)"
   ],
   [
     "escapar",
@@ -19688,7 +28378,7 @@ window.WORDS = [
     [
       "root-escap"
     ],
-    "escap- (逃跑、逃脫) + -ar (動詞不定式)"
+    "escap- (逃跑、逃脫) + -ar (v.)"
   ],
   [
     "champú",
@@ -19715,7 +28405,7 @@ window.WORDS = [
     [
       "root-busc"
     ],
-    "busc- (尋找) + -ar (動詞不定式)"
+    "busc- (尋找) + -ar (v.)"
   ],
   [
     "ganador",
@@ -19734,7 +28424,7 @@ window.WORDS = [
     [
       "root-tom"
     ],
-    "tom- (拿、取、帶) + -ar (動詞不定式)"
+    "tom- (拿、取、帶) + -ar (v.)"
   ],
   [
     "querer",
@@ -19743,7 +28433,7 @@ window.WORDS = [
     [
       "root-quer"
     ],
-    "quer- (尋求/詢問) + -er (動詞不定式)"
+    "quer- (尋求/詢問) + -er (v.)"
   ],
   [
     "quejarse",
@@ -19758,7 +28448,10 @@ window.WORDS = [
     "te quiero",
     "phr.",
     "我愛你",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "tocar",
@@ -19767,7 +28460,7 @@ window.WORDS = [
     [
       "root-tact"
     ],
-    "toc- (觸碰/接觸) + -ar (動詞不定式)"
+    "toc- (觸碰/接觸) + -ar (v.)"
   ],
   [
     "creer",
@@ -19776,7 +28469,7 @@ window.WORDS = [
     [
       "root-cred"
     ],
-    "cre- (相信/信任) + -er (動詞不定式)"
+    "cre- (相信/信任) + -er (v.)"
   ],
   [
     "ruta",
@@ -19818,7 +28511,10 @@ window.WORDS = [
     "gafas de sol",
     "n.",
     "太陽眼鏡",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "escalera",
@@ -19873,7 +28569,7 @@ window.WORDS = [
       "pre-en",
       "root-cant"
     ],
-    "en- (在…裡面/使成為…狀態) + cant- (歌唱/歌曲) + -ar (動詞不定式)"
+    "en- (在…裡面/使成為…狀態) + cant- (歌唱/歌曲) + -ar (v.)"
   ],
   [
     "setenta",
@@ -19892,7 +28588,7 @@ window.WORDS = [
       "pre-sub",
       "root-prehend"
     ],
-    "so- (在…之下/次級) + prend- (抓住/理解) + -ido (過去分詞/形容詞)"
+    "so- (在…之下/次級) + prend- (抓住/理解) + -ido (分詞/形)"
   ],
   [
     "junio",
@@ -19911,7 +28607,7 @@ window.WORDS = [
     [
       "root-arregl"
     ],
-    "arregl- (修理/整理) + -ar (動詞不定式)"
+    "arregl- (修理/整理) + -ar (v.)"
   ],
   [
     "caluroso",
@@ -19985,7 +28681,7 @@ window.WORDS = [
     [
       "root-sol"
     ],
-    "sol- (太陽/單獨) + -ar (動詞不定式)"
+    "sol- (太陽/單獨) + -ar (v.)"
   ],
   [
     "mandarina",
@@ -20012,7 +28708,7 @@ window.WORDS = [
     [
       "pre-pre"
     ],
-    "pre- (預先/在…之前) + sion (施壓) + -ar (動詞不定式)"
+    "pre- (預先/在…之前) + sion (施壓) + -ar (v.)"
   ],
   [
     "mojar",
@@ -20021,7 +28717,7 @@ window.WORDS = [
     [
       "root-moj"
     ],
-    "moj- (淋濕) + -ar (動詞不定式)"
+    "moj- (淋濕) + -ar (v.)"
   ],
   [
     "garantizar",
@@ -20086,7 +28782,7 @@ window.WORDS = [
       "pre-con",
       "root-prehend"
     ],
-    "com- (共同/一起) + prend- (抓住/理解) + -er (動詞不定式)"
+    "com- (共同/一起) + prend- (抓住/理解) + -er (v.)"
   ],
   [
     "teatro",
@@ -20123,13 +28819,16 @@ window.WORDS = [
     [
       "root-frig"
     ],
-    "frit- (寒冷/涼爽) + -ar (動詞不定式)"
+    "frit- (寒冷/涼爽) + -ar (v.)"
   ],
   [
     "y tú",
     "phr.",
     "那你呢",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "poeta",
@@ -20222,7 +28921,7 @@ window.WORDS = [
     [
       "root-prob"
     ],
-    "prob- (測試/證明) + -ar (動詞不定式)"
+    "prob- (測試/證明) + -ar (v.)"
   ],
   [
     "hombre",
@@ -20259,7 +28958,7 @@ window.WORDS = [
       "pre-ex",
       "root-plic"
     ],
-    "ex- (向外/離開) + plic- (摺疊/複雜) + -ar (動詞不定式)"
+    "ex- (向外/離開) + plic- (摺疊/複雜) + -ar (v.)"
   ],
   [
     "pescado",
@@ -20268,7 +28967,7 @@ window.WORDS = [
     [
       "root-pesc"
     ],
-    "pesc- (魚) + -ado (過去分詞/形容詞)"
+    "pesc- (魚) + -ado (分詞/形)"
   ],
   [
     "chef",
@@ -20287,7 +28986,7 @@ window.WORDS = [
       "pre-re",
       "root-vid"
     ],
-    "re- (再次/重複) + vis- (看見/視野) + -ar (動詞不定式)"
+    "re- (再次/重複) + vis- (看見/視野) + -ar (v.)"
   ],
   [
     "chocolate",
@@ -20315,7 +29014,7 @@ window.WORDS = [
       "pre-re",
       "root-cogn"
     ],
-    "re- (再次/重複) + conoc- (認識/知道) + -er (動詞不定式)"
+    "re- (再次/重複) + conoc- (認識/知道) + -er (v.)"
   ],
   [
     "plana",
@@ -20351,7 +29050,7 @@ window.WORDS = [
     [
       "root-mar"
     ],
-    "mar- (海洋/海上) + -ido (過去分詞/形容詞)"
+    "mar- (海洋/海上) + -ido (分詞/形)"
   ],
   [
     "divorciarse",
@@ -20369,7 +29068,7 @@ window.WORDS = [
     [
       "root-son"
     ],
-    "son- (聲音/響聲) + -ido (過去分詞/形容詞)"
+    "son- (聲音/響聲) + -ido (分詞/形)"
   ],
   [
     "arena",
@@ -20396,7 +29095,7 @@ window.WORDS = [
     [
       "pre-de"
     ],
-    "de- (否定/去除) + sayun (吃早餐) + -ar (動詞不定式)"
+    "de- (否定/去除) + sayun (吃早餐) + -ar (v.)"
   ],
   [
     "aire",
@@ -20432,7 +29131,7 @@ window.WORDS = [
     [
       "root-mont"
     ],
-    "mont- (山峰/攀登) + -ar (動詞不定式)"
+    "mont- (山峰/攀登) + -ar (v.)"
   ],
   [
     "verificar",
@@ -20441,7 +29140,7 @@ window.WORDS = [
     [
       "root-ver"
     ],
-    "ver- (真實/正確) + -ar (動詞不定式)"
+    "ver- (真實/正確) + -ar (v.)"
   ],
   [
     "presentar",
@@ -20451,7 +29150,7 @@ window.WORDS = [
       "pre-pre",
       "root-sed"
     ],
-    "pre- (預先/在…之前) + sent- (坐/安撫) + -ar (動詞不定式)"
+    "pre- (預先/在…之前) + sent- (坐/安撫) + -ar (v.)"
   ],
   [
     "dentro",
@@ -20478,7 +29177,7 @@ window.WORDS = [
     [
       "root-reg"
     ],
-    "reg- (規則/筆直) + -ar (動詞不定式)"
+    "reg- (規則/筆直) + -ar (v.)"
   ],
   [
     "presentarse",
@@ -20506,7 +29205,7 @@ window.WORDS = [
     [
       "root-col"
     ],
-    "col- (過濾/耕種) + -ar (動詞不定式)"
+    "col- (過濾/耕種) + -ar (v.)"
   ],
   [
     "paraguas",
@@ -20521,7 +29220,10 @@ window.WORDS = [
     "yo también",
     "phr.",
     "我也是",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "excelente",
@@ -20532,7 +29234,7 @@ window.WORDS = [
       "root-cel",
       "suf-ante"
     ],
-    "ex- (向外/離開) + cel- (天空/速度) + -ente (主動執行…的/處於…狀態的)"
+    "ex- (向外/離開) + cel- (天空/速度) + -ente (執行者/…狀態)"
   ],
   [
     "mentiroso",
@@ -20572,7 +29274,7 @@ window.WORDS = [
     [
       "root-alz"
     ],
-    "alz- (舉起、電梯) + -ar (動詞不定式)"
+    "alz- (舉起、電梯) + -ar (v.)"
   ],
   [
     "expulsar",
@@ -20582,7 +29284,7 @@ window.WORDS = [
       "pre-ex",
       "root-pel"
     ],
-    "ex- (向外/離開) + puls- (推動/驅動) + -ar (動詞不定式)"
+    "ex- (向外/離開) + puls- (推動/驅動) + -ar (v.)"
   ],
   [
     "leyenda",
@@ -20627,7 +29329,7 @@ window.WORDS = [
     [
       "root-med"
     ],
-    "medi- (中間/平均) + -ir (動詞不定式)"
+    "medi- (中間/平均) + -ir (v.)"
   ],
   [
     "girar",
@@ -20636,7 +29338,7 @@ window.WORDS = [
     [
       "root-gir"
     ],
-    "gir- (旋轉/轉動) + -ar (動詞不定式)"
+    "gir- (旋轉/轉動) + -ar (v.)"
   ],
   [
     "dirección",
@@ -20654,7 +29356,7 @@ window.WORDS = [
     [
       "root-sign"
     ],
-    "sign- (記號/標誌) + -ado (過去分詞/形容詞)"
+    "sign- (記號/標誌) + -ado (分詞/形)"
   ],
   [
     "fondo",
@@ -20709,7 +29411,10 @@ window.WORDS = [
     "feliz cumpleaños",
     "phr.",
     "生日快樂",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "juez",
@@ -20742,7 +29447,10 @@ window.WORDS = [
     "detrás de",
     "phr.",
     "在後面",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "francés",
@@ -20761,7 +29469,7 @@ window.WORDS = [
     [
       "root-as"
     ],
-    "as- (烘烤) + -ar (動詞不定式)"
+    "as- (烘烤) + -ar (v.)"
   ],
   [
     "nieto",
@@ -20789,7 +29497,7 @@ window.WORDS = [
     [
       "root-mand"
     ],
-    "mand- (命令/委託) + -ar (動詞不定式)"
+    "mand- (命令/委託) + -ar (v.)"
   ],
   [
     "pensar",
@@ -20798,7 +29506,7 @@ window.WORDS = [
     [
       "root-pend"
     ],
-    "pens- (懸掛/衡量) + -ar (動詞不定式)"
+    "pens- (懸掛/衡量) + -ar (v.)"
   ],
   [
     "sentar",
@@ -20807,7 +29515,7 @@ window.WORDS = [
     [
       "root-sed"
     ],
-    "sent- (坐/安撫) + -ar (動詞不定式)"
+    "sent- (坐/安撫) + -ar (v.)"
   ],
   [
     "estampilla",
@@ -20832,7 +29540,10 @@ window.WORDS = [
     "dejar de",
     "v.",
     "停止、車站",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "parecerse",
@@ -20904,13 +29615,16 @@ window.WORDS = [
     [
       "root-asust"
     ],
-    "asust- (害怕/驚嚇) + -ado (過去分詞/形容詞)"
+    "asust- (害怕/驚嚇) + -ado (分詞/形)"
   ],
   [
     "todos los días",
     "phr.",
     "每天",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "póster",
@@ -20928,7 +29642,7 @@ window.WORDS = [
     [
       "root-plant"
     ],
-    "plant- (植物/種植) + -ar (動詞不定式)"
+    "plant- (植物/種植) + -ar (v.)"
   ],
   [
     "casualidad",
@@ -20938,7 +29652,7 @@ window.WORDS = [
       "root-cad",
       "suf-dad"
     ],
-    "cas- (落下/發生) + -dad (抽象性質或狀態)"
+    "cas- (落下/發生) + -dad (抽象名詞)"
   ],
   [
     "portero",
@@ -20957,7 +29671,7 @@ window.WORDS = [
     [
       "root-matricul"
     ],
-    "matricul- (註冊、登記) + -ar (動詞不定式)"
+    "matricul- (註冊、登記) + -ar (v.)"
   ],
   [
     "guardería",
@@ -20985,7 +29699,7 @@ window.WORDS = [
     [
       "root-as"
     ],
-    "as- (燒烤的) + -ado (過去分詞/形容詞)"
+    "as- (燒烤的) + -ado (分詞/形)"
   ],
   [
     "sonar",
@@ -20994,7 +29708,7 @@ window.WORDS = [
     [
       "root-son"
     ],
-    "son- (聲音/響聲) + -ar (動詞不定式)"
+    "son- (聲音/響聲) + -ar (v.)"
   ],
   [
     "broma",
@@ -21013,7 +29727,7 @@ window.WORDS = [
       "pre-trans",
       "root-nox"
     ],
-    "tras- (穿過/橫越) + noch- (夜晚/傷害) + -ar (動詞不定式)"
+    "tras- (穿過/橫越) + noch- (夜晚/傷害) + -ar (v.)"
   ],
   [
     "allá",
@@ -21132,7 +29846,7 @@ window.WORDS = [
     [
       "root-plan"
     ],
-    "plan- (平面/計畫) + -ar (動詞不定式)"
+    "plan- (平面/計畫) + -ar (v.)"
   ],
   [
     "cicatriz",
@@ -21196,7 +29910,7 @@ window.WORDS = [
     [
       "root-almacen"
     ],
-    "almacen- (商店、儲存) + -ar (動詞不定式)"
+    "almacen- (商店、儲存) + -ar (v.)"
   ],
   [
     "mineral",
@@ -21258,7 +29972,10 @@ window.WORDS = [
     "a tiempo",
     "adv./phr.",
     "準時",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "buzón",
@@ -21277,7 +29994,7 @@ window.WORDS = [
     [
       "root-sed"
     ],
-    "sent- (坐/安撫) + -ado (過去分詞/形容詞)"
+    "sent- (坐/安撫) + -ado (分詞/形)"
   ],
   [
     "construir",
@@ -21287,7 +30004,7 @@ window.WORDS = [
       "pre-con",
       "root-struct"
     ],
-    "con- (共同/一起) + stru- (建造/結構) + -ir (動詞不定式)"
+    "con- (共同/一起) + stru- (建造/結構) + -ir (v.)"
   ],
   [
     "encender",
@@ -21297,7 +30014,7 @@ window.WORDS = [
       "pre-en",
       "root-cand"
     ],
-    "en- (在…裡面/使成為…狀態) + cend- (發光/潔白) + -er (動詞不定式)"
+    "en- (在…裡面/使成為…狀態) + cend- (發光/潔白) + -er (v.)"
   ],
   [
     "deletrear",
@@ -21307,7 +30024,7 @@ window.WORDS = [
       "pre-de",
       "root-liter"
     ],
-    "de- (否定/去除) + letr- (文字/文學) + -ar (動詞不定式)"
+    "de- (否定/去除) + letr- (文字/文學) + -ar (v.)"
   ],
   [
     "mientras",
@@ -21381,7 +30098,7 @@ window.WORDS = [
     [
       "root-vol"
     ],
-    "vol- (飛翔/翻轉) + -ar (動詞不定式)"
+    "vol- (飛翔/翻轉) + -ar (v.)"
   ],
   [
     "frito",
@@ -21426,7 +30143,7 @@ window.WORDS = [
     [
       "root-pass"
     ],
-    "pat- (情感/受苦) + -ar (動詞不定式)"
+    "pat- (情感/受苦) + -ar (v.)"
   ],
   [
     "población",
@@ -21489,7 +30206,7 @@ window.WORDS = [
     [
       "root-as"
     ],
-    "as- (燒烤) + -ar (動詞不定式)"
+    "as- (燒烤) + -ar (v.)"
   ],
   [
     "sacar",
@@ -21498,7 +30215,7 @@ window.WORDS = [
     [
       "root-sac"
     ],
-    "sac- (拿出) + -ar (動詞不定式)"
+    "sac- (拿出) + -ar (v.)"
   ],
   [
     "moneda",
@@ -21525,7 +30242,7 @@ window.WORDS = [
     [
       "pre-de"
     ],
-    "de- (否定/去除) + speg (脫下) + -ar (動詞不定式)"
+    "de- (否定/去除) + speg (脫下) + -ar (v.)"
   ],
   [
     "vendedor",
@@ -21570,7 +30287,10 @@ window.WORDS = [
     "hacer ejercicio",
     "v.",
     "運動",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "enlace",
@@ -21615,7 +30335,7 @@ window.WORDS = [
     [
       "root-ped"
     ],
-    "ped- (腳/足部) + -ir (動詞不定式)"
+    "ped- (腳/足部) + -ir (v.)"
   ],
   [
     "poder",
@@ -21624,7 +30344,7 @@ window.WORDS = [
     [
       "root-pot"
     ],
-    "pod- (能力/權力) + -er (動詞不定式)"
+    "pod- (能力/權力) + -er (v.)"
   ],
   [
     "bicicleta",
@@ -21661,7 +30381,7 @@ window.WORDS = [
     [
       "pre-ab"
     ],
-    "ab- (分離/脫離) + urr (無聊的) + -ido (過去分詞/形容詞)"
+    "ab- (分離/脫離) + urr (無聊的) + -ido (分詞/形)"
   ],
   [
     "tranquilo",
@@ -21689,7 +30409,7 @@ window.WORDS = [
       "pre-con",
       "root-pet"
     ],
-    "com- (共同/一起) + pet- (請求/尋求) + -ir (動詞不定式)"
+    "com- (共同/一起) + pet- (請求/尋求) + -ir (v.)"
   ],
   [
     "venir",
@@ -21698,7 +30418,7 @@ window.WORDS = [
     [
       "root-ven"
     ],
-    "ven- (來到/發生) + -ir (動詞不定式)"
+    "ven- (來到/發生) + -ir (v.)"
   ],
   [
     "contar",
@@ -21707,7 +30427,7 @@ window.WORDS = [
     [
       "root-cont"
     ],
-    "cont- (講述/計算) + -ar (動詞不定式)"
+    "cont- (講述/計算) + -ar (v.)"
   ],
   [
     "sobre",
@@ -21725,7 +30445,7 @@ window.WORDS = [
     [
       "root-dol"
     ],
-    "dol- (疼痛/悲傷) + -er (動詞不定式)"
+    "dol- (疼痛/悲傷) + -er (v.)"
   ],
   [
     "enseñar",
@@ -21735,7 +30455,7 @@ window.WORDS = [
       "pre-en",
       "root-sen"
     ],
-    "en- (在…裡面/使成為…狀態) + señ- (年老/資深) + -ar (動詞不定式)"
+    "en- (在…裡面/使成為…狀態) + señ- (年老/資深) + -ar (v.)"
   ],
   [
     "compañía",
@@ -21762,7 +30482,7 @@ window.WORDS = [
     [
       "pre-ad"
     ],
-    "ad- (朝向/接近) + ecu (適應) + -ar (動詞不定式)"
+    "ad- (朝向/接近) + ecu (適應) + -ar (v.)"
   ],
   [
     "convertir",
@@ -21772,7 +30492,7 @@ window.WORDS = [
       "pre-con",
       "root-vert"
     ],
-    "con- (共同/一起) + vert- (轉向/改變) + -ir (動詞不定式)"
+    "con- (共同/一起) + vert- (轉向/改變) + -ir (v.)"
   ],
   [
     "entrenamiento",
@@ -21791,7 +30511,7 @@ window.WORDS = [
     [
       "root-mord"
     ],
-    "mord- (咬/叮咬) + -er (動詞不定式)"
+    "mord- (咬/叮咬) + -er (v.)"
   ],
   [
     "natación",
@@ -21816,7 +30536,10 @@ window.WORDS = [
     "por la tarde",
     "adv./phr.",
     "在下午",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "reír",
@@ -21853,7 +30576,7 @@ window.WORDS = [
     [
       "pre-de"
     ],
-    "de- (否定/去除) + cor (裝飾) + -ar (動詞不定式)"
+    "de- (否定/去除) + cor (裝飾) + -ar (v.)"
   ],
   [
     "mascarilla",
@@ -21902,7 +30625,7 @@ window.WORDS = [
       "root-pend",
       "suf-ante"
     ],
-    "de- (否定/去除) + pend- (懸掛/衡量) + -ente (主動執行…的/處於…狀態的)"
+    "de- (否定/去除) + pend- (懸掛/衡量) + -ente (執行者/…狀態)"
   ],
   [
     "alrededor",
@@ -21917,7 +30640,10 @@ window.WORDS = [
     "de acuerdo",
     "adv./phr.",
     "好的",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "harina",
@@ -21946,7 +30672,7 @@ window.WORDS = [
       "pre-dia",
       "root-log"
     ],
-    "dia- (穿過/徹底) + log- (言詞/邏輯) + -ar (動詞不定式)"
+    "dia- (穿過/徹底) + log- (言詞/邏輯) + -ar (v.)"
   ],
   [
     "tratar",
@@ -21955,7 +30681,7 @@ window.WORDS = [
     [
       "root-tract"
     ],
-    "tra- (拉/拖) + -ar (動詞不定式)"
+    "tra- (拉/拖) + -ar (v.)"
   ],
   [
     "refresco",
@@ -21974,7 +30700,7 @@ window.WORDS = [
     [
       "root-grab"
     ],
-    "grab- (錄製/雕刻) + -ar (動詞不定式)"
+    "grab- (錄製/雕刻) + -ar (v.)"
   ],
   [
     "estrecho",
@@ -21992,7 +30718,7 @@ window.WORDS = [
     [
       "root-quer"
     ],
-    "cualqui- (尋求/詢問) + -er (動詞不定式)"
+    "cualqui- (尋求/詢問) + -er (v.)"
   ],
   [
     "necesario",
@@ -22039,7 +30765,7 @@ window.WORDS = [
       "pre-re",
       "root-ten"
     ],
-    "re- (再次/重複) + ten- (持有/保持) + -er (動詞不定式)"
+    "re- (再次/重複) + ten- (持有/保持) + -er (v.)"
   ],
   [
     "veintiséis",
@@ -22067,7 +30793,7 @@ window.WORDS = [
     [
       "root-neg"
     ],
-    "neg- (否認/拒絕) + -ar (動詞不定式)"
+    "neg- (否認/拒絕) + -ar (v.)"
   ],
   [
     "tabaco",
@@ -22086,7 +30812,7 @@ window.WORDS = [
       "pre-post",
       "suf-dad"
     ],
-    "pos- (在…之後/延後) + ibili (可能性) + -dad (抽象性質或狀態)"
+    "pos- (在…之後/延後) + ibili (可能性) + -dad (抽象名詞)"
   ],
   [
     "seriamente",
@@ -22114,7 +30840,7 @@ window.WORDS = [
       "pre-con",
       "root-voc"
     ],
-    "con- (共同/一起) + voc- (聲音/呼喚) + -ar (動詞不定式)"
+    "con- (共同/一起) + voc- (聲音/呼喚) + -ar (v.)"
   ],
   [
     "desplazar",
@@ -22124,7 +30850,7 @@ window.WORDS = [
       "pre-de",
       "root-plac"
     ],
-    "de- (否定/去除) + plaz- (取悅/平靜) + -ar (動詞不定式)"
+    "de- (否定/去除) + plaz- (取悅/平靜) + -ar (v.)"
   ],
   [
     "colombiano",
@@ -22161,7 +30887,7 @@ window.WORDS = [
       "pre-con",
       "root-ven"
     ],
-    "con- (共同/一起) + ven- (來到/發生) + -ir (動詞不定式)"
+    "con- (共同/一起) + ven- (來到/發生) + -ir (v.)"
   ],
   [
     "nietos",
@@ -22179,7 +30905,7 @@ window.WORDS = [
     [
       "pre-con"
     ],
-    "com- (共同/一起) + bin (結合) + -ar (動詞不定式)"
+    "com- (共同/一起) + bin (結合) + -ar (v.)"
   ],
   [
     "contacto",
@@ -22197,7 +30923,7 @@ window.WORDS = [
     [
       "root-almorz"
     ],
-    "almorz- (吃午餐) + -ar (動詞不定式)"
+    "almorz- (吃午餐) + -ar (v.)"
   ],
   [
     "contactar",
@@ -22207,7 +30933,7 @@ window.WORDS = [
       "pre-con",
       "root-tact"
     ],
-    "con- (共同/一起) + tact- (觸碰/接觸) + -ar (動詞不定式)"
+    "con- (共同/一起) + tact- (觸碰/接觸) + -ar (v.)"
   ],
   [
     "crédito",
@@ -22252,7 +30978,7 @@ window.WORDS = [
     [
       "root-tact"
     ],
-    "toc- (觸碰/接觸) + -ar (動詞不定式)"
+    "toc- (觸碰/接觸) + -ar (v.)"
   ],
   [
     "paciente",
@@ -22262,7 +30988,7 @@ window.WORDS = [
       "root-pac",
       "suf-ante"
     ],
-    "pac- (和平/平靜) + -ente (主動執行…的/處於…狀態的)"
+    "pac- (和平/平靜) + -ente (執行者/…狀態)"
   ],
   [
     "mascota",
@@ -22281,7 +31007,7 @@ window.WORDS = [
       "pre-re",
       "root-grad"
     ],
-    "re- (再次/重複) + gres- (邁步/進展) + -ar (動詞不定式)"
+    "re- (再次/重複) + gres- (邁步/進展) + -ar (v.)"
   ],
   [
     "mostrar",
@@ -22290,7 +31016,7 @@ window.WORDS = [
     [
       "root-mostr"
     ],
-    "mostr- (表演、展覽) + -ar (動詞不定式)"
+    "mostr- (表演、展覽) + -ar (v.)"
   ],
   [
     "todavía",
@@ -22308,7 +31034,7 @@ window.WORDS = [
     [
       "root-sci"
     ],
-    "sab- (知道/知識) + -er (動詞不定式)"
+    "sab- (知道/知識) + -er (v.)"
   ],
   [
     "donar",
@@ -22317,7 +31043,7 @@ window.WORDS = [
     [
       "root-don"
     ],
-    "don- (給予/贈送) + -ar (動詞不定式)"
+    "don- (給予/贈送) + -ar (v.)"
   ],
   [
     "bar",
@@ -22335,7 +31061,7 @@ window.WORDS = [
     [
       "root-vid"
     ],
-    "vis- (看見/視野) + -ado (過去分詞/形容詞)"
+    "vis- (看見/視野) + -ado (分詞/形)"
   ],
   [
     "Italia",
@@ -22372,7 +31098,7 @@ window.WORDS = [
     [
       "pre-en"
     ],
-    "en- (在…裡面/使成為…狀態) + carg (命令) + -ar (動詞不定式)"
+    "en- (在…裡面/使成為…狀態) + carg (命令) + -ar (v.)"
   ],
   [
     "establecer",
@@ -22391,7 +31117,7 @@ window.WORDS = [
     [
       "pre-a"
     ],
-    "an- (否定/缺乏) + unci (宣傳) + -ar (動詞不定式)"
+    "an- (否定/缺乏) + unci (宣傳) + -ar (v.)"
   ],
   [
     "anunciar",
@@ -22400,7 +31126,7 @@ window.WORDS = [
     [
       "pre-a"
     ],
-    "an- (否定/缺乏) + unci (宣布) + -ar (動詞不定式)"
+    "an- (否定/缺乏) + unci (宣布) + -ar (v.)"
   ],
   [
     "industria",
@@ -22439,7 +31165,7 @@ window.WORDS = [
       "pre-sub",
       "root-luc"
     ],
-    "so- (在…之下/次級) + luc- (光線/明亮) + -ción (名詞字尾)"
+    "so- (在…之下/次級) + luc- (光線/明亮) + -ción (n.)"
   ],
   [
     "alegrar",
@@ -22448,7 +31174,7 @@ window.WORDS = [
     [
       "root-alegr"
     ],
-    "alegr- (高興) + -ar (動詞不定式)"
+    "alegr- (高興) + -ar (v.)"
   ],
   [
     "obtener",
@@ -22457,7 +31183,7 @@ window.WORDS = [
     [
       "root-obten"
     ],
-    "obten- (得到、取得) + -er (動詞不定式)"
+    "obten- (得到、取得) + -er (v.)"
   ],
   [
     "masculino",
@@ -22540,7 +31266,7 @@ window.WORDS = [
     [
       "suf-ante"
     ],
-    "ag- (代理人、探員) + -ente (主動執行…的/處於…狀態的)"
+    "ag- (代理人、探員) + -ente (執行者/…狀態)"
   ],
   [
     "cosmopolita",
@@ -22577,7 +31303,7 @@ window.WORDS = [
       "pre-in",
       "root-grad"
     ],
-    "in- (1.否定/不 2.向內) + gres- (邁步/進展) + -ar (動詞不定式)"
+    "in- (1.否定/不 2.向內) + gres- (邁步/進展) + -ar (v.)"
   ],
   [
     "veintinueve",
@@ -22614,7 +31340,7 @@ window.WORDS = [
       "pre-de",
       "root-fruct"
     ],
-    "dis- (否定/去除) + frut- (果實/成果) + -ar (動詞不定式)"
+    "dis- (否定/去除) + frut- (果實/成果) + -ar (v.)"
   ],
   [
     "cuerpo",
@@ -22672,7 +31398,7 @@ window.WORDS = [
     [
       "root-jac"
     ],
-    "sujet- (投擲/噴射) + -ar (動詞不定式)"
+    "sujet- (投擲/噴射) + -ar (v.)"
   ],
   [
     "cortar",
@@ -22681,7 +31407,7 @@ window.WORDS = [
     [
       "root-cort"
     ],
-    "cort- (切割) + -ar (動詞不定式)"
+    "cort- (切割) + -ar (v.)"
   ],
   [
     "infantil",
@@ -22709,7 +31435,7 @@ window.WORDS = [
       "pre-de",
       "root-ten"
     ],
-    "de- (否定/去除) + ten- (持有/保持) + -er (動詞不定式)"
+    "de- (否定/去除) + ten- (持有/保持) + -er (v.)"
   ],
   [
     "alfombra",
@@ -22745,7 +31471,7 @@ window.WORDS = [
     [
       "root-ronqu"
     ],
-    "ronqu- (打呼) + -ido (過去分詞/形容詞)"
+    "ronqu- (打呼) + -ido (分詞/形)"
   ],
   [
     "recomendar",
@@ -22755,7 +31481,7 @@ window.WORDS = [
       "pre-re",
       "root-ed"
     ],
-    "re- (再次/重複) + com- (吃/飲食) + -ar (動詞不定式)"
+    "re- (再次/重複) + com- (吃/飲食) + -ar (v.)"
   ],
   [
     "bajar",
@@ -22764,7 +31490,7 @@ window.WORDS = [
     [
       "root-baj"
     ],
-    "baj- (下降/下去) + -ar (動詞不定式)"
+    "baj- (下降/下去) + -ar (v.)"
   ],
   [
     "miércoles",
@@ -22782,7 +31508,7 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + nunci (辭職) + -ar (動詞不定式)"
+    "re- (再次/重複) + nunci (辭職) + -ar (v.)"
   ],
   [
     "encanto",
@@ -22819,7 +31545,7 @@ window.WORDS = [
     [
       "root-pes"
     ],
-    "pes- (稱重) + -ar (動詞不定式)"
+    "pes- (稱重) + -ar (v.)"
   ],
   [
     "viajero",
@@ -22837,7 +31563,7 @@ window.WORDS = [
     [
       "root-escuch"
     ],
-    "escuch- (聽/傾聽) + -ar (動詞不定式)"
+    "escuch- (聽/傾聽) + -ar (v.)"
   ],
   [
     "recibir",
@@ -22846,7 +31572,7 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + cib (收到) + -ir (動詞不定式)"
+    "re- (再次/重複) + cib (收到) + -ir (v.)"
   ],
   [
     "lugar",
@@ -22855,7 +31581,7 @@ window.WORDS = [
     [
       "root-loc"
     ],
-    "lug- (地方/位置) + -ar (動詞不定式)"
+    "lug- (地方/位置) + -ar (v.)"
   ],
   [
     "levantar",
@@ -22864,7 +31590,7 @@ window.WORDS = [
     [
       "root-lev"
     ],
-    "lev- (輕盈/舉起) + -ar (動詞不定式)"
+    "lev- (輕盈/舉起) + -ar (v.)"
   ],
   [
     "espacio",
@@ -22902,7 +31628,7 @@ window.WORDS = [
     [
       "root-lleg"
     ],
-    "lleg- (到達) + -ar (動詞不定式)"
+    "lleg- (到達) + -ar (v.)"
   ],
   [
     "lata",
@@ -22920,7 +31646,7 @@ window.WORDS = [
     [
       "root-ru"
     ],
-    "ru- (噪音) + -ido (過去分詞/形容詞)"
+    "ru- (噪音) + -ido (分詞/形)"
   ],
   [
     "lavar",
@@ -22929,7 +31655,7 @@ window.WORDS = [
     [
       "root-lav"
     ],
-    "lav- (清洗/洗滌) + -ar (動詞不定式)"
+    "lav- (清洗/洗滌) + -ar (v.)"
   ],
   [
     "pajita",
@@ -22949,7 +31675,7 @@ window.WORDS = [
       "pre-con",
       "root-duc"
     ],
-    "con- (共同/一起) + duc- (引導/帶領) + -ir (動詞不定式)"
+    "con- (共同/一起) + duc- (引導/帶領) + -ir (v.)"
   ],
   [
     "enviar",
@@ -22958,13 +31684,16 @@ window.WORDS = [
     [
       "root-envi"
     ],
-    "envi- (寄送) + -ar (動詞不定式)"
+    "envi- (寄送) + -ar (v.)"
   ],
   [
     "qué tal",
     "phr.",
     "…怎麼樣",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "cómo",
@@ -22982,7 +31711,7 @@ window.WORDS = [
     [
       "root-mor"
     ],
-    "mor- (死亡) + -ado (過去分詞/形容詞)"
+    "mor- (死亡) + -ado (分詞/形)"
   ],
   [
     "sorpresa",
@@ -23001,7 +31730,7 @@ window.WORDS = [
     [
       "root-sec"
     ],
-    "sec- (跟隨/繼續) + -ar (動詞不定式)"
+    "sec- (跟隨/繼續) + -ar (v.)"
   ],
   [
     "gris",
@@ -23019,7 +31748,7 @@ window.WORDS = [
     [
       "root-cost"
     ],
-    "cost- (海岸/側面) + -ar (動詞不定式)"
+    "cost- (海岸/側面) + -ar (v.)"
   ],
   [
     "odiar",
@@ -23028,7 +31757,7 @@ window.WORDS = [
     [
       "root-odi"
     ],
-    "odi- (討厭) + -ar (動詞不定式)"
+    "odi- (討厭) + -ar (v.)"
   ],
   [
     "terminar",
@@ -23037,7 +31766,7 @@ window.WORDS = [
     [
       "root-termin"
     ],
-    "termin- (界限/結束) + -ar (動詞不定式)"
+    "termin- (界限/結束) + -ar (v.)"
   ],
   [
     "parece",
@@ -23075,7 +31804,7 @@ window.WORDS = [
       "pre-per",
       "root-don"
     ],
-    "per- (貫穿/通過) + don- (給予/贈送) + -ar (動詞不定式)"
+    "per- (貫穿/通過) + don- (給予/贈送) + -ar (v.)"
   ],
   [
     "emocionado",
@@ -23084,7 +31813,7 @@ window.WORDS = [
     [
       "pre-en"
     ],
-    "em- (在…裡面/使成為…狀態) + ocion (興奮的) + -ado (過去分詞/形容詞)"
+    "em- (在…裡面/使成為…狀態) + ocion (興奮的) + -ado (分詞/形)"
   ],
   [
     "ordenado",
@@ -23093,7 +31822,7 @@ window.WORDS = [
     [
       "root-ord"
     ],
-    "ord- (順序/命令) + -ado (過去分詞/形容詞)"
+    "ord- (順序/命令) + -ado (分詞/形)"
   ],
   [
     "bebé",
@@ -23138,7 +31867,7 @@ window.WORDS = [
     [
       "root-quit"
     ],
-    "quit- (移除/脫下) + -ar (動詞不定式)"
+    "quit- (移除/脫下) + -ar (v.)"
   ],
   [
     "arma",
@@ -23156,7 +31885,7 @@ window.WORDS = [
     [
       "pre-con"
     ],
-    "co- (共同/一起) + rreg (糾正) + -ir (動詞不定式)"
+    "co- (共同/一起) + rreg (糾正) + -ir (v.)"
   ],
   [
     "reunirse",
@@ -23174,7 +31903,7 @@ window.WORDS = [
     [
       "root-cap"
     ],
-    "cab- (頭/首領) + -er (動詞不定式)"
+    "cab- (頭/首領) + -er (v.)"
   ],
   [
     "lado",
@@ -23193,7 +31922,7 @@ window.WORDS = [
       "pre-con",
       "root-tract"
     ],
-    "con- (共同/一起) + tra- (拉/拖) + -ar (動詞不定式)"
+    "con- (共同/一起) + tra- (拉/拖) + -ar (v.)"
   ],
   [
     "llegada",
@@ -23202,7 +31931,7 @@ window.WORDS = [
     [
       "root-lleg"
     ],
-    "lleg- (到達) + -ada (過去分詞/形容詞)"
+    "lleg- (到達) + -ada (分詞/形)"
   ],
   [
     "enojado",
@@ -23292,7 +32021,10 @@ window.WORDS = [
     "qué lástima",
     "phr.",
     "真可惜",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "despedirse",
@@ -23394,7 +32126,7 @@ window.WORDS = [
     [
       "root-cruc"
     ],
-    "cruz- (十字/交叉) + -ar (動詞不定式)"
+    "cruz- (十字/交叉) + -ar (v.)"
   ],
   [
     "contaminación",
@@ -23410,7 +32142,10 @@ window.WORDS = [
     "medio ambiente",
     "n.",
     "環境",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "hombro",
@@ -23475,7 +32210,7 @@ window.WORDS = [
     [
       "root-popul"
     ],
-    "public- (人民/大眾) + -ar (動詞不定式)"
+    "public- (人民/大眾) + -ar (v.)"
   ],
   [
     "verdad",
@@ -23485,7 +32220,7 @@ window.WORDS = [
       "root-ver",
       "suf-dad"
     ],
-    "ver- (真實/正確) + -dad (抽象性質或狀態)"
+    "ver- (真實/正確) + -dad (抽象名詞)"
   ],
   [
     "coser",
@@ -23494,7 +32229,7 @@ window.WORDS = [
     [
       "root-cos"
     ],
-    "cos- (縫紉) + -er (動詞不定式)"
+    "cos- (縫紉) + -er (v.)"
   ],
   [
     "echar",
@@ -23503,7 +32238,7 @@ window.WORDS = [
     [
       "root-jac"
     ],
-    "ech- (投擲/噴射) + -ar (動詞不定式)"
+    "ech- (投擲/噴射) + -ar (v.)"
   ],
   [
     "televisor",
@@ -23522,7 +32257,7 @@ window.WORDS = [
     [
       "root-gutt"
     ],
-    "agot- (滴/耗盡) + -ado (過去分詞/形容詞)"
+    "agot- (滴/耗盡) + -ado (分詞/形)"
   ],
   [
     "cesta",
@@ -23573,19 +32308,28 @@ window.WORDS = [
     "de repente",
     "adv./phr.",
     "突然地",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "pasar la aspiradora",
     "v.",
     "用吸塵器打掃",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "quiero verte",
     "phr.",
     "我想見你",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "farmacia",
@@ -23604,7 +32348,7 @@ window.WORDS = [
     [
       "root-claud"
     ],
-    "cerr- (關閉/封閉) + -ar (動詞不定式)"
+    "cerr- (關閉/封閉) + -ar (v.)"
   ],
   [
     "sillón",
@@ -23623,7 +32367,7 @@ window.WORDS = [
     [
       "pre-de"
     ],
-    "dis- (否定/去除) + cut (討論) + -ir (動詞不定式)"
+    "dis- (否定/去除) + cut (討論) + -ir (v.)"
   ],
   [
     "paisaje",
@@ -23641,7 +32385,7 @@ window.WORDS = [
     [
       "pre-pro"
     ],
-    "pro- (向前/代替) + met (承諾) + -er (動詞不定式)"
+    "pro- (向前/代替) + met (承諾) + -er (v.)"
   ],
   [
     "tras",
@@ -23695,7 +32439,7 @@ window.WORDS = [
     [
       "root-plan"
     ],
-    "plan- (平面/計畫) + -ar (動詞不定式)"
+    "plan- (平面/計畫) + -ar (v.)"
   ],
   [
     "avisar",
@@ -23704,7 +32448,7 @@ window.WORDS = [
     [
       "root-avis"
     ],
-    "avis- (警告) + -ar (動詞不定式)"
+    "avis- (警告) + -ar (v.)"
   ],
   [
     "respuesta",
@@ -23741,7 +32485,7 @@ window.WORDS = [
     [
       "root-coc"
     ],
-    "coc- (烹飪) + -er (動詞不定式)"
+    "coc- (烹飪) + -er (v.)"
   ],
   [
     "tarjeta",
@@ -23805,7 +32549,7 @@ window.WORDS = [
     [
       "root-cred"
     ],
-    "cre- (相信/信任) + -ar (動詞不定式)"
+    "cre- (相信/信任) + -ar (v.)"
   ],
   [
     "memorizar",
@@ -23839,7 +32583,10 @@ window.WORDS = [
     "de hecho",
     "adv./phr.",
     "事實上",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "vivo",
@@ -23857,7 +32604,7 @@ window.WORDS = [
     [
       "root-spir"
     ],
-    "spir- (呼吸/精神) + -ar (動詞不定式)"
+    "spir- (呼吸/精神) + -ar (v.)"
   ],
   [
     "paciencia",
@@ -23921,7 +32668,7 @@ window.WORDS = [
     [
       "suf-ante"
     ],
-    "pu- (橋樑) + -ente (主動執行…的/處於…狀態的)"
+    "pu- (橋樑) + -ente (執行者/…狀態)"
   ],
   [
     "funcionario",
@@ -24002,7 +32749,7 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + gal (給) + -ar (動詞不定式)"
+    "re- (再次/重複) + gal (給) + -ar (v.)"
   ],
   [
     "rezar",
@@ -24011,7 +32758,7 @@ window.WORDS = [
     [
       "root-rez"
     ],
-    "rez- (祈禱) + -ar (動詞不定式)"
+    "rez- (祈禱) + -ar (v.)"
   ],
   [
     "ambos",
@@ -24029,7 +32776,7 @@ window.WORDS = [
     [
       "root-supon"
     ],
-    "supon- (假設) + -er (動詞不定式)"
+    "supon- (假設) + -er (v.)"
   ],
   [
     "turno",
@@ -24048,7 +32795,7 @@ window.WORDS = [
       "pre-sub",
       "root-port"
     ],
-    "so- (在…之下/次級) + port- (攜帶/運送) + -ar (動詞不定式)"
+    "so- (在…之下/次級) + port- (攜帶/運送) + -ar (v.)"
   ],
   [
     "grado",
@@ -24057,7 +32804,7 @@ window.WORDS = [
     [
       "root-grad"
     ],
-    "gr- (邁步/進展) + -ado (過去分詞/形容詞)"
+    "gr- (邁步/進展) + -ado (分詞/形)"
   ],
   [
     "sencillo",
@@ -24126,7 +32873,10 @@ window.WORDS = [
     "tomar el sol",
     "v.",
     "做日光浴",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "empanada",
@@ -24135,7 +32885,7 @@ window.WORDS = [
     [
       "pre-en"
     ],
-    "em- (在…裡面/使成為…狀態) + pan (西班牙餡餅) + -ada (過去分詞/形容詞)"
+    "em- (在…裡面/使成為…狀態) + pan (西班牙餡餅) + -ada (分詞/形)"
   ],
   [
     "interés",
@@ -24198,7 +32948,7 @@ window.WORDS = [
     [
       "root-li"
     ],
-    "li- (忙碌的) + -ado (過去分詞/形容詞)"
+    "li- (忙碌的) + -ado (分詞/形)"
   ],
   [
     "proponer",
@@ -24208,7 +32958,7 @@ window.WORDS = [
       "pre-pro",
       "root-pon"
     ],
-    "pro- (向前/代替) + pon- (放置/位置) + -er (動詞不定式)"
+    "pro- (向前/代替) + pon- (放置/位置) + -er (v.)"
   ],
   [
     "presionar",
@@ -24217,7 +32967,7 @@ window.WORDS = [
     [
       "pre-pre"
     ],
-    "pre- (預先/在…之前) + sion (壓力) + -ar (動詞不定式)"
+    "pre- (預先/在…之前) + sion (壓力) + -ar (v.)"
   ],
   [
     "poquito",
@@ -24236,7 +32986,7 @@ window.WORDS = [
       "pre-sub",
       "root-prehend"
     ],
-    "so- (在…之下/次級) + prend- (抓住/理解) + -er (動詞不定式)"
+    "so- (在…之下/次級) + prend- (抓住/理解) + -er (v.)"
   ],
   [
     "guía",
@@ -24275,7 +33025,7 @@ window.WORDS = [
       "pre-en",
       "root-sal"
     ],
-    "en- (在…裡面/使成為…狀態) + sal- (跳躍/健康) + -ada (過去分詞/形容詞)"
+    "en- (在…裡面/使成為…狀態) + sal- (跳躍/健康) + -ada (分詞/形)"
   ],
   [
     "ventana",
@@ -24312,7 +33062,7 @@ window.WORDS = [
     [
       "pre-en"
     ],
-    "em- (在…裡面/使成為…狀態) + ple (員工) + -ado (過去分詞/形容詞)"
+    "em- (在…裡面/使成為…狀態) + ple (員工) + -ado (分詞/形)"
   ],
   [
     "sociable",
@@ -24348,7 +33098,7 @@ window.WORDS = [
     [
       "suf-ante"
     ],
-    "cli- (顧客) + -ente (主動執行…的/處於…狀態的)"
+    "cli- (顧客) + -ente (執行者/…狀態)"
   ],
   [
     "agradar",
@@ -24357,7 +33107,7 @@ window.WORDS = [
     [
       "root-grad"
     ],
-    "grad- (邁步/進展) + -ar (動詞不定式)"
+    "grad- (邁步/進展) + -ar (v.)"
   ],
   [
     "revivir",
@@ -24367,11 +33117,11 @@ window.WORDS = [
       "pre-re",
       "root-bio"
     ],
-    "re- (再次/重複) + viv- (生命/生活) + -ir (動詞不定式)"
+    "re- (再次/重複) + viv- (生命/生活) + -ir (v.)"
   ],
   [
     "antibiótico",
-    "n./adj.",
+    "adj./n.",
     "抗生素",
     [
       "pre-anti"
@@ -24404,7 +33154,7 @@ window.WORDS = [
     [
       "root-asust"
     ],
-    "asust- (害怕/驚嚇) + -ar (動詞不定式)"
+    "asust- (害怕/驚嚇) + -ar (v.)"
   ],
   [
     "conocido",
@@ -24422,7 +33172,7 @@ window.WORDS = [
     [
       "root-gust"
     ],
-    "gust- (品嚐/味道) + -ar (動詞不定式)"
+    "gust- (品嚐/味道) + -ar (v.)"
   ],
   [
     "celebración",
@@ -24438,7 +33188,10 @@ window.WORDS = [
     "escuchar música",
     "v.",
     "聽音樂",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "fotógrafo",
@@ -24475,7 +33228,7 @@ window.WORDS = [
     [
       "root-son"
     ],
-    "son- (聲音/響聲) + -ado (過去分詞/形容詞)"
+    "son- (聲音/響聲) + -ado (分詞/形)"
   ],
   [
     "maravilloso",
@@ -24515,7 +33268,7 @@ window.WORDS = [
       "pre-ad",
       "suf-ante"
     ],
-    "ad- (朝向/接近) + olesc (青少年) + -ente (主動執行…的/處於…狀態的)"
+    "ad- (朝向/接近) + olesc (青少年) + -ente (執行者/…狀態)"
   ],
   [
     "lleno",
@@ -24544,7 +33297,7 @@ window.WORDS = [
       "pre-de",
       "root-cid"
     ],
-    "de- (否定/去除) + cid- (切割/殺死) + -ir (動詞不定式)"
+    "de- (否定/去除) + cid- (切割/殺死) + -ir (v.)"
   ],
   [
     "delgado",
@@ -24580,7 +33333,7 @@ window.WORDS = [
     [
       "root-llev"
     ],
-    "llev- (攜帶/穿戴) + -ar (動詞不定式)"
+    "llev- (攜帶/穿戴) + -ar (v.)"
   ],
   [
     "raro",
@@ -24598,7 +33351,7 @@ window.WORDS = [
     [
       "root-cal"
     ],
-    "cál- (熱/溫暖) + -ido (過去分詞/形容詞)"
+    "cál- (熱/溫暖) + -ido (分詞/形)"
   ],
   [
     "nube",
@@ -24654,7 +33407,7 @@ window.WORDS = [
       "pre-de",
       "root-cogn"
     ],
-    "de- (否定/去除) + conoc- (認識/知道) + -ido (過去分詞/形容詞)"
+    "de- (否定/去除) + conoc- (認識/知道) + -ido (分詞/形)"
   ],
   [
     "rellenar",
@@ -24664,7 +33417,7 @@ window.WORDS = [
       "pre-re",
       "root-plen"
     ],
-    "re- (再次/重複) + llen- (充滿/完整) + -ar (動詞不定式)"
+    "re- (再次/重複) + llen- (充滿/完整) + -ar (v.)"
   ],
   [
     "ridículo",
@@ -24682,7 +33435,7 @@ window.WORDS = [
     [
       "pre-en"
     ],
-    "em- (在…裡面/使成為…狀態) + pez (開始) + -ar (動詞不定式)"
+    "em- (在…裡面/使成為…狀態) + pez (開始) + -ar (v.)"
   ],
   [
     "estar",
@@ -24691,7 +33444,7 @@ window.WORDS = [
     [
       "root-sist"
     ],
-    "est- (站立/存在) + -ar (動詞不定式)"
+    "est- (站立/存在) + -ar (v.)"
   ],
   [
     "grande",
@@ -24727,7 +33480,7 @@ window.WORDS = [
     [
       "root-acer"
     ],
-    "hac- (葡萄酒) + -er (動詞不定式)"
+    "hac- (葡萄酒) + -er (v.)"
   ],
   [
     "árbol",
@@ -24764,7 +33517,7 @@ window.WORDS = [
     [
       "root-ros"
     ],
-    "ros- (粉紅色) + -ado (過去分詞/形容詞)"
+    "ros- (粉紅色) + -ado (分詞/形)"
   ],
   [
     "rojo",
@@ -24810,7 +33563,7 @@ window.WORDS = [
       "pre-trans",
       "root-duc"
     ],
-    "tra- (穿過/橫越) + duc- (引導/帶領) + -ir (動詞不定式)"
+    "tra- (穿過/橫越) + duc- (引導/帶領) + -ir (v.)"
   ],
   [
     "quienes",
@@ -24896,7 +33649,7 @@ window.WORDS = [
       "pre-ad",
       "suf-mente"
     ],
-    "af- (朝向/接近) + ortun (幸運地) + -ada (過去分詞/形容詞) + -mente (方式/程度)"
+    "af- (朝向/接近) + ortun (幸運地) + -ada (分詞/形) + -mente (方式/程度)"
   ],
   [
     "peatonal",
@@ -24962,7 +33715,7 @@ window.WORDS = [
     [
       "root-dud"
     ],
-    "dud- (懷疑) + -ar (動詞不定式)"
+    "dud- (懷疑) + -ar (v.)"
   ],
   [
     "merendar",
@@ -24971,7 +33724,7 @@ window.WORDS = [
     [
       "root-merend"
     ],
-    "merend- (吃下午茶) + -ar (動詞不定式)"
+    "merend- (吃下午茶) + -ar (v.)"
   ],
   [
     "dibujo",
@@ -24989,13 +33742,16 @@ window.WORDS = [
     [
       "pre-de"
     ],
-    "de- (否定/去除) + spert (醒來) + -ar (動詞不定式)"
+    "de- (否定/去除) + spert (醒來) + -ar (v.)"
   ],
   [
     "antes de",
     "phr.",
     "在…之前",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "asado",
@@ -25004,7 +33760,7 @@ window.WORDS = [
     [
       "root-as"
     ],
-    "as- (烤肉) + -ado (過去分詞/形容詞)"
+    "as- (烤肉) + -ado (分詞/形)"
   ],
   [
     "esposa",
@@ -25031,7 +33787,7 @@ window.WORDS = [
     [
       "suf-ante"
     ],
-    "efici- (有效率的) + -ente (主動執行…的/處於…狀態的)"
+    "efici- (有效率的) + -ente (執行者/…狀態)"
   ],
   [
     "señorita",
@@ -25068,7 +33824,7 @@ window.WORDS = [
       "pre-ex",
       "root-llor"
     ],
-    "ex- (向外/離開) + plor- (哭泣/哀哭) + -ar (動詞不定式)"
+    "ex- (向外/離開) + plor- (哭泣/哀哭) + -ar (v.)"
   ],
   [
     "cerveza",
@@ -25095,7 +33851,7 @@ window.WORDS = [
     [
       "root-apret"
     ],
-    "apret- (按壓、新聞界) + -ar (動詞不定式)"
+    "apret- (按壓、新聞界) + -ar (v.)"
   ],
   [
     "rato",
@@ -25144,7 +33900,7 @@ window.WORDS = [
       "root-nat",
       "suf-dad"
     ],
-    "nac- (出生/天性) + -dad (抽象性質或狀態)"
+    "nac- (出生/天性) + -dad (抽象名詞)"
   ],
   [
     "roto",
@@ -25168,7 +33924,10 @@ window.WORDS = [
     "en casa",
     "adv./phr.",
     "在家",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "enero",
@@ -25195,7 +33954,7 @@ window.WORDS = [
     [
       "root-peg"
     ],
-    "peg- (黏貼/擊打) + -ar (動詞不定式)"
+    "peg- (黏貼/擊打) + -ar (v.)"
   ],
   [
     "almuerzo",
@@ -25222,7 +33981,7 @@ window.WORDS = [
     [
       "root-grit"
     ],
-    "grit- (大喊) + -ar (動詞不定式)"
+    "grit- (大喊) + -ar (v.)"
   ],
   [
     "impaciente",
@@ -25233,7 +33992,7 @@ window.WORDS = [
       "root-pac",
       "suf-ante"
     ],
-    "im- (1.否定/不 2.向內) + pac- (和平/平靜) + -ente (主動執行…的/處於…狀態的)"
+    "im- (1.否定/不 2.向內) + pac- (和平/平靜) + -ente (執行者/…狀態)"
   ],
   [
     "reunir",
@@ -25242,7 +34001,7 @@ window.WORDS = [
     [
       "root-reun"
     ],
-    "reun- (聚集/會面) + -ir (動詞不定式)"
+    "reun- (聚集/會面) + -ir (v.)"
   ],
   [
     "maleta",
@@ -25261,7 +34020,7 @@ window.WORDS = [
     [
       "root-funcion"
     ],
-    "funcion- (運作) + -ar (動詞不定式)"
+    "funcion- (運作) + -ar (v.)"
   ],
   [
     "nacer",
@@ -25270,7 +34029,7 @@ window.WORDS = [
     [
       "root-acer"
     ],
-    "nac- (葡萄酒) + -er (動詞不定式)"
+    "nac- (葡萄酒) + -er (v.)"
   ],
   [
     "pescar",
@@ -25279,7 +34038,7 @@ window.WORDS = [
     [
       "root-pesc"
     ],
-    "pesc- (魚) + -ar (動詞不定式)"
+    "pesc- (魚) + -ar (v.)"
   ],
   [
     "armario",
@@ -25343,7 +34102,7 @@ window.WORDS = [
     [
       "root-firm"
     ],
-    "firm- (穩固/堅定) + -ar (動詞不定式)"
+    "firm- (穩固/堅定) + -ar (v.)"
   ],
   [
     "ejemplo",
@@ -25361,7 +34120,7 @@ window.WORDS = [
     [
       "root-aparc"
     ],
-    "aparc- (公園、停車) + -ar (動詞不定式)"
+    "aparc- (公園、停車) + -ar (v.)"
   ],
   [
     "precio",
@@ -25390,7 +34149,7 @@ window.WORDS = [
       "pre-tele",
       "root-vid"
     ],
-    "tele- (遠距離/遙遠) + vis- (看見/視野) + -sión (名詞字尾)"
+    "tele- (遠距離/遙遠) + vis- (看見/視野) + -sión (n.)"
   ],
   [
     "dueño",
@@ -25445,7 +34204,7 @@ window.WORDS = [
     [
       "root-gnos"
     ],
-    "not- (認識/知識) + -icia (名詞字尾)"
+    "not- (認識/知識) + -icia (n.)"
   ],
   [
     "techo",
@@ -25475,15 +34234,6 @@ window.WORDS = [
     "punt- (點/尖銳) + -arse (反身動詞)"
   ],
   [
-    "comenzar",
-    "v.",
-    "開始",
-    [
-      "pre-con"
-    ],
-    "com- (共同/一起) + enz (開始) + -ar (動詞不定式)"
-  ],
-  [
     "intentar",
     "v.",
     "嘗試",
@@ -25491,7 +34241,7 @@ window.WORDS = [
       "pre-in",
       "root-ten"
     ],
-    "in- (1.否定/不 2.向內) + tent- (持有/保持) + -ar (動詞不定式)"
+    "in- (1.否定/不 2.向內) + tent- (持有/保持) + -ar (v.)"
   ],
   [
     "cada",
@@ -25527,13 +34277,16 @@ window.WORDS = [
     [
       "pre-ad"
     ],
-    "ad- (朝向/接近) + ivin (猜測) + -ar (動詞不定式)"
+    "ad- (朝向/接近) + ivin (猜測) + -ar (v.)"
   ],
   [
     "a menudo",
     "adv./phr.",
     "經常",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "cita",
@@ -25570,7 +34323,7 @@ window.WORDS = [
     [
       "root-cog"
     ],
-    "cog- (拿、取、帶) + -er (動詞不定式)"
+    "cog- (拿、取、帶) + -er (v.)"
   ],
   [
     "romper",
@@ -25579,7 +34332,7 @@ window.WORDS = [
     [
       "root-frag"
     ],
-    "romp- (打破/碎裂) + -er (動詞不定式)"
+    "romp- (打破/碎裂) + -er (v.)"
   ],
   [
     "vecino",
@@ -25607,7 +34360,7 @@ window.WORDS = [
     [
       "root-dibuj"
     ],
-    "dibuj- (畫圖) + -ar (動詞不定式)"
+    "dibuj- (畫圖) + -ar (v.)"
   ],
   [
     "bastante",
@@ -25616,7 +34369,7 @@ window.WORDS = [
     [
       "suf-ante"
     ],
-    "bast- (足夠的) + -ante (主動執行…的/處於…狀態的)"
+    "bast- (足夠的) + -ante (執行者/…狀態)"
   ],
   [
     "correo",
@@ -25653,7 +34406,7 @@ window.WORDS = [
     [
       "root-surfe"
     ],
-    "surfe- (衝浪、上網) + -ar (動詞不定式)"
+    "surfe- (衝浪、上網) + -ar (v.)"
   ],
   [
     "piscina",
@@ -25681,7 +34434,7 @@ window.WORDS = [
     [
       "root-ten"
     ],
-    "ten- (持有/保持) + -er (動詞不定式)"
+    "ten- (持有/保持) + -er (v.)"
   ],
   [
     "viejo",
@@ -25723,7 +34476,10 @@ window.WORDS = [
     "sin embargo",
     "adv./phr.",
     "然而",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "periodista",
@@ -25750,13 +34506,16 @@ window.WORDS = [
     [
       "root-perd"
     ],
-    "perd- (失去/迷失) + -er (動詞不定式)"
+    "perd- (失去/迷失) + -er (v.)"
   ],
   [
     "por supuesto",
     "adv./phr.",
     "當然",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "vida",
@@ -25774,7 +34533,7 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + cog (撿起) + -er (動詞不定式)"
+    "re- (再次/重複) + cog (撿起) + -er (v.)"
   ],
   [
     "galleta",
@@ -25811,7 +34570,7 @@ window.WORDS = [
     [
       "root-practic"
     ],
-    "practic- (練習、實踐) + -ar (動詞不定式)"
+    "practic- (練習、實踐) + -ar (v.)"
   ],
   [
     "repetir",
@@ -25821,7 +34580,7 @@ window.WORDS = [
       "pre-re",
       "root-pet"
     ],
-    "re- (再次/重複) + pet- (請求/尋求) + -ir (動詞不定式)"
+    "re- (再次/重複) + pet- (請求/尋求) + -ir (v.)"
   ],
   [
     "arriba",
@@ -25849,7 +34608,7 @@ window.WORDS = [
     [
       "root-dirig"
     ],
-    "dirig- (跑步、經營) + -ir (動詞不定式)"
+    "dirig- (跑步、經營) + -ir (v.)"
   ],
   [
     "dejar",
@@ -25858,7 +34617,7 @@ window.WORDS = [
     [
       "root-lax"
     ],
-    "dej- (放鬆/留下) + -ar (動詞不定式)"
+    "dej- (放鬆/留下) + -ar (v.)"
   ],
   [
     "vaqueros",
@@ -25877,7 +34636,7 @@ window.WORDS = [
     [
       "root-sub"
     ],
-    "sub- (上升/上去) + -ir (動詞不定式)"
+    "sub- (上升/上去) + -ir (v.)"
   ],
   [
     "patio",
@@ -25895,7 +34654,7 @@ window.WORDS = [
     [
       "root-crem"
     ],
-    "quem- (燃燒/灼熱) + -ar (動詞不定式)"
+    "quem- (燃燒/灼熱) + -ar (v.)"
   ],
   [
     "diario",
@@ -25922,7 +34681,7 @@ window.WORDS = [
     [
       "root-nev"
     ],
-    "nev- (下雪) + -ar (動詞不定式)"
+    "nev- (下雪) + -ar (v.)"
   ],
   [
     "pesado",
@@ -25931,7 +34690,7 @@ window.WORDS = [
     [
       "root-pes"
     ],
-    "pes- (重的) + -ado (過去分詞/形容詞)"
+    "pes- (重的) + -ado (分詞/形)"
   ],
   [
     "descanso",
@@ -25994,7 +34753,7 @@ window.WORDS = [
     [
       "root-pel"
     ],
-    "pel- (推動/驅動) + -ar (動詞不定式)"
+    "pel- (推動/驅動) + -ar (v.)"
   ],
   [
     "parecer",
@@ -26022,7 +34781,7 @@ window.WORDS = [
     [
       "pre-ab"
     ],
-    "ab- (分離/脫離) + urr (使厭煩) + -ir (動詞不定式)"
+    "ab- (分離/脫離) + urr (使厭煩) + -ir (v.)"
   ],
   [
     "chorizo",
@@ -26040,7 +34799,7 @@ window.WORDS = [
     [
       "pre-en"
     ],
-    "en- (在…裡面/使成為…狀態) + fad (惹怒) + -ar (動詞不定式)"
+    "en- (在…裡面/使成為…狀態) + fad (惹怒) + -ar (v.)"
   ],
   [
     "egoísta",
@@ -26085,7 +34844,7 @@ window.WORDS = [
     [
       "root-cont"
     ],
-    "cont- (講述/計算) + -ar (動詞不定式)"
+    "cont- (講述/計算) + -ar (v.)"
   ],
   [
     "corto",
@@ -26131,7 +34890,7 @@ window.WORDS = [
     [
       "root-gast"
     ],
-    "gast- (花費/消耗) + -ar (動詞不定式)"
+    "gast- (花費/消耗) + -ar (v.)"
   ],
   [
     "empresa",
@@ -26147,7 +34906,10 @@ window.WORDS = [
     "red social",
     "n.",
     "社群網路",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "demasiado",
@@ -26156,7 +34918,7 @@ window.WORDS = [
     [
       "pre-de"
     ],
-    "de- (否定/去除) + masi (也) + -ado (過去分詞/形容詞)"
+    "de- (否定/去除) + masi (也) + -ado (分詞/形)"
   ],
   [
     "ahorrar",
@@ -26165,7 +34927,7 @@ window.WORDS = [
     [
       "root-ahorr"
     ],
-    "ahorr- (節省/儲蓄) + -ar (動詞不定式)"
+    "ahorr- (節省/儲蓄) + -ar (v.)"
   ],
   [
     "probarse",
@@ -26190,7 +34952,10 @@ window.WORDS = [
     "nos vemos",
     "phr.",
     "再見",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "aceptar",
@@ -26200,13 +34965,16 @@ window.WORDS = [
       "pre-ad",
       "root-apt"
     ],
-    "ac- (朝向/接近) + ept- (適合/能力) + -ar (動詞不定式)"
+    "ac- (朝向/接近) + ept- (適合/能力) + -ar (v.)"
   ],
   [
     "delante de",
     "phr.",
     "在…前面",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "energía",
@@ -26224,7 +34992,7 @@ window.WORDS = [
     [
       "pre-sub"
     ],
-    "so- (在…之下/次級) + sten (握住) + -er (動詞不定式)"
+    "so- (在…之下/次級) + sten (握住) + -er (v.)"
   ],
   [
     "importar",
@@ -26234,7 +35002,7 @@ window.WORDS = [
       "pre-in",
       "root-port"
     ],
-    "im- (1.否定/不 2.向內) + port- (攜帶/運送) + -ar (動詞不定式)"
+    "im- (1.否定/不 2.向內) + port- (攜帶/運送) + -ar (v.)"
   ],
   [
     "casarse",
@@ -26253,7 +35021,7 @@ window.WORDS = [
       "root-front",
       "suf-ante"
     ],
-    "fr- (額頭/前方) + -ente (主動執行…的/處於…狀態的)"
+    "fr- (額頭/前方) + -ente (執行者/…狀態)"
   ],
   [
     "amar",
@@ -26262,13 +35030,16 @@ window.WORDS = [
     [
       "root-am"
     ],
-    "am- (愛) + -ar (動詞不定式)"
+    "am- (愛) + -ar (v.)"
   ],
   [
     "otra vez",
     "phr.",
     "再次",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "suegro",
@@ -26287,7 +35058,7 @@ window.WORDS = [
       "pre-bene",
       "root-ven"
     ],
-    "bien- (好/善) + ven- (來到/發生) + -ido (過去分詞/形容詞)"
+    "bien- (好/善) + ven- (來到/發生) + -ido (分詞/形)"
   ],
   [
     "tampoco",
@@ -26314,7 +35085,7 @@ window.WORDS = [
     [
       "root-cuid"
     ],
-    "cuid- (照顧) + -ar (動詞不定式)"
+    "cuid- (照顧) + -ar (v.)"
   ],
   [
     "comercial",
@@ -26384,7 +35155,10 @@ window.WORDS = [
     "buenos días",
     "phr.",
     "早安",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "venda",
@@ -26429,7 +35203,7 @@ window.WORDS = [
     [
       "suf-ante"
     ],
-    "fu- (噴泉) + -ente (主動執行…的/處於…狀態的)"
+    "fu- (噴泉) + -ente (執行者/…狀態)"
   ],
   [
     "alguien",
@@ -26448,13 +35222,16 @@ window.WORDS = [
       "pre-re",
       "suf-ante"
     ],
-    "re- (再次/重複) + laj (令人放鬆的) + -ante (主動執行…的/處於…狀態的)"
+    "re- (再次/重複) + laj (令人放鬆的) + -ante (執行者/…狀態)"
   ],
   [
     "pantalones cortos",
     "n.",
     "短褲",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "parecido",
@@ -26463,7 +35240,7 @@ window.WORDS = [
     [
       "root-par"
     ],
-    "par- (相等/成對) + -ido (過去分詞/形容詞)"
+    "par- (相等/成對) + -ido (分詞/形)"
   ],
   [
     "refugio",
@@ -26500,7 +35277,7 @@ window.WORDS = [
     [
       "root-mejor"
     ],
-    "mejor- (改善) + -ar (動詞不定式)"
+    "mejor- (改善) + -ar (v.)"
   ],
   [
     "adorar",
@@ -26509,7 +35286,7 @@ window.WORDS = [
     [
       "root-ador"
     ],
-    "ador- (崇拜、非常喜歡) + -ar (動詞不定式)"
+    "ador- (崇拜、非常喜歡) + -ar (v.)"
   ],
   [
     "razón",
@@ -26609,13 +35386,16 @@ window.WORDS = [
     [
       "root-educ"
     ],
-    "educ- (教育) + -ar (動詞不定式)"
+    "educ- (教育) + -ar (v.)"
   ],
   [
     "tener prisa",
     "v.",
     "趕時間",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "memoria",
@@ -26657,7 +35437,10 @@ window.WORDS = [
     "después de",
     "phr.",
     "在…之後",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "reina",
@@ -26682,7 +35465,10 @@ window.WORDS = [
     "poner la mesa",
     "v.",
     "擺餐具",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "contenedor",
@@ -26702,7 +35488,7 @@ window.WORDS = [
     [
       "root-falt"
     ],
-    "falt- (缺少、失蹤) + -ar (動詞不定式)"
+    "falt- (缺少、失蹤) + -ar (v.)"
   ],
   [
     "habitante",
@@ -26712,7 +35498,7 @@ window.WORDS = [
       "root-hab",
       "suf-ante"
     ],
-    "hab- (擁有/居住) + -ante (主動執行…的/處於…狀態的)"
+    "hab- (擁有/居住) + -ante (執行者/…狀態)"
   ],
   [
     "acampar",
@@ -26721,7 +35507,7 @@ window.WORDS = [
     [
       "pre-ad"
     ],
-    "ac- (朝向/接近) + amp (營地) + -ar (動詞不定式)"
+    "ac- (朝向/接近) + amp (營地) + -ar (v.)"
   ],
   [
     "tal",
@@ -26757,7 +35543,7 @@ window.WORDS = [
     [
       "root-part"
     ],
-    "part- (部分/分開) + -ar (動詞不定式)"
+    "part- (部分/分開) + -ar (v.)"
   ],
   [
     "pantalla",
@@ -26785,7 +35571,7 @@ window.WORDS = [
       "root-punct",
       "suf-ante"
     ],
-    "pic- (點/尖銳) + -ante (主動執行…的/處於…狀態的)"
+    "pic- (點/尖銳) + -ante (執行者/…狀態)"
   ],
   [
     "hijos",
@@ -26813,7 +35599,7 @@ window.WORDS = [
       "pre-de",
       "root-mand"
     ],
-    "de- (否定/去除) + mand- (命令/委託) + -ar (動詞不定式)"
+    "de- (否定/去除) + mand- (命令/委託) + -ar (v.)"
   ],
   [
     "camiseta",
@@ -26853,16 +35639,6 @@ window.WORDS = [
     "le (他（受格）)"
   ],
   [
-    "habitante",
-    "n.",
-    "居民",
-    [
-      "root-hab",
-      "suf-ante"
-    ],
-    "hab- (擁有/居住) + -ante (主動執行…的/處於…狀態的)"
-  ],
-  [
     "soga",
     "n.",
     "繩子",
@@ -26879,7 +35655,7 @@ window.WORDS = [
       "root-dur",
       "suf-ante"
     ],
-    "dur- (持久/堅硬) + -ante (主動執行…的/處於…狀態的)"
+    "dur- (持久/堅硬) + -ante (執行者/…狀態)"
   ],
   [
     "trotar",
@@ -26888,7 +35664,7 @@ window.WORDS = [
     [
       "root-trot"
     ],
-    "trot- (慢跑) + -ar (動詞不定式)"
+    "trot- (慢跑) + -ar (v.)"
   ],
   [
     "mayor",
@@ -26906,7 +35682,7 @@ window.WORDS = [
     [
       "root-mor"
     ],
-    "mor- (死亡) + -ir (動詞不定式)"
+    "mor- (死亡) + -ir (v.)"
   ],
   [
     "pluma",
@@ -26925,7 +35701,7 @@ window.WORDS = [
       "pre-per",
       "root-mit"
     ],
-    "per- (貫穿/通過) + mit- (送出/發射) + -ir (動詞不定式)"
+    "per- (貫穿/通過) + mit- (送出/發射) + -ir (v.)"
   ],
   [
     "elegir",
@@ -26934,7 +35710,7 @@ window.WORDS = [
     [
       "root-eleg"
     ],
-    "eleg- (選擇) + -ir (動詞不定式)"
+    "eleg- (選擇) + -ir (v.)"
   ],
   [
     "talla",
@@ -27025,7 +35801,7 @@ window.WORDS = [
     [
       "root-pas"
     ],
-    "pas- (腳步/通過) + -ar (動詞不定式)"
+    "pas- (腳步/通過) + -ar (v.)"
   ],
   [
     "tema",
@@ -27106,7 +35882,7 @@ window.WORDS = [
     [
       "root-alcanz"
     ],
-    "alcanz- (到達、伸手觸及) + -ar (動詞不定式)"
+    "alcanz- (到達、伸手觸及) + -ar (v.)"
   ],
   [
     "introvertido",
@@ -27116,7 +35892,7 @@ window.WORDS = [
       "pre-intra",
       "root-vert"
     ],
-    "intro- (在…之內/向內) + vert- (轉向/改變) + -ido (過去分詞/形容詞)"
+    "intro- (在…之內/向內) + vert- (轉向/改變) + -ido (分詞/形)"
   ],
   [
     "turismo",
@@ -27131,7 +35907,10 @@ window.WORDS = [
     "a la derecha",
     "v.",
     "向右邊",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "alfombra",
@@ -27168,7 +35947,7 @@ window.WORDS = [
     [
       "root-fam"
     ],
-    "fam- (名聲/家庭) + -ar (動詞不定式)"
+    "fam- (名聲/家庭) + -ar (v.)"
   ],
   [
     "feliz",
@@ -27204,7 +35983,7 @@ window.WORDS = [
     [
       "pre-ad"
     ],
-    "af- (朝向/接近) + icion (引起某人對…的興趣) + -ar (動詞不定式)"
+    "af- (朝向/接近) + icion (引起某人對…的興趣) + -ar (v.)"
   ],
   [
     "acordar",
@@ -27214,7 +35993,7 @@ window.WORDS = [
       "pre-ad",
       "root-ord"
     ],
-    "ac- (朝向/接近) + ord- (順序/命令) + -ar (動詞不定式)"
+    "ac- (朝向/接近) + ord- (順序/命令) + -ar (v.)"
   ],
   [
     "fijar",
@@ -27223,7 +36002,7 @@ window.WORDS = [
     [
       "root-fij"
     ],
-    "fij- (固定/確定) + -ar (動詞不定式)"
+    "fij- (固定/確定) + -ar (v.)"
   ],
   [
     "robar",
@@ -27232,7 +36011,7 @@ window.WORDS = [
     [
       "root-rap"
     ],
-    "rob- (搶奪/迅速) + -ar (動詞不定式)"
+    "rob- (搶奪/迅速) + -ar (v.)"
   ],
   [
     "traductor",
@@ -27252,7 +36031,7 @@ window.WORDS = [
       "pre-re",
       "suf-dad"
     ],
-    "re- (再次/重複) + sponsabili (責任) + -dad (抽象性質或狀態)"
+    "re- (再次/重複) + sponsabili (責任) + -dad (抽象名詞)"
   ],
   [
     "noche",
@@ -27306,7 +36085,7 @@ window.WORDS = [
     [
       "pre-en"
     ],
-    "en- (在…裡面/使成為…狀態) + amor (戀愛中) + -ado (過去分詞/形容詞)"
+    "en- (在…裡面/使成為…狀態) + amor (戀愛中) + -ado (分詞/形)"
   ],
   [
     "derecho",
@@ -27360,7 +36139,7 @@ window.WORDS = [
     [
       "pre-en"
     ],
-    "en- (在…裡面/使成為…狀態) + contr (找到) + -ar (動詞不定式)"
+    "en- (在…裡面/使成為…狀態) + contr (找到) + -ar (v.)"
   ],
   [
     "personaje",
@@ -27380,7 +36159,7 @@ window.WORDS = [
     [
       "root-man"
     ],
-    "man- (手/手工) + -ar (動詞不定式)"
+    "man- (手/手工) + -ar (v.)"
   ],
   [
     "cómodo",
@@ -27447,7 +36226,7 @@ window.WORDS = [
       "pre-de",
       "root-scrib"
     ],
-    "de- (否定/去除) + scrib- (書寫/描寫) + -ir (動詞不定式)"
+    "de- (否定/去除) + scrib- (書寫/描寫) + -ir (v.)"
   ],
   [
     "gordo",
@@ -27483,7 +36262,7 @@ window.WORDS = [
     [
       "pre-con"
     ],
-    "con- (共同/一起) + trol (控制) + -ar (動詞不定式)"
+    "con- (共同/一起) + trol (控制) + -ar (v.)"
   ],
   [
     "gobierno",
@@ -27603,7 +36382,7 @@ window.WORDS = [
       "pre-re",
       "root-pas"
     ],
-    "re- (再次/重複) + pas- (腳步/通過) + -ar (動詞不定式)"
+    "re- (再次/重複) + pas- (腳步/通過) + -ar (v.)"
   ],
   [
     "ninguno",
@@ -27622,7 +36401,7 @@ window.WORDS = [
       "pre-re",
       "suf-ante"
     ],
-    "re- (再次/重複) + staur (餐廳) + -ante (主動執行…的/處於…狀態的)"
+    "re- (再次/重複) + staur (餐廳) + -ante (執行者/…狀態)"
   ],
   [
     "preguntar",
@@ -27631,7 +36410,7 @@ window.WORDS = [
     [
       "pre-pre"
     ],
-    "pre- (預先/在…之前) + gunt (問) + -ar (動詞不定式)"
+    "pre- (預先/在…之前) + gunt (問) + -ar (v.)"
   ],
   [
     "ocurrir",
@@ -27640,7 +36419,7 @@ window.WORDS = [
     [
       "root-curr"
     ],
-    "curr- (跑/流動) + -ir (動詞不定式)"
+    "curr- (跑/流動) + -ir (v.)"
   ],
   [
     "hermoso",
@@ -27667,7 +36446,7 @@ window.WORDS = [
     [
       "root-neg"
     ],
-    "neg- (否認/拒絕) + -ar (動詞不定式)"
+    "neg- (否認/拒絕) + -ar (v.)"
   ],
   [
     "mudarse",
@@ -27694,7 +36473,7 @@ window.WORDS = [
     [
       "root-par"
     ],
-    "par- (相等/成對) + -ada (過去分詞/形容詞)"
+    "par- (相等/成對) + -ada (分詞/形)"
   ],
   [
     "pizza",
@@ -27721,7 +36500,7 @@ window.WORDS = [
     [
       "pre-en"
     ],
-    "en- (在…裡面/使成為…狀態) + treg (遞送) + -ar (動詞不定式)"
+    "en- (在…裡面/使成為…狀態) + treg (遞送) + -ar (v.)"
   ],
   [
     "celebrar",
@@ -27730,7 +36509,7 @@ window.WORDS = [
     [
       "root-cel"
     ],
-    "cel- (天空/速度) + -ar (動詞不定式)"
+    "cel- (天空/速度) + -ar (v.)"
   ],
   [
     "gripe",
@@ -27888,7 +36667,7 @@ window.WORDS = [
     [
       "pre-ad"
     ],
-    "ac- (朝向/接近) + ost (哄上床睡覺) + -ar (動詞不定式)"
+    "ac- (朝向/接近) + ost (哄上床睡覺) + -ar (v.)"
   ],
   [
     "aguacate",
@@ -27925,7 +36704,7 @@ window.WORDS = [
     [
       "root-vert"
     ],
-    "vert- (轉向/改變) + -ir (動詞不定式)"
+    "vert- (轉向/改變) + -ir (v.)"
   ],
   [
     "tirar",
@@ -27934,7 +36713,7 @@ window.WORDS = [
     [
       "root-tract"
     ],
-    "tir- (拉/拖) + -ar (動詞不定式)"
+    "tir- (拉/拖) + -ar (v.)"
   ],
   [
     "cepillarse",
@@ -27970,7 +36749,7 @@ window.WORDS = [
     [
       "root-dur"
     ],
-    "dur- (持久/堅硬) + -ar (動詞不定式)"
+    "dur- (持久/堅硬) + -ar (v.)"
   ],
   [
     "seguir",
@@ -27979,7 +36758,7 @@ window.WORDS = [
     [
       "root-sec"
     ],
-    "seg- (跟隨/繼續) + -ir (動詞不定式)"
+    "seg- (跟隨/繼續) + -ir (v.)"
   ],
   [
     "negocio",
@@ -28034,7 +36813,7 @@ window.WORDS = [
       "pre-en",
       "suf-ante"
     ],
-    "em- (在…裡面/使成為…狀態) + ocion (令人興奮的) + -ante (主動執行…的/處於…狀態的)"
+    "em- (在…裡面/使成為…狀態) + ocion (令人興奮的) + -ante (執行者/…狀態)"
   ],
   [
     "esperar",
@@ -28043,7 +36822,7 @@ window.WORDS = [
     [
       "root-esper"
     ],
-    "esper- (等待/希望) + -ar (動詞不定式)"
+    "esper- (等待/希望) + -ar (v.)"
   ],
   [
     "retiro",
@@ -28073,7 +36852,7 @@ window.WORDS = [
       "pre-ad",
       "root-vert"
     ],
-    "ad- (朝向/接近) + vert- (轉向/改變) + -ir (動詞不定式)"
+    "ad- (朝向/接近) + vert- (轉向/改變) + -ir (v.)"
   ],
   [
     "calor",
@@ -28101,7 +36880,7 @@ window.WORDS = [
       "pre-re",
       "root-spir"
     ],
-    "re- (再次/重複) + spir- (呼吸/精神) + -ar (動詞不定式)"
+    "re- (再次/重複) + spir- (呼吸/精神) + -ar (v.)"
   ],
   [
     "punto",
@@ -28119,7 +36898,7 @@ window.WORDS = [
     [
       "root-tim"
     ],
-    "tím- (害羞的) + -ido (過去分詞/形容詞)"
+    "tím- (害羞的) + -ido (分詞/形)"
   ],
   [
     "mochila",
@@ -28219,7 +36998,7 @@ window.WORDS = [
     [
       "pre-pro"
     ],
-    "pro- (向前/代替) + nunci (發音) + -ar (動詞不定式)"
+    "pro- (向前/代替) + nunci (發音) + -ar (v.)"
   ],
   [
     "sabio",
@@ -28323,7 +37102,7 @@ window.WORDS = [
     [
       "root-part"
     ],
-    "part- (部分/分開) + -ido (過去分詞/形容詞)"
+    "part- (部分/分開) + -ido (分詞/形)"
   ],
   [
     "actuar",
@@ -28332,7 +37111,7 @@ window.WORDS = [
     [
       "root-act"
     ],
-    "act- (行動/做) + -ar (動詞不定式)"
+    "act- (行動/做) + -ar (v.)"
   ],
   [
     "soltero",
@@ -28350,7 +37129,7 @@ window.WORDS = [
     [
       "root-sud"
     ],
-    "sud- (流汗) + -ar (動詞不定式)"
+    "sud- (流汗) + -ar (v.)"
   ],
   [
     "discutir",
@@ -28359,7 +37138,7 @@ window.WORDS = [
     [
       "pre-de"
     ],
-    "dis- (否定/去除) + cut (爭論) + -ir (動詞不定式)"
+    "dis- (否定/去除) + cut (爭論) + -ir (v.)"
   ],
   [
     "guay",
@@ -28468,7 +37247,7 @@ window.WORDS = [
     [
       "suf-ante"
     ],
-    "gu- (手套) + -ante (主動執行…的/處於…狀態的)"
+    "gu- (手套) + -ante (執行者/…狀態)"
   ],
   [
     "salvar",
@@ -28477,7 +37256,7 @@ window.WORDS = [
     [
       "root-salv"
     ],
-    "salv- (拯救/安全) + -ar (動詞不定式)"
+    "salv- (拯救/安全) + -ar (v.)"
   ],
   [
     "dañar",
@@ -28486,7 +37265,7 @@ window.WORDS = [
     [
       "root-dan"
     ],
-    "dañ- (損害) + -ar (動詞不定式)"
+    "dañ- (損害) + -ar (v.)"
   ],
   [
     "salvo",
@@ -28522,7 +37301,7 @@ window.WORDS = [
     [
       "pre-ad"
     ],
-    "af- (朝向/接近) + eit (刮鬍子) + -ar (動詞不定式)"
+    "af- (朝向/接近) + eit (刮鬍子) + -ar (v.)"
   ],
   [
     "aprobar",
@@ -28531,7 +37310,7 @@ window.WORDS = [
     [
       "root-prob"
     ],
-    "prob- (測試/證明) + -ar (動詞不定式)"
+    "prob- (測試/證明) + -ar (v.)"
   ],
   [
     "espalda",
@@ -28558,7 +37337,7 @@ window.WORDS = [
     [
       "root-olvid"
     ],
-    "olvid- (忘記) + -ar (動詞不定式)"
+    "olvid- (忘記) + -ar (v.)"
   ],
   [
     "garganta",
@@ -28632,7 +37411,7 @@ window.WORDS = [
       "pre-ab",
       "root-rat"
     ],
-    "ab- (分離/脫離) + raz- (理性/比率) + -ar (動詞不定式)"
+    "ab- (分離/脫離) + raz- (理性/比率) + -ar (v.)"
   ],
   [
     "lejos",
@@ -28669,7 +37448,7 @@ window.WORDS = [
       "root-nav",
       "suf-dad"
     ],
-    "nav- (船隻/航行) + -dad (抽象性質或狀態)"
+    "nav- (船隻/航行) + -dad (抽象名詞)"
   ],
   [
     "darse",
@@ -28682,7 +37461,7 @@ window.WORDS = [
   ],
   [
     "ambiente",
-    "n./adj.",
+    "adj./n.",
     "環境、氛圍",
     [
       "pre-ambi"
@@ -28696,7 +37475,7 @@ window.WORDS = [
     [
       "pre-en"
     ],
-    "en- (在…裡面/使成為…狀態) + tren (訓練) + -ar (動詞不定式)"
+    "en- (在…裡面/使成為…狀態) + tren (訓練) + -ar (v.)"
   ],
   [
     "pintura",
@@ -28762,7 +37541,7 @@ window.WORDS = [
       "root-dent",
       "suf-ante"
     ],
-    "di- (牙齒/齒狀) + -ente (主動執行…的/處於…狀態的)"
+    "di- (牙齒/齒狀) + -ente (執行者/…狀態)"
   ],
   [
     "ordenar",
@@ -28771,7 +37550,7 @@ window.WORDS = [
     [
       "root-ord"
     ],
-    "ord- (順序/命令) + -ar (動詞不定式)"
+    "ord- (順序/命令) + -ar (v.)"
   ],
   [
     "lavadora",
@@ -28809,7 +37588,7 @@ window.WORDS = [
     [
       "root-pac"
     ],
-    "apag- (和平/平靜) + -ar (動詞不定式)"
+    "apag- (和平/平靜) + -ar (v.)"
   ],
   [
     "mando",
@@ -28881,7 +37660,7 @@ window.WORDS = [
     [
       "root-mater"
     ],
-    "madr- (母親/母性) + -ar (動詞不定式)"
+    "madr- (母親/母性) + -ar (v.)"
   ],
   [
     "organizar",
@@ -28924,7 +37703,10 @@ window.WORDS = [
     "ropa interior",
     "n.",
     "內衣褲",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "maleducado",
@@ -28933,7 +37715,7 @@ window.WORDS = [
     [
       "pre-mal"
     ],
-    "mal- (壞/錯誤) + educ (粗魯的) + -ado (過去分詞/形容詞)"
+    "mal- (壞/錯誤) + educ (粗魯的) + -ado (分詞/形)"
   ],
   [
     "experiencia",
@@ -28979,7 +37761,7 @@ window.WORDS = [
       "pre-ex",
       "root-pon"
     ],
-    "ex- (向外/離開) + pon- (放置/位置) + -er (動詞不定式)"
+    "ex- (向外/離開) + pon- (放置/位置) + -er (v.)"
   ],
   [
     "mosquito",
@@ -29089,7 +37871,7 @@ window.WORDS = [
     [
       "pre-en"
     ],
-    "em- (在…裡面/使成為…狀態) + puj (推) + -ar (動詞不定式)"
+    "em- (在…裡面/使成為…狀態) + puj (推) + -ar (v.)"
   ],
   [
     "mecánico",
@@ -29117,7 +37899,7 @@ window.WORDS = [
     [
       "root-par"
     ],
-    "par- (相等/成對) + -ar (動詞不定式)"
+    "par- (相等/成對) + -ar (v.)"
   ],
   [
     "maíz",
@@ -29144,7 +37926,7 @@ window.WORDS = [
     [
       "root-cel"
     ],
-    "cel- (天空/速度) + -ar (動詞不定式)"
+    "cel- (天空/速度) + -ar (v.)"
   ],
   [
     "realidad",
@@ -29155,7 +37937,7 @@ window.WORDS = [
       "root-ali",
       "suf-dad"
     ],
-    "re- (再次/重複) + ali- (其他/改變) + -dad (抽象性質或狀態)"
+    "re- (再次/重複) + ali- (其他/改變) + -dad (抽象名詞)"
   ],
   [
     "supermercado",
@@ -29165,7 +37947,7 @@ window.WORDS = [
       "pre-sobre",
       "root-merc"
     ],
-    "super- (在…之上/超越) + merc- (商業/商品) + -ado (過去分詞/形容詞)"
+    "super- (在…之上/超越) + merc- (商業/商品) + -ado (分詞/形)"
   ],
   [
     "saltar",
@@ -29174,7 +37956,7 @@ window.WORDS = [
     [
       "root-sal"
     ],
-    "sal- (跳躍/健康) + -ar (動詞不定式)"
+    "sal- (跳躍/健康) + -ar (v.)"
   ],
   [
     "dirigirse",
@@ -29249,7 +38031,7 @@ window.WORDS = [
     [
       "root-sal"
     ],
-    "sal- (跳躍/健康) + -ar (動詞不定式)"
+    "sal- (跳躍/健康) + -ar (v.)"
   ],
   [
     "reservado",
@@ -29259,7 +38041,7 @@ window.WORDS = [
       "pre-re",
       "root-serv"
     ],
-    "re- (再次/重複) + serv- (服務/保存) + -ado (過去分詞/形容詞)"
+    "re- (再次/重複) + serv- (服務/保存) + -ado (分詞/形)"
   ],
   [
     "aspirina",
@@ -29295,7 +38077,7 @@ window.WORDS = [
     [
       "root-par"
     ],
-    "par- (相等/成對) + -ada (過去分詞/形容詞)"
+    "par- (相等/成對) + -ada (分詞/形)"
   ],
   [
     "puerto",
@@ -29313,7 +38095,7 @@ window.WORDS = [
     [
       "root-peg"
     ],
-    "peg- (黏貼/擊打) + -ar (動詞不定式)"
+    "peg- (黏貼/擊打) + -ar (v.)"
   ],
   [
     "cargar",
@@ -29322,7 +38104,7 @@ window.WORDS = [
     [
       "root-carg"
     ],
-    "carg- (裝載、載入) + -ar (動詞不定式)"
+    "carg- (裝載、載入) + -ar (v.)"
   ],
   [
     "tanque",
@@ -29432,7 +38214,7 @@ window.WORDS = [
     [
       "root-tract"
     ],
-    "tra- (拉/拖) + -er (動詞不定式)"
+    "tra- (拉/拖) + -er (v.)"
   ],
   [
     "vender",
@@ -29441,7 +38223,7 @@ window.WORDS = [
     [
       "root-ven"
     ],
-    "ven- (來到/發生) + -er (動詞不定式)"
+    "ven- (來到/發生) + -er (v.)"
   ],
   [
     "comer",
@@ -29450,7 +38232,7 @@ window.WORDS = [
     [
       "root-ed"
     ],
-    "com- (吃/飲食) + -er (動詞不定式)"
+    "com- (吃/飲食) + -er (v.)"
   ],
   [
     "visitar",
@@ -29459,7 +38241,7 @@ window.WORDS = [
     [
       "pre-vice"
     ],
-    "vi- (副/代理) + sit (拜訪) + -ar (動詞不定式)"
+    "vi- (副/代理) + sit (拜訪) + -ar (v.)"
   ],
   [
     "ir",
@@ -29477,7 +38259,7 @@ window.WORDS = [
     [
       "root-sal"
     ],
-    "sal- (跳躍/健康) + -ir (動詞不定式)"
+    "sal- (跳躍/健康) + -ir (v.)"
   ],
   [
     "caminar",
@@ -29486,7 +38268,7 @@ window.WORDS = [
     [
       "root-camin"
     ],
-    "camin- (行走/道路) + -ar (動詞不定式)"
+    "camin- (行走/道路) + -ar (v.)"
   ],
   [
     "conocer",
@@ -29504,7 +38286,7 @@ window.WORDS = [
     [
       "root-bib"
     ],
-    "beb- (飲用/吸收) + -er (動詞不定式)"
+    "beb- (飲用/吸收) + -er (v.)"
   ],
   [
     "ayer",
@@ -29513,7 +38295,7 @@ window.WORDS = [
     [
       "root-ay"
     ],
-    "ay- (昨天) + -er (動詞不定式)"
+    "ay- (昨天) + -er (v.)"
   ],
   [
     "conmigo",
@@ -29540,7 +38322,7 @@ window.WORDS = [
     [
       "root-gan"
     ],
-    "gan- (贏得/賺取) + -ar (動詞不定式)"
+    "gan- (贏得/賺取) + -ar (v.)"
   ],
   [
     "baño",
@@ -29558,7 +38340,7 @@ window.WORDS = [
     [
       "root-pas"
     ],
-    "pas- (腳步/通過) + -ar (動詞不定式)"
+    "pas- (腳步/通過) + -ar (v.)"
   ],
   [
     "dar",
@@ -29576,7 +38358,7 @@ window.WORDS = [
     [
       "root-bio"
     ],
-    "viv- (生命/生活) + -ir (動詞不定式)"
+    "viv- (生命/生活) + -ir (v.)"
   ],
   [
     "necesitar",
@@ -29585,7 +38367,7 @@ window.WORDS = [
     [
       "root-necesit"
     ],
-    "necesit- (需要) + -ar (動詞不定式)"
+    "necesit- (需要) + -ar (v.)"
   ],
   [
     "ayudar",
@@ -29594,7 +38376,7 @@ window.WORDS = [
     [
       "root-ayud"
     ],
-    "ayud- (幫助) + -ar (動詞不定式)"
+    "ayud- (幫助) + -ar (v.)"
   ],
   [
     "aprender",
@@ -29603,7 +38385,7 @@ window.WORDS = [
     [
       "root-prehend"
     ],
-    "prend- (抓住/理解) + -er (動詞不定式)"
+    "prend- (抓住/理解) + -er (v.)"
   ],
   [
     "llamar",
@@ -29612,7 +38394,7 @@ window.WORDS = [
     [
       "root-clam"
     ],
-    "llam- (呼喊/叫喚) + -ar (動詞不定式)"
+    "llam- (呼喊/叫喚) + -ar (v.)"
   ],
   [
     "jugar",
@@ -29621,7 +38403,7 @@ window.WORDS = [
     [
       "root-joc"
     ],
-    "jug- (遊戲/玩笑) + -ar (動詞不定式)"
+    "jug- (遊戲/玩笑) + -ar (v.)"
   ],
   [
     "bailar",
@@ -29630,7 +38412,7 @@ window.WORDS = [
     [
       "root-bail"
     ],
-    "bail- (跳舞) + -ar (動詞不定式)"
+    "bail- (跳舞) + -ar (v.)"
   ],
   [
     "puesto",
@@ -29694,7 +38476,7 @@ window.WORDS = [
       "root-sist",
       "suf-ante"
     ],
-    "est- (站立/存在) + -ante (主動執行…的/處於…狀態的)"
+    "est- (站立/存在) + -ante (執行者/…狀態)"
   ],
   [
     "azul",
@@ -29721,7 +38503,7 @@ window.WORDS = [
     [
       "root-aper"
     ],
-    "abr- (打開/開放) + -ir (動詞不定式)"
+    "abr- (打開/開放) + -ir (v.)"
   ],
   [
     "invitar",
@@ -29730,7 +38512,7 @@ window.WORDS = [
     [
       "pre-in"
     ],
-    "in- (1.否定/不 2.向內) + vit (邀請) + -ar (動詞不定式)"
+    "in- (1.否定/不 2.向內) + vit (邀請) + -ar (v.)"
   ],
   [
     "azúcar",
@@ -29757,7 +38539,7 @@ window.WORDS = [
     [
       "root-hel"
     ],
-    "hel- (冰淇淋) + -ado (過去分詞/形容詞)"
+    "hel- (冰淇淋) + -ado (分詞/形)"
   ],
   [
     "regalo",
@@ -29856,7 +38638,7 @@ window.WORDS = [
     [
       "root-us"
     ],
-    "us- (使用) + -ar (動詞不定式)"
+    "us- (使用) + -ar (v.)"
   ],
   [
     "trabajar",
@@ -29865,7 +38647,7 @@ window.WORDS = [
     [
       "pre-trans"
     ],
-    "tra- (穿過/橫越) + baj (工作) + -ar (動詞不定式)"
+    "tra- (穿過/橫越) + baj (工作) + -ar (v.)"
   ],
   [
     "sentirse",
@@ -29883,7 +38665,7 @@ window.WORDS = [
     [
       "root-serv"
     ],
-    "serv- (服務/保存) + -ir (動詞不定式)"
+    "serv- (服務/保存) + -ir (v.)"
   ],
   [
     "comprar",
@@ -29892,7 +38674,7 @@ window.WORDS = [
     [
       "root-empt"
     ],
-    "compr- (購買/取得) + -ar (動詞不定式)"
+    "compr- (購買/取得) + -ar (v.)"
   ],
   [
     "madrugada",
@@ -29901,7 +38683,7 @@ window.WORDS = [
     [
       "root-mater"
     ],
-    "madr- (母親/母性) + -ada (過去分詞/形容詞)"
+    "madr- (母親/母性) + -ada (分詞/形)"
   ],
   [
     "rato",
@@ -29919,7 +38701,7 @@ window.WORDS = [
     [
       "root-esper"
     ],
-    "esper- (等待/希望) + -ar (動詞不定式)"
+    "esper- (等待/希望) + -ar (v.)"
   ],
   [
     "después",
@@ -30003,7 +38785,7 @@ window.WORDS = [
     [
       "root-via"
     ],
-    "via- (道路/途徑) + -ar (動詞不定式)"
+    "via- (道路/途徑) + -ar (v.)"
   ],
   [
     "cuánto",
@@ -30030,7 +38812,7 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + carg (充電) + -ar (動詞不定式)"
+    "re- (再次/重複) + carg (充電) + -ar (v.)"
   ],
   [
     "despacio",
@@ -30054,7 +38836,10 @@ window.WORDS = [
     "por que",
     "adv./phr.",
     "為什麼",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "país",
@@ -30081,7 +38866,7 @@ window.WORDS = [
     [
       "root-le"
     ],
-    "le- (閱讀) + -er (動詞不定式)"
+    "le- (閱讀) + -er (v.)"
   ],
   [
     "pequeño",
@@ -30099,7 +38884,7 @@ window.WORDS = [
     [
       "root-ped"
     ],
-    "ped- (腳/足部) + -ir (動詞不定式)"
+    "ped- (腳/足部) + -ir (v.)"
   ],
   [
     "dulce",
@@ -30145,7 +38930,7 @@ window.WORDS = [
     [
       "root-mov"
     ],
-    "mov- (移動/推動) + -er (動詞不定式)"
+    "mov- (移動/推動) + -er (v.)"
   ],
   [
     "artista",
@@ -30174,7 +38959,7 @@ window.WORDS = [
       "pre-con",
       "root-part"
     ],
-    "com- (共同/一起) + part- (部分/分開) + -ir (動詞不定式)"
+    "com- (共同/一起) + part- (部分/分開) + -ir (v.)"
   ],
   [
     "nublado",
@@ -30183,7 +38968,7 @@ window.WORDS = [
     [
       "root-nubl"
     ],
-    "nubl- (多雲的) + -ado (過去分詞/形容詞)"
+    "nubl- (多雲的) + -ado (分詞/形)"
   ],
   [
     "sobrino",
@@ -30211,7 +38996,7 @@ window.WORDS = [
       "pre-con",
       "root-sec"
     ],
-    "con- (共同/一起) + seg- (跟隨/繼續) + -ir (動詞不定式)"
+    "con- (共同/一起) + seg- (跟隨/繼續) + -ir (v.)"
   ],
   [
     "oscuro",
@@ -30347,16 +39132,7 @@ window.WORDS = [
     [
       "root-vol"
     ],
-    "vol- (飛翔/翻轉) + -er (動詞不定式)"
-  ],
-  [
-    "cine",
-    "n.",
-    "電影院",
-    [
-      "root-cine"
-    ],
-    "cin- (電影院) + -e"
+    "vol- (飛翔/翻轉) + -er (v.)"
   ],
   [
     "salir",
@@ -30365,7 +39141,7 @@ window.WORDS = [
     [
       "root-sal"
     ],
-    "sal- (跳躍/健康) + -ir (動詞不定式)"
+    "sal- (跳躍/健康) + -ir (v.)"
   ],
   [
     "comida",
@@ -30374,7 +39150,7 @@ window.WORDS = [
     [
       "root-ed"
     ],
-    "com- (吃/飲食) + -ida (過去分詞/形容詞)"
+    "com- (吃/飲食) + -ida (分詞/形)"
   ],
   [
     "color",
@@ -30401,7 +39177,7 @@ window.WORDS = [
     [
       "root-fab"
     ],
-    "habl- (說話/寓言) + -ar (動詞不定式)"
+    "habl- (說話/寓言) + -ar (v.)"
   ],
   [
     "poner",
@@ -30410,7 +39186,7 @@ window.WORDS = [
     [
       "root-pon"
     ],
-    "pon- (放置/位置) + -er (動詞不定式)"
+    "pon- (放置/位置) + -er (v.)"
   ],
   [
     "café",
@@ -30437,7 +39213,7 @@ window.WORDS = [
     [
       "root-son"
     ],
-    "soñ- (聲音/響聲) + -ar (動詞不定式)"
+    "soñ- (聲音/響聲) + -ar (v.)"
   ],
   [
     "verano",
@@ -30494,7 +39270,7 @@ window.WORDS = [
     [
       "root-pag"
     ],
-    "pag- (支付/和平) + -ar (動詞不定式)"
+    "pag- (支付/和平) + -ar (v.)"
   ],
   [
     "mujer",
@@ -30531,7 +39307,7 @@ window.WORDS = [
       "pre-in",
       "suf-ante"
     ],
-    "in- (1.否定/不 2.向內) + telig (聰明的) + -ente (主動執行…的/處於…狀態的)"
+    "in- (1.否定/不 2.向內) + telig (聰明的) + -ente (執行者/…狀態)"
   ],
   [
     "escribir",
@@ -30540,7 +39316,7 @@ window.WORDS = [
     [
       "root-scrib"
     ],
-    "scrib- (書寫/描寫) + -ir (動詞不定式)"
+    "scrib- (書寫/描寫) + -ir (v.)"
   ],
   [
     "estudiar",
@@ -30549,7 +39325,7 @@ window.WORDS = [
     [
       "root-sist"
     ],
-    "est- (站立/存在) + -ar (動詞不定式)"
+    "est- (站立/存在) + -ar (v.)"
   ],
   [
     "sentir",
@@ -30558,7 +39334,7 @@ window.WORDS = [
     [
       "root-sed"
     ],
-    "sent- (坐/安撫) + -ir (動詞不定式)"
+    "sent- (坐/安撫) + -ir (v.)"
   ],
   [
     "ser",
@@ -30576,7 +39352,7 @@ window.WORDS = [
     [
       "root-limpi"
     ],
-    "limpi- (乾淨/清澈) + -ar (動詞不定式)"
+    "limpi- (乾淨/清澈) + -ar (v.)"
   ],
   [
     "correr",
@@ -30585,7 +39361,7 @@ window.WORDS = [
     [
       "root-curr"
     ],
-    "corr- (跑/流動) + -er (動詞不定式)"
+    "corr- (跑/流動) + -er (v.)"
   ],
   [
     "mirar",
@@ -30594,7 +39370,7 @@ window.WORDS = [
     [
       "root-mir"
     ],
-    "mir- (觀看/驚奇) + -ar (動詞不定式)"
+    "mir- (觀看/驚奇) + -ar (v.)"
   ],
   [
     "fumar",
@@ -30603,7 +39379,7 @@ window.WORDS = [
     [
       "root-fum"
     ],
-    "fum- (煙霧/吸菸) + -ar (動詞不定式)"
+    "fum- (煙霧/吸菸) + -ar (v.)"
   ],
   [
     "ciencias",
@@ -30713,7 +39489,7 @@ window.WORDS = [
     [
       "suf-ante"
     ],
-    "difer- (不同的) + -ente (主動執行…的/處於…狀態的)"
+    "difer- (不同的) + -ente (執行者/…狀態)"
   ],
   [
     "aula",
@@ -30750,7 +39526,7 @@ window.WORDS = [
       "root-eleg",
       "suf-ante"
     ],
-    "eleg- (選擇) + -ante (主動執行…的/處於…狀態的)"
+    "eleg- (選擇) + -ante (執行者/…狀態)"
   ],
   [
     "horror",
@@ -30795,7 +39571,7 @@ window.WORDS = [
     [
       "root-plen"
     ],
-    "plet- (充滿/完整) + -ar (動詞不定式)"
+    "plet- (充滿/完整) + -ar (v.)"
   ],
   [
     "lima",
@@ -30884,7 +39660,10 @@ window.WORDS = [
     "fin de semana",
     "n.",
     "週末",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "novela",
@@ -30912,7 +39691,7 @@ window.WORDS = [
       "pre-re",
       "root-serv"
     ],
-    "re- (再次/重複) + serv- (服務/保存) + -ar (動詞不定式)"
+    "re- (再次/重複) + serv- (服務/保存) + -ar (v.)"
   ],
   [
     "serie",
@@ -31029,7 +39808,7 @@ window.WORDS = [
     [
       "root-merc"
     ],
-    "merc- (商業/商品) + -ado (過去分詞/形容詞)"
+    "merc- (商業/商品) + -ado (分詞/形)"
   ],
   [
     "final",
@@ -31065,7 +39844,7 @@ window.WORDS = [
     [
       "root-sci"
     ],
-    "sáb- (知道/知識) + -ado (過去分詞/形容詞)"
+    "sáb- (知道/知識) + -ado (分詞/形)"
   ],
   [
     "número",
@@ -31265,7 +40044,7 @@ window.WORDS = [
     [
       "suf-dad"
     ],
-    "ciu- (城市) + -dad (抽象性質或狀態)"
+    "ciu- (城市) + -dad (抽象名詞)"
   ],
   [
     "ojo",
@@ -31328,7 +40107,7 @@ window.WORDS = [
     [
       "root-sal"
     ],
-    "sal- (跳躍/健康) + -ida (過去分詞/形容詞)"
+    "sal- (跳躍/健康) + -ida (分詞/形)"
   ],
   [
     "primavera",
@@ -31380,7 +40159,10 @@ window.WORDS = [
     "a veces",
     "adv./phr.",
     "有時候",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "hospital",
@@ -31499,7 +40281,7 @@ window.WORDS = [
       "pre-ad",
       "suf-dad"
     ],
-    "ac- (朝向/接近) + tivi (活動) + -dad (抽象性質或狀態)"
+    "ac- (朝向/接近) + tivi (活動) + -dad (抽象名詞)"
   ],
   [
     "terror",
@@ -31601,7 +40383,7 @@ window.WORDS = [
       "root-port",
       "suf-ante"
     ],
-    "im- (1.否定/不 2.向內) + port- (攜帶/運送) + -ante (主動執行…的/處於…狀態的)"
+    "im- (1.否定/不 2.向內) + port- (攜帶/運送) + -ante (執行者/…狀態)"
   ],
   [
     "comunidad",
@@ -31611,7 +40393,7 @@ window.WORDS = [
       "root-ed",
       "suf-dad"
     ],
-    "com- (吃/飲食) + -dad (抽象性質或狀態)"
+    "com- (吃/飲食) + -dad (抽象名詞)"
   ],
   [
     "junto",
@@ -31737,7 +40519,10 @@ window.WORDS = [
     "por suerte",
     "adv./phr.",
     "幸運地",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "típico",
@@ -31796,7 +40581,7 @@ window.WORDS = [
       "root-cal",
       "suf-ante"
     ],
-    "cal- (熱/溫暖) + -ente (主動執行…的/處於…狀態的)"
+    "cal- (熱/溫暖) + -ente (執行者/…狀態)"
   ],
   [
     "crédito",
@@ -31814,7 +40599,7 @@ window.WORDS = [
     [
       "root-plen"
     ],
-    "llen- (充滿/完整) + -ar (動詞不定式)"
+    "llen- (充滿/完整) + -ar (v.)"
   ],
   [
     "europeo",
@@ -31897,7 +40682,7 @@ window.WORDS = [
     [
       "root-llov"
     ],
-    "llov- (雨、下雨) + -er (動詞不定式)"
+    "llov- (雨、下雨) + -er (v.)"
   ],
   [
     "preparar",
@@ -31970,7 +40755,7 @@ window.WORDS = [
     [
       "root-cambi"
     ],
-    "cambi- (改變) + -ar (動詞不定式)"
+    "cambi- (改變) + -ar (v.)"
   ],
   [
     "italiano",
@@ -31998,7 +40783,7 @@ window.WORDS = [
     [
       "root-cub"
     ],
-    "cubr- (覆蓋/遮蔽) + -ir (動詞不定式)"
+    "cubr- (覆蓋/遮蔽) + -ir (v.)"
   ],
   [
     "presentación",
@@ -32101,7 +40886,7 @@ window.WORDS = [
     [
       "root-cant"
     ],
-    "cant- (歌唱/歌曲) + -ar (動詞不定式)"
+    "cant- (歌唱/歌曲) + -ar (v.)"
   ],
   [
     "rápido",
@@ -32110,7 +40895,7 @@ window.WORDS = [
     [
       "root-rap"
     ],
-    "ráp- (搶奪/迅速) + -ido (過去分詞/形容詞)"
+    "ráp- (搶奪/迅速) + -ido (分詞/形)"
   ],
   [
     "octubre",
@@ -32182,7 +40967,7 @@ window.WORDS = [
     [
       "root-dorm"
     ],
-    "dorm- (睡眠/休息) + -ir (動詞不定式)"
+    "dorm- (睡眠/休息) + -ir (v.)"
   ],
   [
     "mucho",
@@ -32309,7 +41094,7 @@ window.WORDS = [
     [
       "root-termin"
     ],
-    "termin- (界限/結束) + -ar (動詞不定式)"
+    "termin- (界限/結束) + -ar (v.)"
   ],
   [
     "algo",
@@ -32400,7 +41185,7 @@ window.WORDS = [
     [
       "root-entr"
     ],
-    "entr- (進入) + -ar (動詞不定式)"
+    "entr- (進入) + -ar (v.)"
   ],
   [
     "amueblado",
@@ -32409,7 +41194,7 @@ window.WORDS = [
     [
       "root-amuebl"
     ],
-    "amuebl- (附家具的) + -ado (過去分詞/形容詞)"
+    "amuebl- (附家具的) + -ado (分詞/形)"
   ],
   [
     "independiente",
@@ -32420,7 +41205,7 @@ window.WORDS = [
       "root-pend",
       "suf-ante"
     ],
-    "in- (1.否定/不 2.向內) + pend- (懸掛/衡量) + -ente (主動執行…的/處於…狀態的)"
+    "in- (1.否定/不 2.向內) + pend- (懸掛/衡量) + -ente (執行者/…狀態)"
   ],
   [
     "fantástico",
@@ -32447,7 +41232,7 @@ window.WORDS = [
     [
       "root-organiz"
     ],
-    "organiz- (有組織的) + -ado (過去分詞/形容詞)"
+    "organiz- (有組織的) + -ado (分詞/形)"
   ],
   [
     "ante",
@@ -32510,7 +41295,7 @@ window.WORDS = [
     [
       "root-bib"
     ],
-    "beb- (飲用/吸收) + -ida (過去分詞/形容詞)"
+    "beb- (飲用/吸收) + -ida (分詞/形)"
   ],
   [
     "sal",
@@ -32610,7 +41395,7 @@ window.WORDS = [
       "pre-pre",
       "root-fer"
     ],
-    "pre- (預先/在…之前) + fer- (攜帶/帶來) + -ir (動詞不定式)"
+    "pre- (預先/在…之前) + fer- (攜帶/帶來) + -ir (v.)"
   ],
   [
     "esperar",
@@ -32619,7 +41404,7 @@ window.WORDS = [
     [
       "root-esper"
     ],
-    "esper- (等待/希望) + -ar (動詞不定式)"
+    "esper- (等待/希望) + -ar (v.)"
   ],
   [
     "carne",
@@ -32702,7 +41487,7 @@ window.WORDS = [
     [
       "root-prob"
     ],
-    "prob- (測試/證明) + -ar (動詞不定式)"
+    "prob- (測試/證明) + -ar (v.)"
   ],
   [
     "montaña",
@@ -32729,7 +41514,7 @@ window.WORDS = [
     [
       "root-cen"
     ],
-    "cen- (吃晚餐) + -ar (動詞不定式)"
+    "cen- (吃晚餐) + -ar (v.)"
   ],
   [
     "padres",
@@ -32828,7 +41613,7 @@ window.WORDS = [
     [
       "root-pict"
     ],
-    "pint- (繪畫/圖畫) + -ar (動詞不定式)"
+    "pint- (繪畫/圖畫) + -ar (v.)"
   ],
   [
     "cocinar",
@@ -32837,7 +41622,7 @@ window.WORDS = [
     [
       "pre-con"
     ],
-    "co- (共同/一起) + cin (烹飪) + -ar (動詞不定式)"
+    "co- (共同/一起) + cin (烹飪) + -ar (v.)"
   ],
   [
     "nadar",
@@ -32846,7 +41631,7 @@ window.WORDS = [
     [
       "root-nad"
     ],
-    "nad- (游泳) + -ar (動詞不定式)"
+    "nad- (游泳) + -ar (v.)"
   ],
   [
     "sed",
@@ -32873,7 +41658,7 @@ window.WORDS = [
     [
       "root-carg"
     ],
-    "carg- (費用、充電、指控) + -ar (動詞不定式)"
+    "carg- (費用、充電、指控) + -ar (v.)"
   ],
   [
     "temprano",
@@ -32936,7 +41721,7 @@ window.WORDS = [
     [
       "root-pas"
     ],
-    "pas- (腳步/通過) + -ado (過去分詞/形容詞)"
+    "pas- (腳步/通過) + -ado (分詞/形)"
   ],
   [
     "alegre",
@@ -32963,7 +41748,7 @@ window.WORDS = [
     [
       "root-vert"
     ],
-    "vert- (轉向/改變) + -ido (過去分詞/形容詞)"
+    "vert- (轉向/改變) + -ido (分詞/形)"
   ],
   [
     "lápiz",
@@ -32981,7 +41766,7 @@ window.WORDS = [
     [
       "root-quiet"
     ],
-    "qued- (安靜/平靜) + -ar (動詞不定式)"
+    "qued- (安靜/平靜) + -ar (v.)"
   ],
   [
     "libro",
@@ -32999,7 +41784,7 @@ window.WORDS = [
     [
       "root-marc"
     ],
-    "marc- (標記/品牌) + -ar (動詞不定式)"
+    "marc- (標記/品牌) + -ar (v.)"
   ],
   [
     "lluvia",
@@ -33092,7 +41877,7 @@ window.WORDS = [
     [
       "root-cans"
     ],
-    "cans- (疲倦) + -ado (過去分詞/形容詞)"
+    "cans- (疲倦) + -ado (分詞/形)"
   ],
   [
     "hijo",
@@ -33197,13 +41982,19 @@ window.WORDS = [
     "lo siento",
     "phr.",
     "對不起",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "buenas tardes",
     "phr.",
     "午安",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "¡Hola!",
@@ -33267,7 +42058,7 @@ window.WORDS = [
     [
       "root-vest"
     ],
-    "vest- (穿衣) + -ir (動詞不定式)"
+    "vest- (穿衣) + -ir (v.)"
   ],
   [
     "entender",
@@ -33277,7 +42068,7 @@ window.WORDS = [
       "pre-en",
       "root-tend"
     ],
-    "en- (在…裡面/使成為…狀態) + tend- (伸展/拉緊) + -er (動詞不定式)"
+    "en- (在…裡面/使成為…狀態) + tend- (伸展/拉緊) + -er (v.)"
   ],
   [
     "esa",
@@ -33314,13 +42105,16 @@ window.WORDS = [
       "pre-de",
       "root-dic"
     ],
-    "de- (否定/去除) + dic- (說/講) + -ar (動詞不定式)"
+    "de- (否定/去除) + dic- (說/講) + -ar (v.)"
   ],
   [
     "pasárselo bien",
     "v.",
     "玩得開心",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "acomodado",
@@ -33329,7 +42123,7 @@ window.WORDS = [
     [
       "pre-ad"
     ],
-    "ac- (朝向/接近) + omod (富裕的) + -ado (過去分詞/形容詞)"
+    "ac- (朝向/接近) + omod (富裕的) + -ado (分詞/形)"
   ],
   [
     "onírico",
@@ -33348,7 +42142,7 @@ window.WORDS = [
       "pre-en",
       "root-ed"
     ],
-    "en- (在…裡面/使成為…狀態) + com- (吃/飲食) + -ar (動詞不定式)"
+    "en- (在…裡面/使成為…狀態) + com- (吃/飲食) + -ar (v.)"
   ],
   [
     "consignar",
@@ -33358,7 +42152,7 @@ window.WORDS = [
       "pre-con",
       "root-sign"
     ],
-    "con- (共同/一起) + sign- (記號/標誌) + -ar (動詞不定式)"
+    "con- (共同/一起) + sign- (記號/標誌) + -ar (v.)"
   ],
   [
     "peticionar",
@@ -33367,7 +42161,7 @@ window.WORDS = [
     [
       "root-pet"
     ],
-    "pet- (請求/尋求) + -ar (動詞不定式)"
+    "pet- (請求/尋求) + -ar (v.)"
   ],
   [
     "complementar",
@@ -33377,7 +42171,7 @@ window.WORDS = [
       "pre-con",
       "root-mem"
     ],
-    "com- (共同/一起) + ment- (記憶/心智) + -ar (動詞不定式)"
+    "com- (共同/一起) + ment- (記憶/心智) + -ar (v.)"
   ],
   [
     "escasear",
@@ -33386,7 +42180,7 @@ window.WORDS = [
     [
       "root-escase"
     ],
-    "escase- (缺乏、稀少) + -ar (動詞不定式)"
+    "escase- (缺乏、稀少) + -ar (v.)"
   ],
   [
     "chat",
@@ -33424,13 +42218,16 @@ window.WORDS = [
       "root-fum",
       "suf-ante"
     ],
-    "tras- (穿過/橫越) + hum- (煙霧/吸菸) + -ante (主動執行…的/處於…狀態的)"
+    "tras- (穿過/橫越) + hum- (煙霧/吸菸) + -ante (執行者/…狀態)"
   ],
   [
     "lentes de sol",
     "n.",
     "太陽眼鏡",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "baby",
@@ -33445,7 +42242,10 @@ window.WORDS = [
     "resulta que",
     "phr.",
     "結果是…",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "sorprendentemente",
@@ -33462,7 +42262,10 @@ window.WORDS = [
     "qué más",
     "phr.",
     "還有什麼",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "melonar",
@@ -33477,13 +42280,19 @@ window.WORDS = [
     "fruto seco",
     "n.",
     "堅果、螺帽",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "vuelvo a casa",
     "phr.",
     "我回家",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "innecesario",
@@ -33527,13 +42336,19 @@ window.WORDS = [
     "montón de basura",
     "phr.",
     "垃圾堆",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "tiene sentido",
     "phr.",
     "有道理",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "alámbrico",
@@ -33551,7 +42366,7 @@ window.WORDS = [
     [
       "root-don"
     ],
-    "dat- (給予/贈送) + -ar (動詞不定式)"
+    "dat- (給予/贈送) + -ar (v.)"
   ],
   [
     "principiar",
@@ -33560,7 +42375,7 @@ window.WORDS = [
     [
       "root-prim"
     ],
-    "prin- (第一/首要) + -ar (動詞不定式)"
+    "prin- (第一/首要) + -ar (v.)"
   ],
   [
     "estampar",
@@ -33569,7 +42384,7 @@ window.WORDS = [
     [
       "root-sist"
     ],
-    "est- (站立/存在) + -ar (動詞不定式)"
+    "est- (站立/存在) + -ar (v.)"
   ],
   [
     "embutir",
@@ -33578,7 +42393,7 @@ window.WORDS = [
     [
       "pre-en"
     ],
-    "em- (在…裡面/使成為…狀態) + but (東西) + -ir (動詞不定式)"
+    "em- (在…裡面/使成為…狀態) + but (東西) + -ir (v.)"
   ],
   [
     "previsor",
@@ -33633,7 +42448,7 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + gul (控制) + -ar (動詞不定式)"
+    "re- (再次/重複) + gul (控制) + -ar (v.)"
   ],
   [
     "aperturar",
@@ -33642,7 +42457,7 @@ window.WORDS = [
     [
       "root-aper"
     ],
-    "aper- (打開/開放) + -ar (動詞不定式)"
+    "aper- (打開/開放) + -ar (v.)"
   ],
   [
     "acodar",
@@ -33651,7 +42466,7 @@ window.WORDS = [
     [
       "root-acod"
     ],
-    "acod- (彎曲) + -ar (動詞不定式)"
+    "acod- (彎曲) + -ar (v.)"
   ],
   [
     "acodarse",
@@ -33670,7 +42485,7 @@ window.WORDS = [
       "pre-re",
       "root-quer"
     ],
-    "re- (再次/重複) + quis- (尋求/詢問) + -ar (動詞不定式)"
+    "re- (再次/重複) + quis- (尋求/詢問) + -ar (v.)"
   ],
   [
     "valuar",
@@ -33679,7 +42494,7 @@ window.WORDS = [
     [
       "root-val"
     ],
-    "val- (價值/強壯) + -ar (動詞不定式)"
+    "val- (價值/強壯) + -ar (v.)"
   ],
   [
     "surrealista",
@@ -33697,7 +42512,7 @@ window.WORDS = [
     [
       "root-ajetre"
     ],
-    "ajetre- (忙碌的) + -ado (過去分詞/形容詞)"
+    "ajetre- (忙碌的) + -ado (分詞/形)"
   ],
   [
     "sombroso",
@@ -33726,7 +42541,7 @@ window.WORDS = [
       "pre-ex",
       "root-ped"
     ],
-    "ex- (向外/離開) + ped- (腳/足部) + -ir (動詞不定式)"
+    "ex- (向外/離開) + ped- (腳/足部) + -ir (v.)"
   ],
   [
     "valor",
@@ -33744,7 +42559,7 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + ciproc (回報) + -ar (動詞不定式)"
+    "re- (再次/重複) + ciproc (回報) + -ar (v.)"
   ],
   [
     "avaricioso",
@@ -33791,7 +42606,7 @@ window.WORDS = [
     [
       "root-escane"
     ],
-    "escane- (掃描) + -ar (動詞不定式)"
+    "escane- (掃描) + -ar (v.)"
   ],
   [
     "denegar",
@@ -33801,7 +42616,7 @@ window.WORDS = [
       "pre-de",
       "root-neg"
     ],
-    "de- (否定/去除) + neg- (否認/拒絕) + -ar (動詞不定式)"
+    "de- (否定/去除) + neg- (否認/拒絕) + -ar (v.)"
   ],
   [
     "mamada",
@@ -33810,7 +42625,7 @@ window.WORDS = [
     [
       "root-mam"
     ],
-    "mam- (口交) + -ada (過去分詞/形容詞)"
+    "mam- (口交) + -ada (分詞/形)"
   ],
   [
     "recuperación",
@@ -33842,7 +42657,7 @@ window.WORDS = [
       "root-lev",
       "suf-ante"
     ],
-    "re- (再次/重複) + lev- (輕盈/舉起) + -ante (主動執行…的/處於…狀態的)"
+    "re- (再次/重複) + lev- (輕盈/舉起) + -ante (執行者/…狀態)"
   ],
   [
     "aparar",
@@ -33851,7 +42666,7 @@ window.WORDS = [
     [
       "root-apar"
     ],
-    "apar- (伸手去接) + -ar (動詞不定式)"
+    "apar- (伸手去接) + -ar (v.)"
   ],
   [
     "impostar",
@@ -33861,7 +42676,7 @@ window.WORDS = [
       "pre-in",
       "root-pon"
     ],
-    "im- (1.否定/不 2.向內) + pos- (放置/位置) + -ar (動詞不定式)"
+    "im- (1.否定/不 2.向內) + pos- (放置/位置) + -ar (v.)"
   ],
   [
     "garrar",
@@ -33870,7 +42685,7 @@ window.WORDS = [
     [
       "root-garr"
     ],
-    "garr- (拖曳) + -ar (動詞不定式)"
+    "garr- (拖曳) + -ar (v.)"
   ],
   [
     "cucharilla",
@@ -33886,7 +42701,10 @@ window.WORDS = [
     "agua del grifo",
     "n.",
     "自來水",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "ración",
@@ -33901,31 +42719,46 @@ window.WORDS = [
     "café con hielo",
     "n.",
     "冰咖啡",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "café con leche",
     "n.",
     "牛奶咖啡",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "café solo",
     "n.",
     "黑咖啡",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "primer plato",
     "phr.",
     "前菜、第一道菜",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "segundo plato",
     "n.",
     "主菜",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "lino",
@@ -33940,7 +42773,10 @@ window.WORDS = [
     "oficina de objetos perdidos",
     "phr.",
     "失物招領處",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "extravío",
@@ -33965,13 +42801,19 @@ window.WORDS = [
     "trámite legal",
     "n.",
     "法律程序",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "taller mecánico",
     "n.",
     "車庫、修車廠",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "parquímetro",
@@ -33986,7 +42828,10 @@ window.WORDS = [
     "zona verde",
     "n.",
     "綠地",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "bache",
@@ -34011,7 +42856,10 @@ window.WORDS = [
     "paso de peatones",
     "phr.",
     "斑馬線",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "rotonda",
@@ -34046,19 +42894,28 @@ window.WORDS = [
     "buzón de voz",
     "n.",
     "語音信箱",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "llamada perdida",
     "phr.",
     "未接來電",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "mensaje de voz",
     "n.",
     "語音信箱",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "reinicio",
@@ -34083,7 +42940,10 @@ window.WORDS = [
     "documento adjunto",
     "phr.",
     "附件",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "navegador",
@@ -34113,25 +42973,34 @@ window.WORDS = [
       "pre-de",
       "root-lect"
     ],
-    "de- (否定/去除) + leg- (閱讀/選擇) + -ado (過去分詞/形容詞)"
+    "de- (否定/去除) + leg- (閱讀/選擇) + -ado (分詞/形)"
   ],
   [
     "sala de estudio",
     "n.",
     "書房",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "examen final",
     "n.",
     "最後的、決賽",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "examen parcial",
     "n.",
     "期中考",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "temario",
@@ -34239,7 +43108,10 @@ window.WORDS = [
     "análisis de sangre",
     "phr.",
     "驗血",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "ecografía",
@@ -34254,7 +43126,10 @@ window.WORDS = [
     "presión arterial",
     "n.",
     "血壓",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "esparadrapo",
@@ -34288,25 +43163,37 @@ window.WORDS = [
     "efecto secundario",
     "n.",
     "副作用",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "cita previa",
     "phr.",
     "預約、約會",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "médico de cabecera",
     "n.",
     "家庭醫生",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "centro de salud",
     "n.",
     "衛生所、健康中心",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "datáfono",
@@ -34321,7 +43208,10 @@ window.WORDS = [
     "fecha de caducidad",
     "phr.",
     "有效期限、到期日",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "charcutería",
@@ -34336,25 +43226,37 @@ window.WORDS = [
     "la cajera me dijo que tenía que",
     "n.",
     "收銀員告訴我她必須…",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "carrito de la compra",
     "n.",
     "購物車",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "equipaje de mano",
     "n.",
     "隨身行李",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "billete de ida y vuelta",
     "phr.",
     "來回票",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "desvío",
@@ -34426,7 +43328,10 @@ window.WORDS = [
     "contrato de arrendamiento",
     "n.",
     "租賃合約",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "matasellos",
@@ -34441,7 +43346,10 @@ window.WORDS = [
     "punto de vista",
     "n.",
     "觀點",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "recomendado",
@@ -34451,7 +43359,7 @@ window.WORDS = [
       "pre-re",
       "root-ed"
     ],
-    "re- (再次/重複) + com- (吃/飲食) + -ado (過去分詞/形容詞)"
+    "re- (再次/重複) + com- (吃/飲食) + -ado (分詞/形)"
   ],
   [
     "masticable",
@@ -34470,13 +43378,16 @@ window.WORDS = [
       "pre-con",
       "root-press"
     ],
-    "com- (共同/一起) + prim- (按壓/擠壓) + -ido (過去分詞/形容詞)"
+    "com- (共同/一起) + prim- (按壓/擠壓) + -ido (分詞/形)"
   ],
   [
     "agua oxigenada",
     "n.",
     "雙氧水",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "cutáneo",
@@ -34495,7 +43406,7 @@ window.WORDS = [
       "pre-de",
       "suf-ante"
     ],
-    "de- (否定/去除) + sinfect (消毒劑) + -ante (主動執行…的/處於…狀態的)"
+    "de- (否定/去除) + sinfect (消毒劑) + -ante (執行者/…狀態)"
   ],
   [
     "elástico",
@@ -34587,7 +43498,7 @@ window.WORDS = [
     [
       "root-averi"
     ],
-    "averi- (故障的) + -ado (過去分詞/形容詞)"
+    "averi- (故障的) + -ado (分詞/形)"
   ],
   [
     "débito",
@@ -34660,7 +43571,7 @@ window.WORDS = [
     [
       "root-liqu"
     ],
-    "líq- (液體/流動) + -ido (過去分詞/形容詞)"
+    "líq- (液體/流動) + -ido (分詞/形)"
   ],
   [
     "suavizante",
@@ -34669,7 +43580,7 @@ window.WORDS = [
     [
       "suf-ante"
     ],
-    "suaviz- (調節、訓練) + -ante (主動執行…的/處於…狀態的)"
+    "suaviz- (調節、訓練) + -ante (執行者/…狀態)"
   ],
   [
     "fregona",
@@ -34733,7 +43644,10 @@ window.WORDS = [
     "El Paso",
     "n.",
     "艾爾帕索",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "Canarias",
@@ -34751,73 +43665,106 @@ window.WORDS = [
     [
       "root-rall"
     ],
-    "rall- (磨碎的) + -ado (過去分詞/形容詞)"
+    "rall- (磨碎的) + -ado (分詞/形)"
   ],
   [
     "estación de metro",
     "n.",
     "地鐵站",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "no hay",
     "phr.",
     "沒有",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "un poco de",
     "n.",
     "一點點",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "estudias mucho",
     "phr.",
     "你努力學習",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "hablas español",
     "phr.",
     "你說西班牙語",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "traje de baño",
     "n.",
     "泳衣",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "buen tiempo",
     "phr.",
     "好天氣",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "no hace",
     "phr.",
     "他不做",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "botella de agua",
     "n.",
     "水壺",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "cuánto cuesta",
     "phr.",
     "這個多少錢",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "cuánto cuestan",
     "phr.",
     "這些多少錢",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "mangosta",
@@ -34832,25 +43779,37 @@ window.WORDS = [
     "me gusta",
     "phr.",
     "我喜歡他",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "en tren",
     "adv./phr.",
     "搭火車",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "qué haces",
     "phr.",
     "你在做什麼",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "en coche",
     "adv./phr.",
     "開車",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "honestamente",
@@ -34874,43 +43833,64 @@ window.WORDS = [
     "son de",
     "phr.",
     "他們來自",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "en línea",
     "adv./phr.",
     "線上的",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "sin gluten",
     "adv./phr.",
     "無麩質的",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "enfrente de",
     "phr.",
     "在…對面",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "estación de tren",
     "n.",
     "火車站",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "aquí tiene",
     "phr.",
     "給你",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "en oferta",
     "adv./phr.",
     "特價中",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "jefa",
@@ -34943,61 +43923,91 @@ window.WORDS = [
     "encima de",
     "phr.",
     "在…上面",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "ni idea",
     "phr.",
     "不知道",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "qué suerte",
     "phr.",
     "真幸運",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "me alegro de que",
     "phr.",
     "我很高興",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "cómo te llamas",
     "phr.",
     "你叫什麼名字",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "cuántas personas hay en tu familia",
     "adv./phr.",
     "你家有幾口人",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "cómo estás esta mañana",
     "phr.",
     "你今天早上好嗎",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "uno de",
     "phr.",
     "…之一",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "a las",
     "adv./phr.",
     "在",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "y usted también",
     "phr.",
     "你也是",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "llamarse",
@@ -35012,25 +44022,37 @@ window.WORDS = [
     "a qué hora",
     "adv./phr.",
     "在幾點",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "todo el tiempo",
     "phr.",
     "一直、始終",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "me interesa",
     "phr.",
     "我有興趣",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "te gusta",
     "phr.",
     "你喜歡它",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "karate",
@@ -35045,7 +44067,10 @@ window.WORDS = [
     "te interesa",
     "phr.",
     "你感興趣",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "golf",
@@ -35060,199 +44085,298 @@ window.WORDS = [
     "le interesa",
     "phr.",
     "他感興趣",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "le gusta",
     "phr.",
     "他喜歡",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "te gustan",
     "phr.",
     "你喜歡",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "me gustan los deportes",
     "phr.",
     "我喜歡運動",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "me interesan",
     "phr.",
     "我感興趣",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "le gustan",
     "phr.",
     "他喜歡",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "le interesan los libros",
     "phr.",
     "他對書感興趣",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "nos interesa",
     "phr.",
     "我們感興趣",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "les gusta",
     "phr.",
     "他們喜歡",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "les interesa",
     "phr.",
     "你感興趣",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "nos gustan las frutas",
     "phr.",
     "我們喜歡水果",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "les gustan",
     "phr.",
     "他們喜歡他們",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "jugar a",
     "v.",
     "玩耍、演奏、比賽",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "cuántos años",
     "phr.",
     "多少年",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "queremos cerveza",
     "phr.",
     "我們想要啤酒",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "preferimos jugar en el parque",
     "phr.",
     "我們比較喜歡在公園玩",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "hasta pronto",
     "phr.",
     "待會見",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "gracias por",
     "phr.",
     "感謝你…",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "vienen de",
     "phr.",
     "他們來自",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "tomar clases de",
     "v.",
     "上…課",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "tipo de",
     "phr.",
     "…的類型",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "dos veces por semana",
     "phr.",
     "每週兩次",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "un par de",
     "n.",
     "幾個、一對",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "comida rápida",
     "phr.",
     "速食",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "al norte",
     "v.",
     "向北方",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "vas a",
     "phr.",
     "你將會",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "va a ser",
     "phr.",
     "將會是",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "de ida y vuelta",
     "adv./phr.",
     "來回的",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "van a ir",
     "phr.",
     "他們要去",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "hacer las maletas",
     "v.",
     "打包",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "hacer una fiesta",
     "v.",
     "舉辦派對",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "vamos a",
     "phr.",
     "我們去…",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "a punto de",
     "adv./phr.",
     "正要、即將",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "decoración",
@@ -35277,7 +44401,10 @@ window.WORDS = [
     "al final de",
     "adv./phr.",
     "在…結束時",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "esas",
@@ -35292,7 +44419,10 @@ window.WORDS = [
     "qué tonto",
     "adv./phr.",
     "真傻",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "distraído",
@@ -35317,13 +44447,19 @@ window.WORDS = [
     "cambiar dinero",
     "v.",
     "換匯",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "qué mala suerte",
     "phr.",
     "真倒楣",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "exótico",
@@ -35338,13 +44474,19 @@ window.WORDS = [
     "de ahí",
     "adv./phr.",
     "因此",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "hacer la compra",
     "v.",
     "去購物",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "africano",
@@ -35359,7 +44501,10 @@ window.WORDS = [
     "de allá",
     "adv./phr.",
     "從那裡",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "infusión",
@@ -35374,7 +44519,10 @@ window.WORDS = [
     "me puede ayudar",
     "phr.",
     "他能幫我",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "alérgico",
@@ -35389,13 +44537,19 @@ window.WORDS = [
     "dolor de estómago",
     "n.",
     "胃痛",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "está bueno",
     "phr.",
     "很好",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "piñata",
@@ -35413,19 +44567,25 @@ window.WORDS = [
     [
       "pre-en"
     ],
-    "en- (在…裡面/使成為…狀態) + chil (墨西哥捲餅) + -ada (過去分詞/形容詞)"
+    "en- (在…裡面/使成為…狀態) + chil (墨西哥捲餅) + -ada (分詞/形)"
   ],
   [
     "qué emoción",
     "phr.",
     "真刺激",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "basta de",
     "phr.",
     "足夠的",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "criticón",
@@ -35440,13 +44600,19 @@ window.WORDS = [
     "página web",
     "n.",
     "網頁",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "shorts y un polo",
     "phr.",
     "短褲和T恤",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "niñero",
@@ -35461,91 +44627,136 @@ window.WORDS = [
     "salir de",
     "v.",
     "走出",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "salgo de",
     "phr.",
     "我離開",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "y cuarto",
     "phr.",
     "十五",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "traigo los libros a clase",
     "phr.",
     "我帶書去上課",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "al mediodía",
     "adv./phr.",
     "在中午",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "conocer a alguien",
     "v.",
     "認識某人",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "invitar a",
     "v.",
     "邀請去…",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "conduzco a la escuela",
     "phr.",
     "我開車去學校",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "por allí",
     "adv./phr.",
     "在那邊",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "cambiar de",
     "v.",
     "改變、更換",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "disculpen las molestias",
     "phr.",
     "造成不便敬請見諒",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "lista de la compra",
     "n.",
     "購物清單",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "es mentira",
     "phr.",
     "這不是真的",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "ciencia ficción",
     "n.",
     "科幻小說",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "doy fe",
     "phr.",
     "茲證明",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "tour",
@@ -35560,19 +44771,28 @@ window.WORDS = [
     "agradezco que me hayan invitado",
     "phr.",
     "謝謝你的邀請",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "tenis de mesa",
     "n.",
     "桌球",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "una vez por semana",
     "n.",
     "每週一次",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "tantos",
@@ -35587,13 +44807,19 @@ window.WORDS = [
     "qué interesante",
     "phr.",
     "真有趣",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "código postal",
     "n.",
     "郵遞區號",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "DJ",
@@ -35608,49 +44834,73 @@ window.WORDS = [
     "pista de baile",
     "n.",
     "舞池",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "en común",
     "adv./phr.",
     "共同的",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "qué tiempo hace",
     "phr.",
     "天氣如何",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "qué alivio",
     "phr.",
     "真令人鬆一口氣",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "me despierto a las seis",
     "phr.",
     "我六點起床",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "empiezo a comer",
     "phr.",
     "我開始吃",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "en este momento",
     "adv./phr.",
     "現在、馬上",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "sin parar",
     "adv./phr.",
     "直達的、不停的",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "aliviado",
@@ -35659,19 +44909,25 @@ window.WORDS = [
     [
       "root-ali"
     ],
-    "ali- (其他/改變) + -ado (過去分詞/形容詞)"
+    "ali- (其他/改變) + -ado (分詞/形)"
   ],
   [
     "empezar a",
     "v.",
     "開始",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "y si",
     "phr.",
     "如果…呢",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "perdone",
@@ -35696,19 +44952,28 @@ window.WORDS = [
     "al sur",
     "v.",
     "向南方",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "duermo en",
     "phr.",
     "我睡懶覺",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "más de",
     "phr.",
     "更多的…",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "Sudamérica",
@@ -35743,7 +45008,10 @@ window.WORDS = [
     "terminar de",
     "v.",
     "完成、結束",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "videollamada",
@@ -35753,115 +45021,169 @@ window.WORDS = [
       "pre-vice",
       "root-clam"
     ],
-    "vi- (副/代理) + llam- (呼喊/叫喚) + -ada (過去分詞/形容詞)"
+    "vi- (副/代理) + llam- (呼喊/叫喚) + -ada (分詞/形)"
   ],
   [
     "sí o sí",
     "adv./phr.",
     "肯定地",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "estar seguro",
     "v.",
     "確定",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "el mejor",
     "n.",
     "最好的",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "en fin",
     "adv./phr.",
     "無論如何",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "me esfuerzo mucho",
     "phr.",
     "我非常努力",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "llamar a",
     "v.",
     "呼叫、電話",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "sala de urgencias",
     "n.",
     "急診室",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "tienes que",
     "phr.",
     "你必須",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "examen médico",
     "n.",
     "健康檢查",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "va a estar bien",
     "phr.",
     "他會沒事的",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "hacer fila",
     "v.",
     "排隊",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "ahora sí",
     "adv./phr.",
     "最後、終於",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "buenas noticias",
     "n.",
     "好消息",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "fecha de entrega",
     "n.",
     "截止日期",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "confiar en",
     "v.",
     "信任",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "recomiendo que",
     "phr.",
     "我建議…",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "parece que",
     "phr.",
     "看起來像",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "quedarse dormido",
     "v.",
     "入睡",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "orgánico",
@@ -35895,43 +45217,64 @@ window.WORDS = [
     "pido que",
     "phr.",
     "我請求…",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "venir a casa",
     "v.",
     "回家",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "lleno de",
     "phr.",
     "充滿…的",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "por algo",
     "adv./phr.",
     "有原因的",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "de acción",
     "adv./phr.",
     "行動的",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "de terror",
     "adv./phr.",
     "恐怖",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "para nada",
     "adv./phr.",
     "白費、免費",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "generación",
@@ -35951,7 +45294,7 @@ window.WORDS = [
       "root-cel",
       "suf-dad"
     ],
-    "cel- (天空/速度) + -dad (抽象性質或狀態)"
+    "cel- (天空/速度) + -dad (抽象名詞)"
   ],
   [
     "coreano",
@@ -36013,7 +45356,10 @@ window.WORDS = [
     "hasta tarde",
     "phr.",
     "直到很晚",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "vocal",
@@ -36105,7 +45451,7 @@ window.WORDS = [
       "pre-re",
       "root-mit"
     ],
-    "re- (再次/重複) + mis- (送出/發射) + -sión (名詞字尾)"
+    "re- (再次/重複) + mis- (送出/發射) + -sión (n.)"
   ],
   [
     "rendición",
@@ -36232,7 +45578,7 @@ window.WORDS = [
     [
       "suf-dad"
     ],
-    "nul- (無效) + -dad (抽象性質或狀態)"
+    "nul- (無效) + -dad (抽象名詞)"
   ],
   [
     "negociación",
@@ -36252,7 +45598,7 @@ window.WORDS = [
       "root-mut",
       "suf-dad"
     ],
-    "mut- (改變/交換) + -dad (抽象性質或狀態)"
+    "mut- (改變/交換) + -dad (抽象名詞)"
   ],
   [
     "mención",
@@ -36280,7 +45626,7 @@ window.WORDS = [
     [
       "root-magistr"
     ],
-    "magistr- (法官、判斷) + -ado (過去分詞/形容詞)"
+    "magistr- (法官、判斷) + -ado (分詞/形)"
   ],
   [
     "legitimación",
@@ -36404,7 +45750,7 @@ window.WORDS = [
       "root-ed",
       "suf-dad"
     ],
-    "in- (1.否定/不 2.向內) + com- (吃/飲食) + -dad (抽象性質或狀態)"
+    "in- (1.否定/不 2.向內) + com- (吃/飲食) + -dad (抽象名詞)"
   ],
   [
     "homologación",
@@ -36701,7 +46047,7 @@ window.WORDS = [
       "pre-con",
       "suf-ante"
     ],
-    "co- (共同/一起) + tiz (貢獻者) + -ante (主動執行…的/處於…狀態的)"
+    "co- (共同/一起) + tiz (貢獻者) + -ante (執行者/…狀態)"
   ],
   [
     "cooperativa",
@@ -36755,7 +46101,7 @@ window.WORDS = [
       "root-trib",
       "suf-ante"
     ],
-    "con- (共同/一起) + trib- (給予/分配) + -ente (主動執行…的/處於…狀態的)"
+    "con- (共同/一起) + trib- (給予/分配) + -ente (執行者/…狀態)"
   ],
   [
     "consorcio",
@@ -36785,7 +46131,7 @@ window.WORDS = [
       "root-form",
       "suf-dad"
     ],
-    "con- (共同/一起) + form- (形狀/形成) + -dad (抽象性質或狀態)"
+    "con- (共同/一起) + form- (形狀/形成) + -dad (抽象名詞)"
   ],
   [
     "concesionario",
@@ -37304,7 +46650,7 @@ window.WORDS = [
       "pre-pro",
       "root-vid"
     ],
-    "pro- (向前/代替) + vis- (看見/視野) + -sión (名詞字尾)"
+    "pro- (向前/代替) + vis- (看見/視野) + -sión (n.)"
   ],
   [
     "protocolo",
@@ -37339,7 +46685,10 @@ window.WORDS = [
     "período de prueba",
     "n.",
     "試用期",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "peritaje",
@@ -37405,7 +46754,7 @@ window.WORDS = [
       "root-mov",
       "suf-dad"
     ],
-    "mov- (移動/推動) + -dad (抽象性質或狀態)"
+    "mov- (移動/推動) + -dad (抽象名詞)"
   ],
   [
     "modificación",
@@ -37482,7 +46831,7 @@ window.WORDS = [
     [
       "suf-ante"
     ],
-    "justific- (收據、收到) + -ante (主動執行…的/處於…狀態的)"
+    "justific- (收據、收到) + -ante (執行者/…狀態)"
   ],
   [
     "inspección",
@@ -37625,7 +46974,7 @@ window.WORDS = [
       "pre-en",
       "root-pater"
     ],
-    "em- (在…裡面/使成為…狀態) + padr- (父親/祖國) + -ar (動詞不定式)"
+    "em- (在…裡面/使成為…狀態) + padr- (父親/祖國) + -ar (v.)"
   ],
   [
     "duplicado",
@@ -37634,7 +46983,7 @@ window.WORDS = [
     [
       "root-plic"
     ],
-    "plic- (摺疊/複雜) + -ado (過去分詞/形容詞)"
+    "plic- (摺疊/複雜) + -ado (分詞/形)"
   ],
   [
     "documentación",
@@ -37755,7 +47104,7 @@ window.WORDS = [
       "pre-con",
       "root-ced"
     ],
-    "con- (共同/一起) + ces- (行走/讓步) + -sión (名詞字尾)"
+    "con- (共同/一起) + ces- (行走/讓步) + -sión (n.)"
   ],
   [
     "cofradía",
@@ -37858,7 +47207,7 @@ window.WORDS = [
     [
       "root-ali"
     ],
-    "alter- (其他/改變) + -ado (過去分詞/形容詞)"
+    "alter- (其他/改變) + -ado (分詞/形)"
   ],
   [
     "albarán",
@@ -37896,7 +47245,7 @@ window.WORDS = [
     [
       "pre-ad"
     ],
-    "ac- (朝向/接近) + redit (確認) + -ar (動詞不定式)"
+    "ac- (朝向/接近) + redit (確認) + -ar (v.)"
   ],
   [
     "validar",
@@ -37905,7 +47254,7 @@ window.WORDS = [
     [
       "root-val"
     ],
-    "val- (價值/強壯) + -ar (動詞不定式)"
+    "val- (價值/強壯) + -ar (v.)"
   ],
   [
     "válido",
@@ -37914,7 +47263,7 @@ window.WORDS = [
     [
       "root-val"
     ],
-    "vál- (價值/強壯) + -ido (過去分詞/形容詞)"
+    "vál- (價值/強壯) + -ido (分詞/形)"
   ],
   [
     "transbordo",
@@ -38051,7 +47400,7 @@ window.WORDS = [
       "root-urg",
       "suf-miento"
     ],
-    "urg- (緊急) + -encia (抽象性質或狀態)"
+    "urg- (緊急) + -encia (抽象名詞)"
   ],
   [
     "tasca",
@@ -38116,7 +47465,7 @@ window.WORDS = [
     [
       "pre-re"
     ],
-    "re- (再次/重複) + gul (規律的) + -ar (動詞不定式)"
+    "re- (再次/重複) + gul (規律的) + -ar (v.)"
   ],
   [
     "región",
@@ -38363,7 +47712,10 @@ window.WORDS = [
     "botas de agua",
     "n.",
     "雨靴",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "apellidarse",
@@ -38396,7 +47748,10 @@ window.WORDS = [
     "vives cerca de un parque",
     "phr.",
     "你住在公園附近",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "visar",
@@ -38405,7 +47760,7 @@ window.WORDS = [
     [
       "root-vid"
     ],
-    "vis- (看見/視野) + -ar (動詞不定式)"
+    "vis- (看見/視野) + -ar (v.)"
   ],
   [
     "víctima",
@@ -38420,7 +47775,10 @@ window.WORDS = [
     "veces al día",
     "phr.",
     "每天…次",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "ven",
@@ -38444,7 +47802,10 @@ window.WORDS = [
     "vasos sanguíneos",
     "n.",
     "血管",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "valenciano",
@@ -38462,7 +47823,7 @@ window.WORDS = [
     [
       "root-vacun"
     ],
-    "vacun- (接種疫苗) + -ar (動詞不定式)"
+    "vacun- (接種疫苗) + -ar (v.)"
   ],
   [
     "valencia",
@@ -38495,7 +47856,10 @@ window.WORDS = [
     "últimos años",
     "phr.",
     "近年來",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "transexual",
@@ -38510,7 +47874,10 @@ window.WORDS = [
     "tipos de textos",
     "phr.",
     "文本類型",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "terminado",
@@ -38519,13 +47886,16 @@ window.WORDS = [
     [
       "root-termin"
     ],
-    "termin- (界限/結束) + -ado (過去分詞/形容詞)"
+    "termin- (界限/結束) + -ado (分詞/形)"
   ],
   [
     "tiempos medievales",
     "phr.",
     "中世紀",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "terminante",
@@ -38535,7 +47905,7 @@ window.WORDS = [
       "root-termin",
       "suf-ante"
     ],
-    "termin- (界限/結束) + -ante (主動執行…的/處於…狀態的)"
+    "termin- (界限/結束) + -ante (執行者/…狀態)"
   ],
   [
     "teóricamente",
@@ -38589,7 +47959,10 @@ window.WORDS = [
     "sueños de libertad",
     "phr.",
     "自由之夢",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "similitud",
@@ -38604,7 +47977,10 @@ window.WORDS = [
     "siguientes oraciones",
     "phr.",
     "以下句子",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "sidoso",
@@ -38628,25 +48004,37 @@ window.WORDS = [
     "sois vosotros",
     "phr.",
     "是你",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "siento que",
     "phr.",
     "我覺得",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "sigue siendo",
     "phr.",
     "他仍然是",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "sigues una dieta o un régimen",
     "phr.",
     "你正在節食",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "secretaría",
@@ -38662,7 +48050,10 @@ window.WORDS = [
     "¿Sales siempre los fines de semana?",
     "phr.",
     "你週末總是出門嗎？",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "salchichón",
@@ -38681,7 +48072,7 @@ window.WORDS = [
       "pre-re",
       "suf-ante"
     ],
-    "re- (再次/重複) + sid (居民) + -ente (主動執行…的/處於…狀態的)"
+    "re- (再次/重複) + sid (居民) + -ente (執行者/…狀態)"
   ],
   [
     "religiosamente",
@@ -38707,7 +48098,10 @@ window.WORDS = [
     "quería ser",
     "phr.",
     "他想成為",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "quemón",
@@ -38722,7 +48116,10 @@ window.WORDS = [
     "puntos suspensivos",
     "n.",
     "省略號",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "proteína",
@@ -38756,7 +48153,10 @@ window.WORDS = [
     "productos lácteos",
     "n.",
     "乳製品",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "profesorado",
@@ -38765,7 +48165,7 @@ window.WORDS = [
     [
       "pre-pro"
     ],
-    "pro- (向前/代替) + fesor (學院) + -ado (過去分詞/形容詞)"
+    "pro- (向前/代替) + fesor (學院) + -ado (分詞/形)"
   ],
   [
     "producción",
@@ -38785,7 +48185,7 @@ window.WORDS = [
     [
       "root-priv"
     ],
-    "priv- (私人/剝奪) + -ada (過去分詞/形容詞)"
+    "priv- (私人/剝奪) + -ada (分詞/形)"
   ],
   [
     "preservativo",
@@ -38802,7 +48202,10 @@ window.WORDS = [
     "preparas la comida todos los días",
     "phr.",
     "你每天做晚餐",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "preparo",
@@ -38837,31 +48240,46 @@ window.WORDS = [
     "podemos ver",
     "phr.",
     "我們可以看到",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "pones la mesa en tu casa",
     "phr.",
     "你在家擺餐具",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "pongo la mesa",
     "phr.",
     "我擺好餐具",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "pocas veces",
     "phr.",
     "幾次",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "puede ser",
     "phr.",
     "也許、可能",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "plan",
@@ -38885,7 +48303,10 @@ window.WORDS = [
     "piernas largas",
     "phr.",
     "長腿",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "pesadamente",
@@ -38914,7 +48335,7 @@ window.WORDS = [
       "root-man",
       "suf-ante"
     ],
-    "per- (貫穿/通過) + man- (手/手工) + -ente (主動執行…的/處於…狀態的)"
+    "per- (貫穿/通過) + man- (手/手工) + -ente (執行者/…狀態)"
   ],
   [
     "perdona",
@@ -38930,7 +48351,10 @@ window.WORDS = [
     "pequeños momentos, grandes recuerdos",
     "phr.",
     "微小時刻，美好回憶",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "pienso",
@@ -38997,37 +48421,52 @@ window.WORDS = [
       "root-curr",
       "suf-ante"
     ],
-    "curr- (跑/流動) + -ente (主動執行…的/處於…狀態的)"
+    "curr- (跑/流動) + -ente (執行者/…狀態)"
   ],
   [
     "oigo que tienes una",
     "phr.",
     "我聽出你有…",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "números del 1 al 20",
     "phr.",
     "1到20的數字",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "nuestras cosas",
     "phr.",
     "我們的東西",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "nuevos amigos",
     "phr.",
     "新朋友",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "notas buenas",
     "n.",
     "好成績",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "novia",
@@ -39042,7 +48481,10 @@ window.WORDS = [
     "nuestros padres",
     "phr.",
     "我們的父母",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "nosotras",
@@ -39057,19 +48499,28 @@ window.WORDS = [
     "nombres de calles",
     "phr.",
     "路名",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "necesitamos cenar",
     "phr.",
     "我們需要吃晚餐",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "Montañas de los Andes",
     "phr.",
     "安地斯山脈",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "módem",
@@ -39094,25 +48545,37 @@ window.WORDS = [
     "minutos de la basura",
     "n.",
     "垃圾時間",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "mensajes de odio",
     "n.",
     "仇恨信件",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "marcó un gol",
     "phr.",
     "他進了一球",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "malos amigos",
     "phr.",
     "損友",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "magnífico",
@@ -39127,7 +48590,10 @@ window.WORDS = [
     "lugares de interés",
     "n.",
     "遊樂設施、景點",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "libresco",
@@ -39152,7 +48618,10 @@ window.WORDS = [
     "jugamos juegos",
     "phr.",
     "我們玩了遊戲",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "judía",
@@ -39171,7 +48640,7 @@ window.WORDS = [
       "pre-intra",
       "suf-dad"
     ],
-    "intra- (在…之內/向內) + nquili (不安) + -dad (抽象性質或狀態)"
+    "intra- (在…之內/向內) + nquili (不安) + -dad (抽象名詞)"
   ],
   [
     "intención",
@@ -39191,7 +48660,7 @@ window.WORDS = [
     [
       "pre-in"
     ],
-    "in- (1.否定/不 2.向內) + síp (清淡的) + -ido (過去分詞/形容詞)"
+    "in- (1.否定/不 2.向內) + síp (清淡的) + -ido (分詞/形)"
   ],
   [
     "infecto",
@@ -39231,13 +48700,16 @@ window.WORDS = [
       "pre-in",
       "suf-ante"
     ],
-    "in- (1.否定/不 2.向內) + cluy (包含在內的) + -ente (主動執行…的/處於…狀態的)"
+    "in- (1.否定/不 2.向內) + cluy (包含在內的) + -ente (執行者/…狀態)"
   ],
   [
     "iba a ser",
     "phr.",
     "他本來要成為",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "impaciencia",
@@ -39253,7 +48725,10 @@ window.WORDS = [
     "huevos rancheros",
     "n.",
     "墨西哥鄉村煎蛋",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "homosexual",
@@ -39268,7 +48743,10 @@ window.WORDS = [
     "horas extras",
     "n.",
     "加班、延長賽",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "heterosexual",
@@ -39283,7 +48761,10 @@ window.WORDS = [
     "hablemos español",
     "phr.",
     "我們說西班牙語吧",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "gustoso",
@@ -39335,7 +48816,10 @@ window.WORDS = [
     "estás bien",
     "phr.",
     "你沒事",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "esté",
@@ -39350,19 +48834,28 @@ window.WORDS = [
     "estaban enamorados",
     "phr.",
     "他們相愛了",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "estamos en contacto",
     "phr.",
     "我們保持聯絡",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "estaba durmiendo",
     "phr.",
     "他正在睡覺",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "esta",
@@ -39386,13 +48879,19 @@ window.WORDS = [
     "esperamos que",
     "phr.",
     "我們希望",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "eres hermosa",
     "phr.",
     "你很美",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "entiendo",
@@ -39418,13 +48917,19 @@ window.WORDS = [
     "entiendes español",
     "phr.",
     "你聽得懂西班牙語",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "duele la cabeza",
     "phr.",
     "我頭痛",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "divorcio",
@@ -39439,13 +48944,19 @@ window.WORDS = [
     "dientes de sable",
     "phr.",
     "劍齒虎",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "dijo que",
     "phr.",
     "他說…",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "diabético",
@@ -39470,7 +48981,10 @@ window.WORDS = [
     "desayunamos por la noche",
     "phr.",
     "我們晚上吃早餐",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "decisión",
@@ -39480,13 +48994,16 @@ window.WORDS = [
       "pre-de",
       "root-cid"
     ],
-    "de- (否定/去除) + cis- (切割/殺死) + -sión (名詞字尾)"
+    "de- (否定/去除) + cis- (切割/殺死) + -sión (n.)"
   ],
   [
     "dedos de los pies",
     "n.",
     "腳趾",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "decimosexto",
@@ -39501,13 +49018,19 @@ window.WORDS = [
     "debería darte vergüenza",
     "phr.",
     "真丟臉",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "dices que quieres ver una película",
     "phr.",
     "你說你想看電影",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "curiosamente",
@@ -39532,13 +49055,19 @@ window.WORDS = [
     "cuáles son",
     "phr.",
     "哪些是",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "cuántos años tienes",
     "phr.",
     "你幾歲",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "croqueta",
@@ -39595,19 +49124,25 @@ window.WORDS = [
     [
       "pre-con"
     ],
-    "con- (共同/一起) + tagi (感染者) + -ado (過去分詞/形容詞)"
+    "con- (共同/一起) + tagi (感染者) + -ado (分詞/形)"
   ],
   [
     "conoces a alguien que",
     "phr.",
     "你認識某人…",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "conozco a muchos estudiantes",
     "phr.",
     "我認識很多學生",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "ciudad-estado",
@@ -39616,7 +49151,7 @@ window.WORDS = [
     [
       "root-civ"
     ],
-    "ciud- (公民/城市) + -ado (過去分詞/形容詞)"
+    "ciud- (公民/城市) + -ado (分詞/形)"
   ],
   [
     "chicos",
@@ -39651,7 +49186,10 @@ window.WORDS = [
     "canciones en inglés",
     "phr.",
     "英文歌",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "cambiante",
@@ -39661,7 +49199,7 @@ window.WORDS = [
       "root-cambi",
       "suf-ante"
     ],
-    "cambi- (改變) + -ante (主動執行…的/處於…狀態的)"
+    "cambi- (改變) + -ante (執行者/…狀態)"
   ],
   [
     "calabacita",
@@ -39688,7 +49226,7 @@ window.WORDS = [
     [
       "root-cad"
     ],
-    "cad- (落下/發生) + -ado (過去分詞/形容詞)"
+    "cad- (落下/發生) + -ado (分詞/形)"
   ],
   [
     "burocracia",
@@ -39704,7 +49242,10 @@ window.WORDS = [
     "buscando al botones",
     "phr.",
     "尋找行李員",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "bolsita",
@@ -39720,7 +49261,10 @@ window.WORDS = [
     "bodas de oro",
     "phr.",
     "金婚",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "besos",
@@ -39753,7 +49297,10 @@ window.WORDS = [
     "bebidas alcohólicas fuertes",
     "n.",
     "烈酒、精神",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "bajante",
@@ -39763,7 +49310,7 @@ window.WORDS = [
       "root-baj",
       "suf-ante"
     ],
-    "baj- (下降/下去) + -ante (主動執行…的/處於…狀態的)"
+    "baj- (下降/下去) + -ante (執行者/…狀態)"
   ],
   [
     "apuntado",
@@ -39772,19 +49319,25 @@ window.WORDS = [
     [
       "root-punct"
     ],
-    "punt- (點/尖銳) + -ado (過去分詞/形容詞)"
+    "punt- (點/尖銳) + -ado (分詞/形)"
   ],
   [
     "aprenden algo de memoria",
     "phr.",
     "你背熟了某事",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "amigas por siempre",
     "phr.",
     "永遠的朋友",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "aliñar",
@@ -39793,13 +49346,16 @@ window.WORDS = [
     [
       "root-ali"
     ],
-    "ali- (其他/改變) + -ar (動詞不定式)"
+    "ali- (其他/改變) + -ar (v.)"
   ],
   [
     "algún día",
     "phr.",
     "有朝一日",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "Alexa",
@@ -39848,7 +49404,7 @@ window.WORDS = [
       "pre-ad",
       "root-opt"
     ],
-    "ad- (朝向/接近) + opt- (選擇/最佳) + -ado (過去分詞/形容詞)"
+    "ad- (朝向/接近) + opt- (選擇/最佳) + -ado (分詞/形)"
   ],
   [
     "activador",
@@ -39864,13 +49420,19 @@ window.WORDS = [
     "acostada, ¿y tú?",
     "phr.",
     "在床上，你呢？",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "abran los libros",
     "phr.",
     "打開你們的書",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "abiertamente",
@@ -39886,19 +49448,28 @@ window.WORDS = [
     "voy a ir",
     "phr.",
     "我要去了",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "vuelven ustedes a casa a las seis",
     "phr.",
     "你六點回家",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "viajes ferroviarios fabulosos",
     "phr.",
     "絕妙的火車之旅",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "virtual",
@@ -39913,19 +49484,28 @@ window.WORDS = [
     "veo que",
     "phr.",
     "我看見…",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "verduras frescas",
     "phr.",
     "新鮮蔬菜",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "varias veces",
     "phr.",
     "好幾次",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "vamos",
@@ -39949,7 +49529,10 @@ window.WORDS = [
     "unos a otros",
     "phr.",
     "彼此",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "Ucrania",
@@ -39965,7 +49548,10 @@ window.WORDS = [
     "tus padres",
     "phr.",
     "你的父母",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "trabajoso",
@@ -39981,7 +49567,10 @@ window.WORDS = [
     "trabajando, ¿y tú?",
     "phr.",
     "在工作，你呢？",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "todas",
@@ -40032,55 +49621,82 @@ window.WORDS = [
     "tiendas de campaña",
     "n.",
     "帳篷",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "tienen que",
     "phr.",
     "他們必須",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "tenemos que",
     "phr.",
     "我們必須",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "tienes hermanos",
     "phr.",
     "你有兄弟姊妹",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "tareas domésticas",
     "n.",
     "家務",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "suelen ser",
     "adv./phr.",
     "他們通常",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "sueles hacer",
     "phr.",
     "你通常做",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "somos hombres",
     "phr.",
     "我們是男人",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "situaciones hipotéticas",
     "phr.",
     "假設情況",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "simpáticamente",
@@ -40105,7 +49721,10 @@ window.WORDS = [
     "servicios sociales",
     "n.",
     "社會服務",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "sesión",
@@ -40120,7 +49739,10 @@ window.WORDS = [
     "series de televisión",
     "n.",
     "電視劇",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "segunda",
@@ -40135,25 +49757,37 @@ window.WORDS = [
     "semanas y meses",
     "phr.",
     "數週與數月",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "salgo de casa",
     "phr.",
     "我出門",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "sabes español",
     "phr.",
     "你懂西班牙語",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "restaurantes baratos",
     "phr.",
     "平價餐廳",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "quiénes",
@@ -40168,31 +49802,46 @@ window.WORDS = [
     "quieres ser mi novia",
     "phr.",
     "你想當我女朋友嗎",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "quiere decir",
     "phr.",
     "他想說",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "quieren jugar en el campeonato",
     "phr.",
     "他們想參加錦標賽",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "puedo ir al baño",
     "phr.",
     "我可以去洗手間",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "quedan por el parque",
     "phr.",
     "他們在公園附近",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "propiamente",
@@ -40208,7 +49857,10 @@ window.WORDS = [
     "puedes ayudarme",
     "phr.",
     "你可以幫我",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "principal",
@@ -40223,31 +49875,46 @@ window.WORDS = [
     "problemas ambientales",
     "n.",
     "環境問題",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "prefiero que",
     "phr.",
     "我比較喜歡",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "preguntas y respuestas",
     "phr.",
     "問與答",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "prefieres levantar pesas o caminar",
     "phr.",
     "你比較喜歡舉重還是散步",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "practicamos deportes",
     "phr.",
     "我們做運動",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "práctica",
@@ -40262,19 +49929,28 @@ window.WORDS = [
     "platos principales",
     "n.",
     "主菜（複數）",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "pocos amigos",
     "phr.",
     "沒幾個朋友",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "pide un deseo",
     "phr.",
     "許願",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "pequeñajo",
@@ -40299,19 +49975,28 @@ window.WORDS = [
     "partidos de fútbol",
     "n.",
     "足球比賽",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "patatas bravas",
     "n.",
     "西班牙辣味馬鈴薯",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "parejas sin fronteras",
     "phr.",
     "無國界伴侶",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "parece",
@@ -40326,25 +50011,37 @@ window.WORDS = [
     "Países Bajos",
     "phr.",
     "荷蘭",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "palabras clave",
     "n.",
     "關鍵字",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "otras cosas",
     "phr.",
     "其他事情",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "ojos azules",
     "phr.",
     "藍眼睛",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "otrosí",
@@ -40359,37 +50056,55 @@ window.WORDS = [
     "objetos de la escuela",
     "n.",
     "文具用品",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "normas de convivencia",
     "n.",
     "家規",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "Noches misteriosas en Granada",
     "phr.",
     "格拉納達的神秘之夜",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "necesitan algo",
     "phr.",
     "他們需要某樣東西",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "necesito ayuda",
     "phr.",
     "我需要幫助",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "necesitas ayuda",
     "phr.",
     "你需要幫助",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "muchas",
@@ -40404,7 +50119,10 @@ window.WORDS = [
     "muchos besos",
     "phr.",
     "獻上許多吻",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "mismamente",
@@ -40420,7 +50138,10 @@ window.WORDS = [
     "meses del año en inglés",
     "phr.",
     "英文月份名稱",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "maternal",
@@ -40435,43 +50156,64 @@ window.WORDS = [
     "levantamos la mesa antes de comer",
     "phr.",
     "我們吃飯前先收拾桌子",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "levanto pesas",
     "phr.",
     "我舉重",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "libros de contabilidad",
     "n.",
     "書籍",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "levantaste pesas",
     "phr.",
     "你舉重了",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "juegas partidos de fútbol",
     "phr.",
     "你踢足球賽",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "juntos por siempre",
     "phr.",
     "永遠在一起",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "imágenes de Google",
     "n.",
     "Google 圖片",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "intensivo",
@@ -40488,13 +50230,19 @@ window.WORDS = [
     "idiomas que empiecen con \"c\"",
     "phr.",
     "以C開頭的語言",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "hemos hecho",
     "phr.",
     "我們已經做了",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "hola",
@@ -40509,7 +50257,10 @@ window.WORDS = [
     "hacía sol",
     "phr.",
     "當時天氣晴朗",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "hago",
@@ -40524,55 +50275,82 @@ window.WORDS = [
     "hacemos cola",
     "phr.",
     "我們排隊",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "haces ejercicio",
     "phr.",
     "你運動",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "hablamos luego",
     "phr.",
     "我們晚點聊",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "hablo español",
     "phr.",
     "我說西班牙語",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "galletas para la fiesta",
     "phr.",
     "派對餅乾",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "grandes almacenes",
     "n.",
     "百貨公司",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "frases suicidas",
     "phr.",
     "自殺相關用語",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "fines de lucro",
     "phr.",
     "營利的",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "felices Pascuas",
     "phr.",
     "復活節快樂",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "falsamente",
@@ -40588,19 +50366,28 @@ window.WORDS = [
     "ejemplos de crónicas",
     "phr.",
     "冠詞範例",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "ejercicios de calentamiento",
     "n.",
     "暖身運動",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "estudiantes de filosofía no",
     "phr.",
     "哲學系學生不…",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "estándar",
@@ -40609,7 +50396,7 @@ window.WORDS = [
     [
       "root-sist"
     ],
-    "est- (站立/存在) + -ar (動詞不定式)"
+    "est- (站立/存在) + -ar (v.)"
   ],
   [
     "estas",
@@ -40633,7 +50420,10 @@ window.WORDS = [
     "Estados Unidos Mexicanos",
     "phr.",
     "墨西哥合眾國",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "españolado",
@@ -40642,7 +50432,7 @@ window.WORDS = [
     [
       "root-espanol"
     ],
-    "español- (西班牙化的) + -ado (過去分詞/形容詞)"
+    "español- (西班牙化的) + -ado (分詞/形)"
   ],
   [
     "está",
@@ -40657,19 +50447,28 @@ window.WORDS = [
     "escucho música",
     "phr.",
     "我聽音樂",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "¿Escuchaste la radio hoy?",
     "phr.",
     "你今天聽廣播了嗎？",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "escribe los números con letras",
     "phr.",
     "用文字拼寫數字",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "escribes",
@@ -40684,31 +50483,46 @@ window.WORDS = [
     "empiezan ustedes a jugar",
     "phr.",
     "你開始玩嗎",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "enciende la luz",
     "phr.",
     "他開燈",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "encuentra el error",
     "phr.",
     "找出錯誤",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "empezamos a jugar a las dos y media",
     "phr.",
     "我們兩點半開始玩了嗎",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "empieza a caer granizo",
     "phr.",
     "開始下冰雹了",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "disculpe",
@@ -40724,13 +50538,19 @@ window.WORDS = [
     "dice que",
     "phr.",
     "他說",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "días de la semana",
     "phr.",
     "星期名稱",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "dados",
@@ -40745,13 +50565,19 @@ window.WORDS = [
     "cursos muy interesantes",
     "phr.",
     "非常有趣的課程",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "crees que",
     "phr.",
     "你認為",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "creo",
@@ -40786,7 +50612,10 @@ window.WORDS = [
     "compañeros inseparables",
     "phr.",
     "形影不離的好友",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "completas",
@@ -40811,7 +50640,10 @@ window.WORDS = [
     "comidas saludables y no saludables",
     "phr.",
     "健康與不健康的食物",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "castellonense",
@@ -40826,25 +50658,37 @@ window.WORDS = [
     "cierra la puerta",
     "phr.",
     "關門",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "clases particulares",
     "n.",
     "家教課、私人課程",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "cansada de viajar",
     "phr.",
     "厭倦旅行",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "cansados de caminar",
     "phr.",
     "走路走累了",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "cambia",
@@ -40886,7 +50730,10 @@ window.WORDS = [
     "aprendemos sobre la computadora",
     "phr.",
     "我們學習電腦知識",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "algunos",
@@ -40901,13 +50748,19 @@ window.WORDS = [
     "amigos por siempre",
     "phr.",
     "永遠的朋友",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "adjetivos y sustantivos",
     "phr.",
     "形容詞與名詞",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "Adrián",
@@ -40925,13 +50778,16 @@ window.WORDS = [
     [
       "pre-ad"
     ],
-    "ac- (朝向/接近) + tiv (啟動) + -ar (動詞不定式)"
+    "ac- (朝向/接近) + tiv (啟動) + -ar (v.)"
   ],
   [
     "actividades al aire libre",
     "phr.",
     "戶外活動",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "abrenuncio",
@@ -40946,7 +50802,10 @@ window.WORDS = [
     "abrimos la puerta con",
     "phr.",
     "我們用…打開了門",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "soso",
@@ -40961,7 +50820,10 @@ window.WORDS = [
     "agencia de viajes",
     "n.",
     "旅行社",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "gracias",
@@ -40976,49 +50838,73 @@ window.WORDS = [
     "cien mil",
     "phr.",
     "十萬",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "dos mil",
     "phr.",
     "二千",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "doscientos mil",
     "phr.",
     "二十萬",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "ciento uno",
     "phr.",
     "一百零一",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "cajero automático",
     "n.",
     "自動提款機",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "el fin de semana",
     "n.",
     "週末",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "la cena",
     "n.",
     "晚餐",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "el domingo",
     "n.",
     "在星期日",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "compras",
@@ -41047,7 +50933,7 @@ window.WORDS = [
       "root-par",
       "suf-ante"
     ],
-    "trans- (穿過/橫越) + par- (相等/成對) + -ente (主動執行…的/處於…狀態的)"
+    "trans- (穿過/橫越) + par- (相等/成對) + -ente (執行者/…狀態)"
   ],
   [
     "reputación",
@@ -41077,7 +50963,7 @@ window.WORDS = [
     [
       "pre-in"
     ],
-    "in- (1.否定/不 2.向內) + stig (煽動) + -ar (動詞不定式)"
+    "in- (1.否定/不 2.向內) + stig (煽動) + -ar (v.)"
   ],
   [
     "impersonal",
@@ -41104,7 +50990,7 @@ window.WORDS = [
     [
       "pre-de"
     ],
-    "de- (否定/去除) + sactiv (停用) + -ar (動詞不定式)"
+    "de- (否定/去除) + sactiv (停用) + -ar (v.)"
   ],
   [
     "congestión",
@@ -41134,7 +51020,7 @@ window.WORDS = [
       "pre-de",
       "root-sen"
     ],
-    "de- (否定/去除) + sen- (年老/資深) + -ado (過去分詞/形容詞)"
+    "de- (否定/去除) + sen- (年老/資深) + -ado (分詞/形)"
   ],
   [
     "análisis",
@@ -41153,7 +51039,7 @@ window.WORDS = [
       "pre-de",
       "root-lect"
     ],
-    "de- (否定/去除) + leg- (閱讀/選擇) + -ar (動詞不定式)"
+    "de- (否定/去除) + leg- (閱讀/選擇) + -ar (v.)"
   ],
   [
     "repercusión",
@@ -41199,7 +51085,7 @@ window.WORDS = [
     [
       "root-sist"
     ],
-    "est- (站立/存在) + -ar (動詞不定式)"
+    "est- (站立/存在) + -ar (v.)"
   ],
   [
     "espantoso",
@@ -41237,7 +51123,7 @@ window.WORDS = [
     [
       "root-aper"
     ],
-    "aper- (打開/開放) + -ir (動詞不定式)"
+    "aper- (打開/開放) + -ir (v.)"
   ],
   [
     "ambivalencia",
@@ -41265,7 +51151,7 @@ window.WORDS = [
     [
       "root-vol"
     ],
-    "vol- (飛翔/翻轉) + -ado (過去分詞/形容詞)"
+    "vol- (飛翔/翻轉) + -ado (分詞/形)"
   ],
   [
     "preparación",
@@ -41333,7 +51219,7 @@ window.WORDS = [
     [
       "root-irregul"
     ],
-    "irregul- (不規則的) + -ar (動詞不定式)"
+    "irregul- (不規則的) + -ar (v.)"
   ],
   [
     "fórmula",
@@ -41370,7 +51256,7 @@ window.WORDS = [
     [
       "root-struct"
     ],
-    "struct- (建造/結構) + -ar (動詞不定式)"
+    "struct- (建造/結構) + -ar (v.)"
   ],
   [
     "enseguida",
@@ -41380,7 +51266,7 @@ window.WORDS = [
       "pre-en",
       "root-sec"
     ],
-    "en- (在…裡面/使成為…狀態) + seg- (跟隨/繼續) + -ida (過去分詞/形容詞)"
+    "en- (在…裡面/使成為…狀態) + seg- (跟隨/繼續) + -ida (分詞/形)"
   ],
   [
     "católico",
@@ -41502,7 +51388,7 @@ window.WORDS = [
     [
       "root-pist"
     ],
-    "pist- (壓碎) + -ar (動詞不定式)"
+    "pist- (壓碎) + -ar (v.)"
   ],
   [
     "nivel",
@@ -41529,7 +51415,7 @@ window.WORDS = [
     [
       "pre-ad"
     ],
-    "ac- (朝向/接近) + cion (啟動) + -ar (動詞不定式)"
+    "ac- (朝向/接近) + cion (啟動) + -ar (v.)"
   ],
   [
     "cutir",
@@ -41538,7 +51424,7 @@ window.WORDS = [
     [
       "root-cut"
     ],
-    "cut- (競爭) + -ir (動詞不定式)"
+    "cut- (競爭) + -ir (v.)"
   ],
   [
     "relajación",
@@ -41596,7 +51482,7 @@ window.WORDS = [
       "root-form",
       "suf-dad"
     ],
-    "form- (形狀/形成) + -dad (抽象性質或狀態)"
+    "form- (形狀/形成) + -dad (抽象名詞)"
   ],
   [
     "jeans",
@@ -41698,13 +51584,16 @@ window.WORDS = [
     [
       "pre-sub"
     ],
-    "so- (在…之下/次級) + uven (紀念品) + -ir (動詞不定式)"
+    "so- (在…之下/次級) + uven (紀念品) + -ir (v.)"
   ],
   [
     "Estados Unidos",
     "phr.",
     "美國",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "claro",
@@ -41807,7 +51696,7 @@ window.WORDS = [
       "pre-con",
       "root-struct"
     ],
-    "con- (共同/一起) + stru- (建造/結構) + -ido (過去分詞/形容詞)"
+    "con- (共同/一起) + stru- (建造/結構) + -ido (分詞/形)"
   ],
   [
     "esteticista",
@@ -41890,7 +51779,7 @@ window.WORDS = [
     [
       "root-alarm"
     ],
-    "alarm- (驚動、使驚慌) + -ar (動詞不定式)"
+    "alarm- (驚動、使驚慌) + -ar (v.)"
   ],
   [
     "enfadado",
@@ -41899,7 +51788,7 @@ window.WORDS = [
     [
       "pre-en"
     ],
-    "en- (在…裡面/使成為…狀態) + fad (生氣的) + -ado (過去分詞/形容詞)"
+    "en- (在…裡面/使成為…狀態) + fad (生氣的) + -ado (分詞/形)"
   ],
   [
     "mentiroso",
@@ -41937,7 +51826,7 @@ window.WORDS = [
     [
       "root-bat"
     ],
-    "bat- (果昔) + -ido (過去分詞/形容詞)"
+    "bat- (果昔) + -ido (分詞/形)"
   ],
   [
     "sándwich",
@@ -41952,7 +51841,10 @@ window.WORDS = [
     "para nada",
     "adv./phr.",
     "完全（不）",
-    []
+    [
+      "phrase"
+    ],
+    "片語（不拆詞根）"
   ],
   [
     "anormal",
@@ -42061,7 +51953,7 @@ window.WORDS = [
       "pre-ad",
       "root-junct"
     ],
-    "ad- (朝向/接近) + junt- (連接/結合) + -ar (動詞不定式)"
+    "ad- (朝向/接近) + junt- (連接/結合) + -ar (v.)"
   ],
   [
     "admirar",
@@ -42071,7 +51963,7 @@ window.WORDS = [
       "pre-ad",
       "root-mir"
     ],
-    "ad- (朝向/接近) + mir- (觀看/驚奇) + -ar (動詞不定式)"
+    "ad- (朝向/接近) + mir- (觀看/驚奇) + -ar (v.)"
   ],
   [
     "adaptar",
@@ -42081,7 +51973,7 @@ window.WORDS = [
       "pre-ad",
       "root-apt"
     ],
-    "ad- (朝向/接近) + apt- (適合/能力) + -ar (動詞不定式)"
+    "ad- (朝向/接近) + apt- (適合/能力) + -ar (v.)"
   ],
   [
     "afirmar",
@@ -42139,7 +52031,7 @@ window.WORDS = [
   ],
   [
     "anfibio",
-    "n./adj.",
+    "adj./n.",
     "兩棲動物、水陸兩用的",
     [
       "pre-a"
@@ -42185,7 +52077,7 @@ window.WORDS = [
   ],
   [
     "antepasado",
-    "n./adj.",
+    "adj./n.",
     "祖先、過去的",
     [
       "pre-ante"
@@ -42493,7 +52385,7 @@ window.WORDS = [
   ],
   [
     "cuadrado",
-    "n./adj.",
+    "adj./n.",
     "正方形、平方的",
     [
       "pre-cuadri"
@@ -42511,7 +52403,7 @@ window.WORDS = [
   ],
   [
     "cuadrúpedo",
-    "n./adj.",
+    "adj./n.",
     "四足動物",
     [
       "pre-cuadri"
@@ -42544,7 +52436,7 @@ window.WORDS = [
       "pre-de",
       "root-culp"
     ],
-    "dis- (否定/去除) + culp- (過錯/罪責) + -ar (動詞不定式)"
+    "dis- (否定/去除) + culp- (過錯/罪責) + -ar (v.)"
   ],
   [
     "diagonal",
@@ -42645,5 +52537,1269 @@ window.WORDS = [
       "pre-endo"
     ],
     "exo- (外) + esqueleto (骨骼)"
+  ],
+  [
+    "escenario",
+    "n.",
+    "舞台、場景",
+    [
+      "root-escen",
+      "suf-ario"
+    ],
+    "escen- (場景) + -ario (場所)"
+  ],
+  [
+    "orilla",
+    "n.",
+    "岸、邊緣",
+    [
+      "root-orill"
+    ],
+    "orill- (邊緣/岸) + -a"
+  ],
+  [
+    "contenido",
+    "n.",
+    "內容",
+    [
+      "pre-con",
+      "root-ten",
+      "suf-ido"
+    ],
+    "con- (共同) + ten- (握/持) + -ido (名詞/分詞)"
+  ],
+  [
+    "brindar",
+    "v.",
+    "敬酒、提供",
+    [
+      "root-brind"
+    ],
+    "brind- (敬酒/贈予) + -ar (v.)"
+  ],
+  [
+    "amante",
+    "n.",
+    "愛人、愛好者",
+    [
+      "root-am",
+      "suf-ante"
+    ],
+    "am- (愛) + -ante (執行者)"
+  ],
+  [
+    "fallecer",
+    "v.",
+    "去世、逝世",
+    [
+      "root-fall",
+      "suf-ecer"
+    ],
+    "fall- (缺席/終止) + -ecer (變成/v.)"
+  ],
+  [
+    "jubilado",
+    "adj./n.",
+    "退休的、退休者",
+    [
+      "root-jubil",
+      "suf-ado"
+    ],
+    "jubil- (退休/歡呼) + -ado (分詞/形)"
+  ],
+  [
+    "echar de menos",
+    "phr.",
+    "想念",
+    [
+      "phrase"
+    ],
+    "片語：echar (投/丟) + de menos (缺少)"
+  ],
+  [
+    "aislado",
+    "adj.",
+    "孤立的、隔離的",
+    [
+      "pre-ad",
+      "root-isl",
+      "suf-ado"
+    ],
+    "a- (使成為) + isl- (島嶼) + -ado (分詞/形)"
+  ],
+  [
+    "discapacidad",
+    "n.",
+    "身心障礙、失能",
+    [
+      "pre-dis",
+      "root-cap",
+      "suf-dad"
+    ],
+    "dis- (否定/不) + cap- (能/容納) + -dad (抽象名詞)"
+  ],
+  [
+    "recuperar",
+    "v.",
+    "恢復、找回",
+    [
+      "pre-re",
+      "root-cuper"
+    ],
+    "re- (再/回) + cuper- (取得/恢復) + -ar (v.)"
+  ],
+  [
+    "actualmente",
+    "adv.",
+    "目前、現在",
+    [
+      "root-act",
+      "suf-mente"
+    ],
+    "act- (行動/實際) + -ualmente (adv.)"
+  ],
+  [
+    "sorteo",
+    "n.",
+    "抽籤、抽獎",
+    [
+      "root-sort"
+    ],
+    "sort- (命運/籤) + -eo (名詞)"
+  ],
+  [
+    "abandonado",
+    "adj.",
+    "被遺棄的、荒廢的",
+    [
+      "root-abandon",
+      "suf-ado"
+    ],
+    "abandon- (放棄) + -ado (分詞/形)"
+  ],
+  [
+    "supervivencia",
+    "n.",
+    "生存、存活",
+    [
+      "pre-super",
+      "root-viv",
+      "suf-encia"
+    ],
+    "super- (超過/在…上) + viv- (活) + -encia (名詞)"
+  ],
+  [
+    "quebrar",
+    "v.",
+    "破產、折斷",
+    [
+      "root-quebr"
+    ],
+    "quebr- (打破/折斷) + -ar (v.)"
+  ],
+  [
+    "impedir",
+    "v.",
+    "阻止、妨礙",
+    [
+      "pre-in",
+      "root-ped"
+    ],
+    "im- (進入/朝向) + ped- (腳/絆) + -ir (v.)"
+  ],
+  [
+    "estornudar",
+    "v.",
+    "打噴嚏",
+    [
+      "root-estornud"
+    ],
+    "estornud- (打噴嚏) + -ar (v.)"
+  ],
+  [
+    "requerir",
+    "v.",
+    "需要、要求",
+    [
+      "pre-re",
+      "root-quer"
+    ],
+    "re- (再/加強) + quer- (尋求/要求) + -ir (v.)"
+  ],
+  [
+    "aumentar",
+    "v.",
+    "增加、提高",
+    [
+      "root-aug"
+    ],
+    "aument- (增加/成長) + -ar (v.)"
+  ],
+  [
+    "rechazar",
+    "v.",
+    "拒絕、排斥",
+    [
+      "pre-re",
+      "root-chaz"
+    ],
+    "re- (回/反) + chaz- (推開/拒絕) + -ar (v.)"
+  ],
+  [
+    "incluir",
+    "v.",
+    "包含、包括",
+    [
+      "pre-in",
+      "root-clud"
+    ],
+    "in- (內) + clu- (關閉) + -ir (v.)"
+  ],
+  [
+    "tablero",
+    "n.",
+    "棋盤、木板、儀表板",
+    [
+      "root-tabl",
+      "suf-ero"
+    ],
+    "tabl- (板/桌) + -ero (物品/場所)"
+  ],
+  [
+    "preciso",
+    "adj.",
+    "精確的、必要的",
+    [
+      "pre-pre",
+      "root-cis"
+    ],
+    "pre- (先/前) + cis- (切/斷) + -o"
+  ],
+  [
+    "frenar",
+    "v.",
+    "煞車、遏止",
+    [
+      "root-fren"
+    ],
+    "fren- (煞車/韁繩) + -ar (v.)"
+  ],
+  [
+    "casilla",
+    "n.",
+    "格子、方框、信箱",
+    [
+      "root-cas",
+      "suf-illa"
+    ],
+    "cas- (房子/格) + -illa (小)"
+  ],
+  [
+    "talar",
+    "v.",
+    "砍伐",
+    [
+      "root-tal"
+    ],
+    "tal- (砍/剪) + -ar (v.)"
+  ],
+  [
+    "inscrito",
+    "adj./n.",
+    "已註冊的、登記者",
+    [
+      "pre-in",
+      "root-scrib"
+    ],
+    "in- (入) + scrit- (寫) + -o"
+  ],
+  [
+    "inscribir",
+    "v.",
+    "註冊、報名、刻寫",
+    [
+      "pre-in",
+      "root-scrib"
+    ],
+    "in- (入) + scrib- (寫) + -ir (v.)"
+  ],
+  [
+    "amenaza",
+    "n.",
+    "威脅、恐嚇",
+    [
+      "root-amenaz"
+    ],
+    "amenaz- (威脅) + -a"
+  ],
+  [
+    "platillo",
+    "n.",
+    "小盤子、菜餚",
+    [
+      "root-plat",
+      "suf-illo"
+    ],
+    "plat- (盤/平) + -illo (小)"
+  ],
+  [
+    "culpa",
+    "n.",
+    "罪過、責任、怪罪",
+    [
+      "root-culp"
+    ],
+    "culp- (罪過/過錯) + -a"
+  ],
+  [
+    "tocadiscos",
+    "n.",
+    "唱片機",
+    [
+      "root-toc",
+      "root-disc"
+    ],
+    "toca- (觸/播) + discos (唱片)"
+  ],
+  [
+    "arco iris",
+    "phr.",
+    "彩虹",
+    [
+      "phrase"
+    ],
+    "片語：arco (弧/弓) + iris (虹)"
+  ],
+  [
+    "rectificar",
+    "v.",
+    "更正、糾正",
+    [
+      "root-rect",
+      "suf-ficar"
+    ],
+    "rect- (直/正) + -ificar (使成為/v.)"
+  ],
+  [
+    "traspasar",
+    "v.",
+    "轉讓、跨越、穿透",
+    [
+      "pre-trans",
+      "root-pas"
+    ],
+    "tras- (跨/過) + pas- (步/過) + -ar (v.)"
+  ],
+  [
+    "alargar",
+    "v.",
+    "延長、伸長",
+    [
+      "pre-ad",
+      "root-larg"
+    ],
+    "a- (使成為) + larg- (長) + -ar (v.)"
+  ],
+  [
+    "saciar",
+    "v.",
+    "使滿足、解渴/飽",
+    [
+      "root-saci"
+    ],
+    "saci- (足夠/滿足) + -ar (v.)"
+  ],
+  [
+    "subvencionar",
+    "v.",
+    "補助、資助",
+    [
+      "pre-sub",
+      "root-ven"
+    ],
+    "sub- (下/輔助) + vencion- (來/支援) + -ar (v.)"
+  ],
+  [
+    "comprimir",
+    "v.",
+    "壓縮",
+    [
+      "pre-con",
+      "root-prim"
+    ],
+    "com- (共同/緊) + prim- (壓) + -ir (v.)"
+  ],
+  [
+    "invertir",
+    "v.",
+    "投資、倒置",
+    [
+      "pre-in",
+      "root-vert"
+    ],
+    "in- (入/反) + vert- (轉) + -ir (v.)"
+  ],
+  [
+    "comparecer",
+    "v.",
+    "出庭、到場",
+    [
+      "pre-con",
+      "root-par",
+      "suf-ecer"
+    ],
+    "com- (共同) + par- (出現) + -ecer (變成/v.)"
+  ],
+  [
+    "prensar",
+    "v.",
+    "壓榨、壓平",
+    [
+      "root-prens"
+    ],
+    "prens- (壓/榨) + -ar (v.)"
+  ],
+  [
+    "cotillear",
+    "v.",
+    "八卦、閒聊",
+    [
+      "root-cotill"
+    ],
+    "cotill- (閒聊/八卦) + -ear (v.)"
+  ],
+  [
+    "suavizar",
+    "v.",
+    "軟化、緩和",
+    [
+      "root-suav",
+      "suf-izar"
+    ],
+    "suav- (柔/平順) + -izar (使成為/v.)"
+  ],
+  [
+    "gotear",
+    "v.",
+    "滴水、滴落",
+    [
+      "root-got"
+    ],
+    "got- (水滴) + -ear (v.)"
+  ],
+  [
+    "cerebro",
+    "n.",
+    "大腦、頭腦",
+    [
+      "root-cerebr"
+    ],
+    "cerebr- (大腦) + -o"
+  ],
+  [
+    "mezcla",
+    "n.",
+    "混合物、混合",
+    [
+      "root-mezcl"
+    ],
+    "mezcl- (混合) + -a"
+  ],
+  [
+    "disfraz",
+    "n.",
+    "偽裝、戲服",
+    [
+      "pre-dis",
+      "root-fraz"
+    ],
+    "dis- (不/改變) + fraz- (外表/裝扮)"
+  ],
+  [
+    "fresca",
+    "n./adj.",
+    "涼爽（的）",
+    [
+      "root-fresc"
+    ],
+    "fresc- (新鮮/涼爽) + -a"
+  ],
+  [
+    "semestre",
+    "n.",
+    "學期",
+    [
+      "pre-semi",
+      "root-mestr"
+    ],
+    "se- (六) + mestr- (月) + -e"
+  ],
+  [
+    "presenciar",
+    "v.",
+    "目擊、親眼見證",
+    [
+      "pre-pre",
+      "root-sent"
+    ],
+    "presenc- (在場/面前) + -iar (v.)"
+  ],
+  [
+    "enterar",
+    "v.",
+    "通知、使知情",
+    [
+      "root-enter"
+    ],
+    "enter- (完整/告知) + -ar (v.)"
+  ],
+  [
+    "mata",
+    "n.",
+    "灌木、草叢",
+    [
+      "root-mat"
+    ],
+    "mat- (叢/株) + -a"
+  ],
+  [
+    "acudir",
+    "v.",
+    "前往、求助於",
+    [
+      "root-acud"
+    ],
+    "acud- (前往/救助) + -ir (v.)"
+  ],
+  [
+    "celoso",
+    "adj.",
+    "嫉妒的、吃醋的",
+    [
+      "root-cel",
+      "suf-oso"
+    ],
+    "cel- (熱心/嫉妒) + -oso (充滿…的)"
+  ],
+  [
+    "viñeta",
+    "n.",
+    "漫畫格、小插圖",
+    [
+      "root-viñ",
+      "suf-eta"
+    ],
+    "viñ- (藤/框) + -eta (小)"
+  ],
+  [
+    "austero",
+    "adj.",
+    "簡樸的、嚴肅的",
+    [
+      "root-auster"
+    ],
+    "auster- (簡樸/嚴格) + -o"
+  ],
+  [
+    "destruir",
+    "v.",
+    "摧毀、破壞",
+    [
+      "pre-de",
+      "root-stru"
+    ],
+    "de- (移除/倒下) + stru- (建造) + -ir (v.)"
+  ],
+  [
+    "gran",
+    "adj.",
+    "大的、偉大的",
+    [
+      "root-grand"
+    ],
+    "gran- (大)（置於單數名詞前短尾形）"
+  ],
+  [
+    "aislamiento",
+    "n.",
+    "孤立、隔離",
+    [
+      "pre-ad",
+      "root-isl",
+      "suf-miento"
+    ],
+    "a- (使成為) + isl- (島嶼) + -amiento (動作/狀態)"
+  ],
+  [
+    "presumir",
+    "v.",
+    "炫耀、假定",
+    [
+      "pre-pre",
+      "root-sum"
+    ],
+    "pre- (先/前) + sum- (取/拿) + -ir (v.)"
+  ],
+  [
+    "aplazar",
+    "v.",
+    "延期、推遲",
+    [
+      "pre-ad",
+      "root-plaz"
+    ],
+    "a- (朝向/給) + plaz- (期限/位置) + -ar (v.)"
+  ],
+  [
+    "esposar",
+    "v.",
+    "上銬、結婚",
+    [
+      "root-espos"
+    ],
+    "espos- (手銬/配偶) + -ar (v.)"
+  ],
+  [
+    "privar",
+    "v.",
+    "剝奪",
+    [
+      "root-priv"
+    ],
+    "priv- (剝奪/私人) + -ar (v.)"
+  ],
+  [
+    "sombrar",
+    "v.",
+    "遮蔭、使有陰影",
+    [
+      "root-sombr"
+    ],
+    "sombr- (陰影) + -ar (v.)"
+  ],
+  [
+    "frenético",
+    "adj.",
+    "狂亂的、瘋狂的",
+    [
+      "root-frenet",
+      "suf-ico"
+    ],
+    "frenet- (狂亂/躁動) + -ico (…的)"
+  ],
+  [
+    "heredar",
+    "v.",
+    "繼承",
+    [
+      "root-hered"
+    ],
+    "hered- (繼承人) + -ar (v.)"
+  ],
+  [
+    "polvo",
+    "n.",
+    "灰塵、粉末",
+    [
+      "root-polv"
+    ],
+    "polv- (灰塵/粉) + -o"
+  ],
+  [
+    "grito",
+    "n.",
+    "呼喊、尖叫",
+    [
+      "root-grit"
+    ],
+    "grit- (喊叫) + -o"
+  ],
+  [
+    "beca",
+    "n.",
+    "獎學金",
+    [
+      "root-bec"
+    ],
+    "bec- (獎學金/披肩) + -a"
+  ],
+  [
+    "atender",
+    "v.",
+    "照顧、處理、注意",
+    [
+      "pre-ad",
+      "root-tend"
+    ],
+    "a- (朝向) + tend- (伸展/注意) + -er (v.)"
+  ],
+  [
+    "ama de casa",
+    "phr.",
+    "家庭主婦",
+    [
+      "phrase"
+    ],
+    "片語：ama (女主人) + de casa (家)"
+  ],
+  [
+    "trasladarse",
+    "v.",
+    "搬家、移動",
+    [
+      "pre-trans",
+      "root-lad"
+    ],
+    "tras- (跨/轉) + lad- (側/處) + -arse (反身v.)"
+  ],
+  [
+    "motivar",
+    "v.",
+    "激勵、促使",
+    [
+      "root-mot"
+    ],
+    "motiv- (動機/移動) + -ar (v.)"
+  ],
+  [
+    "consistir",
+    "v.",
+    "由…組成、在於",
+    [
+      "pre-con",
+      "root-sist"
+    ],
+    "con- (共同) + sist- (站立/存在) + -ir (v.)"
+  ],
+  [
+    "estable",
+    "adj.",
+    "穩定的",
+    [
+      "root-stab",
+      "suf-ble"
+    ],
+    "estab- (站立/穩固) + -le (能夠)"
+  ],
+  [
+    "abandonar",
+    "v.",
+    "放棄、拋棄",
+    [
+      "root-abandon"
+    ],
+    "abandon- (放棄) + -ar (v.)"
+  ],
+  [
+    "secretar",
+    "v.",
+    "分泌",
+    [
+      "pre-se",
+      "root-cret"
+    ],
+    "se- (分離) + cret- (篩選/分) + -ar (v.)"
+  ],
+  [
+    "transbordar",
+    "v.",
+    "轉乘、換車",
+    [
+      "pre-trans",
+      "root-bord"
+    ],
+    "trans- (跨) + bord- (船舷/邊) + -ar (v.)"
+  ],
+  [
+    "cancelar",
+    "v.",
+    "取消",
+    [
+      "root-cancel"
+    ],
+    "cancel- (取消/劃掉) + -ar (v.)"
+  ],
+  [
+    "asegurar",
+    "v.",
+    "確保、保證",
+    [
+      "pre-ad",
+      "root-segur"
+    ],
+    "a- (使成為) + segur- (安全/確定) + -ar (v.)"
+  ],
+  [
+    "humano",
+    "adj./n.",
+    "人類（的）",
+    [
+      "root-hum"
+    ],
+    "human- (人/土地) + -o"
+  ],
+  [
+    "tableta",
+    "n.",
+    "平板電腦、藥片",
+    [
+      "root-tabl",
+      "suf-eta"
+    ],
+    "tabl- (板/片) + -eta (小)"
+  ],
+  [
+    "medicar",
+    "v.",
+    "給…開藥、用藥",
+    [
+      "root-med"
+    ],
+    "medic- (醫治/藥) + -ar (v.)"
+  ],
+  [
+    "anticipar",
+    "v.",
+    "預期、提前",
+    [
+      "pre-anti",
+      "root-cap"
+    ],
+    "anti- (先/前) + cip- (取/拿) + -ar (v.)"
+  ],
+  [
+    "rotar",
+    "v.",
+    "旋轉、輪流",
+    [
+      "root-rot"
+    ],
+    "rot- (輪子/轉動) + -ar (v.)"
+  ],
+  [
+    "tender",
+    "v.",
+    "晾掛、伸展、傾向",
+    [
+      "root-tend"
+    ],
+    "tend- (伸展) + -er (v.)"
+  ],
+  [
+    "agrupar",
+    "v.",
+    "分組、集合",
+    [
+      "pre-ad",
+      "root-grup"
+    ],
+    "a- (使成為) + grup- (群組) + -ar (v.)"
+  ],
+  [
+    "autorizar",
+    "v.",
+    "授權、批准",
+    [
+      "root-autor",
+      "suf-izar"
+    ],
+    "autor- (作者/權威) + -izar (使成為/v.)"
+  ],
+  [
+    "preservar",
+    "v.",
+    "保存、保護",
+    [
+      "pre-pre",
+      "root-serv"
+    ],
+    "pre- (先/前) + serv- (保護/保存) + -ar (v.)"
+  ],
+  [
+    "conformar",
+    "v.",
+    "構成、符合",
+    [
+      "pre-con",
+      "root-form"
+    ],
+    "con- (共同) + form- (形狀) + -ar (v.)"
+  ],
+  [
+    "sancionar",
+    "v.",
+    "處罰、制裁、批准",
+    [
+      "root-sancion"
+    ],
+    "sancion- (神聖/裁定) + -ar (v.)"
+  ],
+  [
+    "chubasco",
+    "n.",
+    "陣雨、驟雨",
+    [
+      "root-chubasc"
+    ],
+    "chubasc- (驟雨) + -o"
+  ],
+  [
+    "morar",
+    "v.",
+    "居住、棲身",
+    [
+      "root-mor"
+    ],
+    "mor- (停留/居住) + -ar (v.)"
+  ],
+  [
+    "intervenir",
+    "v.",
+    "介入、干預、發言",
+    [
+      "pre-inter",
+      "root-ven"
+    ],
+    "inter- (之間) + ven- (來) + -ir (v.)"
+  ],
+  [
+    "ignorar",
+    "v.",
+    "忽視、不知道",
+    [
+      "pre-in",
+      "root-gnor"
+    ],
+    "i- (不) + gnor- (知道) + -ar (v.)"
+  ],
+  [
+    "confuso",
+    "adj.",
+    "困惑的、混亂的",
+    [
+      "pre-con",
+      "root-fus"
+    ],
+    "con- (共同/混) + fus- (倒/流) + -o"
+  ],
+  [
+    "contener",
+    "v.",
+    "包含、克制",
+    [
+      "pre-con",
+      "root-ten"
+    ],
+    "con- (共同) + ten- (握/持) + -er (v.)"
+  ],
+  [
+    "ático",
+    "n.",
+    "閣樓、頂樓",
+    [
+      "root-atic"
+    ],
+    "átic- (雅典/頂層) + -o"
+  ],
+  [
+    "castigar",
+    "v.",
+    "懲罰",
+    [
+      "root-castig"
+    ],
+    "castig- (純淨/懲戒) + -ar (v.)"
+  ],
+  [
+    "maestría",
+    "n.",
+    "碩士學位、精湛技藝",
+    [
+      "root-maestr",
+      "suf-eria"
+    ],
+    "maestr- (大師/老師) + -ía (學位/技藝)"
+  ],
+  [
+    "fama",
+    "n.",
+    "名聲、名氣",
+    [
+      "root-fam"
+    ],
+    "fam- (名聲/傳聞) + -a"
+  ],
+  [
+    "provocar",
+    "v.",
+    "挑釁、引發、造成",
+    [
+      "pre-pro",
+      "root-voc"
+    ],
+    "pro- (向前/出) + voc- (呼喚) + -ar (v.)"
+  ],
+  [
+    "deshielo",
+    "n.",
+    "融雪、解凍",
+    [
+      "pre-de",
+      "root-hiel"
+    ],
+    "des- (去除/反向) + hiel- (冰) + -o"
+  ],
+  [
+    "preocupar",
+    "v.",
+    "使擔心、煩惱",
+    [
+      "pre-pre",
+      "root-ocup"
+    ],
+    "pre- (先/前) + ocup- (佔據) + -ar (v.)"
+  ],
+  [
+    "extraviar",
+    "v.",
+    "遺失、迷路",
+    [
+      "pre-ex",
+      "root-vi"
+    ],
+    "extra- (外/離) + vi- (路) + -ar (v.)"
+  ],
+  [
+    "exceptuar",
+    "v.",
+    "排除、除外",
+    [
+      "pre-ex",
+      "root-cept"
+    ],
+    "ex- (出) + cept- (拿/取) + -uar (v.)"
+  ],
+  [
+    "efímera",
+    "n./adj.",
+    "蜉蝣；短暫的",
+    [
+      "root-efimer"
+    ],
+    "efímer- (一日/短暫) + -a"
+  ],
+  [
+    "manutener",
+    "v.",
+    "扶養、維持",
+    [
+      "root-man",
+      "root-ten"
+    ],
+    "manu- (手) + ten- (握/持) + -er (v.)"
+  ],
+  [
+    "acondicionar",
+    "v.",
+    "調整、整備、裝空調",
+    [
+      "pre-ad",
+      "root-condicion"
+    ],
+    "a- (使成為) + condicion- (條件) + -ar (v.)"
+  ],
+  [
+    "contactar con",
+    "phr.",
+    "聯繫",
+    [
+      "phrase"
+    ],
+    "片語：contactar (接觸) + con (與)"
+  ],
+  [
+    "villeta",
+    "n.",
+    "小鎮",
+    [
+      "root-vill",
+      "suf-eta"
+    ],
+    "vill- (鄉鎮/村莊) + -eta (小)"
+  ],
+  [
+    "nominar",
+    "v.",
+    "提名",
+    [
+      "root-nom"
+    ],
+    "nomin- (名字) + -ar (v.)"
+  ],
+  [
+    "a seguir",
+    "phr.",
+    "接下來、繼續",
+    [
+      "phrase"
+    ],
+    "片語：a (向) + seguir (跟隨)"
+  ],
+  [
+    "emancipado",
+    "adj.",
+    "已解放的、獨立的",
+    [
+      "pre-ex",
+      "root-man",
+      "suf-ado"
+    ],
+    "e- (出) + man- (手) + cip- (取) + -ado (分詞/形)"
+  ],
+  [
+    "atraído",
+    "adj.",
+    "被吸引的",
+    [
+      "pre-ad",
+      "root-trac",
+      "suf-ido"
+    ],
+    "a- (向) + tra- (拉) + -ído (分詞/形)"
+  ],
+  [
+    "vemos una película",
+    "phr.",
+    "我們看電影",
+    [
+      "phrase"
+    ],
+    "片語句子"
+  ],
+  [
+    "vengo a la universidad por la mañana",
+    "phr.",
+    "我早上來大學",
+    [
+      "phrase"
+    ],
+    "片語句子"
+  ],
+  [
+    "vienes tarde a la escuela",
+    "phr.",
+    "你上學遲到",
+    [
+      "phrase"
+    ],
+    "片語句子"
+  ],
+  [
+    "las vacaciones de verano",
+    "phr.",
+    "暑假",
+    [
+      "phrase"
+    ],
+    "片語：vacaciones (假期) + de verano (夏天)"
+  ],
+  [
+    "terminaste tu tarea",
+    "phr.",
+    "你完成了作業",
+    [
+      "phrase"
+    ],
+    "片語句子"
+  ],
+  [
+    "tenía que",
+    "phr.",
+    "他/她必須",
+    [
+      "phrase"
+    ],
+    "片語：tener que (必須) 未完成過去式"
+  ],
+  [
+    "sabemos que",
+    "phr.",
+    "我們知道…",
+    [
+      "phrase"
+    ],
+    "片語：saber (知道) + que"
+  ],
+  [
+    "sabías que",
+    "phr.",
+    "你知道嗎…",
+    [
+      "phrase"
+    ],
+    "片語：saber (知道) + que"
+  ],
+  [
+    "la roja directa",
+    "phr.",
+    "直接紅牌",
+    [
+      "phrase"
+    ],
+    "片語：roja (紅牌) + directa (直接)"
+  ],
+  [
+    "sábados y domingos",
+    "phr.",
+    "星期六和星期日",
+    [
+      "phrase"
+    ],
+    "片語：週六與週日"
+  ],
+  [
+    "sé",
+    "v.",
+    "我知道",
+    [
+      "root-sab"
+    ],
+    "saber (知道) 第一人稱單數現在式"
+  ],
+  [
+    "las reglas gramaticales",
+    "phr.",
+    "文法規則",
+    [
+      "phrase"
+    ],
+    "片語：reglas (規則) + gramaticales (文法的)"
+  ],
+  [
+    "regalos a mis amigos",
+    "phr.",
+    "給朋友們的禮物",
+    [
+      "phrase"
+    ],
+    "片語：regalos (禮物) + a mis amigos"
+  ],
+  [
+    "recetas saludables",
+    "phr.",
+    "健康食譜",
+    [
+      "phrase"
+    ],
+    "片語：recetas (食譜) + saludables (健康的)"
+  ],
+  [
+    "rara vez",
+    "adv./phr.",
+    "很少、難得",
+    [
+      "phrase"
+    ],
+    "片語：rara (稀有) + vez (次)"
   ]
 ];
